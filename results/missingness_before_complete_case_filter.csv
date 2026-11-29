@@ -1,0 +1,10 @@
+field,missing_count
+department,2186
+title,0
+employment_type,10037
+is_remote,0
+salary_min,15743
+salary_max,15743
+salary_currency,15743
+salary_period,15743
+location: country AND city missing,4783

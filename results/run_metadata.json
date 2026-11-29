@@ -1,0 +1,42 @@
+{
+  "repository": "DKU-STATS201-Autumn2026/Yihan_Qingyue_tech-job-postings-salary-dataset",
+  "configuration": "L",
+  "revision": "8e89cbb137e8b4ca40ac4f0ed6756ad6468c4c35",
+  "run_time_utc": "2026-11-29T13:46:51.067166+00:00",
+  "python_version": "3.13.18",
+  "package_versions": {
+    "datasets": "4.8.5",
+    "huggingface_hub": "1.33.0",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1"
+  },
+  "ai_skill_tags": [
+    "computer-vision",
+    "deep-learning",
+    "llm",
+    "machine-learning",
+    "nlp",
+    "pytorch",
+    "scikit-learn",
+    "tensorflow"
+  ],
+  "original_rows": 394300,
+  "cleaned_rows": 7122,
+  "usd_annual_rows": 6106,
+  "required_nonmissing_fields": [
+    "department",
+    "title",
+    "employment_type",
+    "is_remote",
+    "salary_min",
+    "salary_max",
+    "salary_currency",
+    "salary_period"
+  ],
+  "location_rule": "At least one of country or city must be present.",
+  "department_rule": "Trim, collapse whitespace, lowercase; no semantic merging.",
+  "salary_conversion": "None; preserve original currency and period.",
+  "salary_rule": "Both bounds finite and positive; min <= max; use midpoint.",
+  "duplicate_rule": "ATS + job_id where both exist; retain latest scraped_at when available, otherwise last source occurrence.",
+  "outlier_rule": "Inspect extremes; no automatic high-salary trimming."
+}

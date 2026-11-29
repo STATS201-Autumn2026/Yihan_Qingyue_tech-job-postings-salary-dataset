@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="bGPVbp583WveORaWoR4q">
+    <mxGraphModel dx="909" dy="625" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-6" edge="1" parent="1" source="66dIN3A7zaj3t_O3UQl8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" target="66dIN3A7zaj3t_O3UQl8-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="758.5" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;fontSize=28;fillColor=#E8F3EF;fontColor=#000000;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;Non-AI skill requirements&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="310" x="78.5" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-5" edge="1" parent="1" source="66dIN3A7zaj3t_O3UQl8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=1;entryDx=0;entryDy=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" target="66dIN3A7zaj3t_O3UQl8-3">
+          <mxGeometry relative="1" x="-0.0156" as="geometry">
+            <mxPoint x="858.5" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;fontSize=28;fillColor=#E8F3EF;fontColor=#000000;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Department&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="78.5" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;fontSize=28;fillColor=light-dark(#EAF0F8,#EAF0F8);fontColor=#000000;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Posted Salary&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="793.5" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;">
+          <mxGeometry relative="1" x="-0.014" as="geometry">
+            <Array as="points">
+              <mxPoint x="998.5" y="515" />
+              <mxPoint x="998.5" y="515" />
+            </Array>
+            <mxPoint x="998.5" y="505" as="sourcePoint" />
+            <mxPoint x="998.5" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;fontSize=28;fillColor=light-dark(#F3F4F5,#F3F4F5);fontColor=#000000;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;Controls&lt;br&gt;Job title · Location&lt;br&gt;Employment type · Remote-work status&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="750" x="358.5" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" value="&lt;code dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 34px;&quot;&gt;Study sample: Job postings requiring AI-related skills&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="780" x="195" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" value="&lt;code dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Main predictors&lt;/font&gt;&lt;/code&gt;&lt;div&gt;&lt;code dir=&quot;ltr&quot;&gt;&lt;br&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="327.5" x="61" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" value="&lt;code dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Outcome&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="863.5" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="66dIN3A7zaj3t_O3UQl8-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;fontFamily=Times New Roman;fontColor=#000000;" value="&lt;code dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 25px;&quot;&gt;Arrows indicate modeled associations, not causal effects.&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="700" x="188.5" y="685" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

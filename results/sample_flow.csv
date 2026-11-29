@@ -1,0 +1,6 @@
+step,rows_before,rows_removed,rows_remaining
+Original L dataset,394300,0,394300
+Keep postings with an approved AI tag,394300,361770,32530
+Remove duplicate ATS + job_id records,32530,2180,30350
+Remove missing required analysis information,30350,23221,7129
+Remove invalid salary bounds,7129,7,7122
