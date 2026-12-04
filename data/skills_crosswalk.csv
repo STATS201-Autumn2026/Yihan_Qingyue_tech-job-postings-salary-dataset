@@ -1,0 +1,102 @@
+No.,Original skill,Frequency,OECD Annex C skill,OECD skill cluster,Classification,Match type,Notes
+1,accounting,13246,—,—,Non-AI,No match,Not listed in OECD Annex C.
+2,airflow,2523,—,—,Non-AI,No match,Not listed in OECD Annex C.
+3,android,4268,—,—,Non-AI,No match,Not listed in OECD Annex C.
+4,angular,2974,—,—,Non-AI,No match,Not listed in OECD Annex C.
+5,ansible,2694,—,—,Non-AI,No match,Not listed in OECD Annex C.
+6,aws,22361,—,—,Non-AI,No match,Not listed in OECD Annex C.
+7,azure,14454,—,—,Non-AI,No match,Not listed in OECD Annex C.
+8,bigquery,2143,—,—,Non-AI,No match,Not listed in OECD Annex C.
+9,blockchain,2919,—,—,Non-AI,No match,Not listed in OECD Annex C.
+10,c#,4298,—,—,Non-AI,No match,Not listed in OECD Annex C.
+11,c++,7285,—,—,Non-AI,No match,Not listed in OECD Annex C.
+12,ci-cd,18063,—,—,Non-AI,No match,Not listed in OECD Annex C.
+13,communication,60195,—,—,Non-AI,No match,Not listed in OECD Annex C.
+14,computer-vision,4064,Computer Vision,Visual Image Recognition,AI-General-related,Normalized exact match,OECD lists Computer Vision as Generic.
+15,crm,17423,—,—,Non-AI,No match,Not listed in OECD Annex C.
+16,customer-success,19063,—,—,Non-AI,No match,Not listed in OECD Annex C.
+17,data-engineering,10576,—,—,Non-AI,No match,Not listed in OECD Annex C.
+18,data-science,10648,—,—,Non-AI,No match,Not listed in OECD Annex C.
+19,databricks,4454,—,—,Non-AI,No match,Not listed in OECD Annex C.
+20,dbt,2541,—,—,Non-AI,No match,Not listed in OECD Annex C.
+21,deep-learning,2592,Deep Learning,Neural Networks,AI-Specific-related,Normalized exact match,OECD lists Deep Learning as Specific.
+22,devops,13123,—,—,Non-AI,No match,Not listed in OECD Annex C.
+23,django,707,—,—,Non-AI,No match,Not listed in OECD Annex C.
+24,docker,9561,—,—,Non-AI,No match,Not listed in OECD Annex C.
+25,elasticsearch,1835,—,—,Non-AI,No match,Not listed in OECD Annex C.
+26,embedded,4247,—,—,Non-AI,No match,Not listed in OECD Annex C.
+27,etl,3036,—,—,Non-AI,No match,Not listed in OECD Annex C.
+28,excel,42353,—,—,Non-AI,No match,Not listed in OECD Annex C.
+29,fastapi,930,—,—,Non-AI,No match,Not listed in OECD Annex C.
+30,figma,3191,—,—,Non-AI,No match,Not listed in OECD Annex C.
+31,financial-analysis,3894,—,—,Non-AI,No match,Not listed in OECD Annex C.
+32,flask,469,—,—,Non-AI,No match,Not listed in OECD Annex C.
+33,flutter,335,—,—,Non-AI,No match,Not listed in OECD Annex C.
+34,gcp,12454,—,—,Non-AI,No match,Not listed in OECD Annex C.
+35,gis,2720,—,—,Non-AI,No match,Not listed in OECD Annex C.
+36,git,7263,—,—,Non-AI,No match,Not listed in OECD Annex C.
+37,go,1880,—,—,Non-AI,No match,Not listed in OECD Annex C.
+38,graphql,1718,—,—,Non-AI,No match,Not listed in OECD Annex C.
+39,grpc,943,—,—,Non-AI,No match,Not listed in OECD Annex C.
+40,hadoop,806,—,—,Non-AI,No match,Not listed in OECD Annex C.
+41,hardware,3086,—,—,Non-AI,No match,Not listed in OECD Annex C.
+42,html-css,3482,—,—,Non-AI,No match,Not listed in OECD Annex C.
+43,hubspot,3796,—,—,Non-AI,No match,Not listed in OECD Annex C.
+44,ios,3801,—,—,Non-AI,No match,Not listed in OECD Annex C.
+45,java,11426,—,—,Non-AI,No match,Not listed in OECD Annex C.
+46,javascript,7114,—,—,Non-AI,No match,Not listed in OECD Annex C.
+47,kafka,4351,—,—,Non-AI,No match,Not listed in OECD Annex C.
+48,kotlin,2432,—,—,Non-AI,No match,Not listed in OECD Annex C.
+49,kubernetes,13193,—,—,Non-AI,No match,Not listed in OECD Annex C.
+50,legal,2155,—,—,Non-AI,No match,Not listed in OECD Annex C.
+51,linux,8685,—,—,Non-AI,No match,Not listed in OECD Annex C.
+52,llm,17130,—,—,Non-AI,Not in OECD 2023 Annex C,Temporarily classified as Non-AI per user's instruction; may be reconsidered in an extended definition.
+53,looker,2716,—,—,Non-AI,No match,Not listed in OECD Annex C.
+54,machine-learning,17598,Machine Learning,Machine Learning,AI-General-related,Normalized exact match,OECD lists Machine Learning as Generic.
+55,marketing,4597,—,—,Non-AI,No match,Not listed in OECD Annex C.
+56,microservices,5822,—,—,Non-AI,No match,Not listed in OECD Annex C.
+57,next.js,1417,—,—,Non-AI,No match,Not listed in OECD Annex C.
+58,nlp,1816,Natural Language Processing,Natural Language Processing,AI-Specific-related,Abbreviation match,NLP is the abbreviation for Natural Language Processing.
+59,node.js,4588,—,—,Non-AI,No match,Not listed in OECD Annex C.
+60,nosql,5536,—,—,Non-AI,No match,Not listed in OECD Annex C.
+61,numpy,784,—,—,Non-AI,No match,Not listed in OECD Annex C.
+62,pandas,1341,—,—,Non-AI,No match,Not listed in OECD Annex C.
+63,php,937,—,—,Non-AI,No match,Not listed in OECD Annex C.
+64,power-bi,7068,—,—,Non-AI,No match,Not listed in OECD Annex C.
+65,product-management,27855,—,—,Non-AI,No match,Not listed in OECD Annex C.
+66,project-management,48625,—,—,Non-AI,No match,Not listed in OECD Annex C.
+67,python,35417,—,—,Non-AI,No match,Not listed in OECD Annex C.
+68,pytorch,3321,PyTorch (Machine Learning Library),Machine Learning,AI-Specific-related,Normalized exact match,OECD lists PyTorch as Specific.
+69,qa-testing,11587,—,—,Non-AI,No match,Not listed in OECD Annex C.
+70,rabbitmq,955,—,—,Non-AI,No match,Not listed in OECD Annex C.
+71,react,9213,—,—,Non-AI,No match,Not listed in OECD Annex C.
+72,react-native,1050,—,—,Non-AI,No match,Not listed in OECD Annex C.
+73,recruiting,38616,—,—,Non-AI,No match,Not listed in OECD Annex C.
+74,redis,2231,—,—,Non-AI,No match,Not listed in OECD Annex C.
+75,redshift,1043,—,—,Non-AI,No match,Not listed in OECD Annex C.
+76,rest-api,3300,—,—,Non-AI,No match,Not listed in OECD Annex C.
+77,robotics,8530,—,—,Non-AI,No exact match,"Annex C lists narrower terms such as Advanced Robotics and Cognitive Robotics, but not the broad label Robotics."
+78,ruby,3072,—,—,Non-AI,No match,Not listed in OECD Annex C.
+79,rust,2998,—,—,Non-AI,No match,Not listed in OECD Annex C.
+80,sales,26946,—,—,Non-AI,No match,Not listed in OECD Annex C.
+81,salesforce,13698,—,—,Non-AI,No match,Not listed in OECD Annex C.
+82,sap,10702,—,—,Non-AI,No match,Not listed in OECD Annex C.
+83,scala,1765,—,—,Non-AI,No match,Not listed in OECD Annex C.
+84,scikit-learn,883,Scikit-learn (Machine Learning Library),Machine Learning,AI-Specific-related,Normalized exact match,OECD lists Scikit-learn as Specific.
+85,security,10267,—,—,Non-AI,No match,Not listed in OECD Annex C.
+86,sem,2367,—,—,Non-AI,No match,Not listed in OECD Annex C.
+87,seo,2065,—,—,Non-AI,No match,Not listed in OECD Annex C.
+88,serverless,2577,—,—,Non-AI,No match,Not listed in OECD Annex C.
+89,snowflake,4706,—,—,Non-AI,No match,Not listed in OECD Annex C.
+90,spark,7410,Apache Spark,Machine Learning,AI-General-related,Short-form / likely synonym,Assumed to refer to Apache Spark; confirm against source taxonomy if possible.
+91,spring,4932,—,—,Non-AI,No match,Not listed in OECD Annex C.
+92,sql,26875,—,—,Non-AI,No match,Not listed in OECD Annex C.
+93,statistics,7738,—,—,Non-AI,No match,Not listed in OECD Annex C.
+94,swift,2728,—,—,Non-AI,No match,Not listed in OECD Annex C.
+95,tableau,4994,—,—,Non-AI,No match,Not listed in OECD Annex C.
+96,tensorflow,1911,TensorFlow,Neural Networks,AI-Specific-related,Normalized exact match,OECD lists TensorFlow as Specific.
+97,terraform,7317,—,—,Non-AI,No match,Not listed in OECD Annex C.
+98,typescript,13451,—,—,Non-AI,No match,Not listed in OECD Annex C.
+99,ui-ux,8881,—,—,Non-AI,No match,Not listed in OECD Annex C.
+100,unity,1892,—,—,Non-AI,No match,Not listed in OECD Annex C.
+101,vue,3288,—,—,Non-AI,No match,Not listed in OECD Annex C.
