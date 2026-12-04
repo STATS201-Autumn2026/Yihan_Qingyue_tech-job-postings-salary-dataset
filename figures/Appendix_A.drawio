@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="qapEMtvhy_YJxF8hbu6I">
+    <mxGraphModel dx="1161" dy="799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-13" edge="1" parent="1" source="aX9zVHqTgjS4g55tVF5G-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aX9zVHqTgjS4g55tVF5G-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=#EAF1FA;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;RESEARCH QUESTION&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;Among AI-related job postings,&lt;br&gt;how are non-AI skills and department&lt;br&gt;associated with posted salary,&lt;br&gt;&lt;div dir=&quot;ltr&quot;&gt;accounting for other job characteristics?&lt;/div&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="26" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-14" edge="1" parent="1" source="aX9zVHqTgjS4g55tVF5G-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aX9zVHqTgjS4g55tVF5G-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=light-dark(#EAF4EE,#EAF4EE);" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;DATA &amp;amp; MEASUREMENT&lt;br&gt;&lt;br&gt;USD annual-pay postings: n = 4,846&lt;br&gt;Outcome: salary midpoint&lt;br&gt;Predictors: non-AI skills, department&lt;br&gt;Controls: job characteristics&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="412" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-15" edge="1" parent="1" source="aX9zVHqTgjS4g55tVF5G-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970.5" y="460.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=#F0ECF8;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;METHOD&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;br&gt;&lt;div dir=&quot;ltr&quot;&gt;XGBoost predicts log salary&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Benchmarks: Linear Regression&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;and training-set median salary&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Training-only feature encoding&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;SHAP interpretation&lt;/div&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="798" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-19" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="aX9zVHqTgjS4g55tVF5G-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="198.5" y="391" />
+              <mxPoint x="498.3" y="391" />
+            </Array>
+            <mxPoint x="198.5" y="460.9999999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-33" connectable="0" parent="aX9zVHqTgjS4g55tVF5G-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Revise measurement&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.8191" y="1" as="geometry">
+            <mxPoint x="-77" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-20" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="aX9zVHqTgjS4g55tVF5G-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="284.8" y="441" />
+              <mxPoint x="884.3" y="441" />
+            </Array>
+            <mxPoint x="284.7500000000002" y="460.9999999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-34" connectable="0" parent="aX9zVHqTgjS4g55tVF5G-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 15px;&quot; face=&quot;Times New Roman&quot;&gt;Revise modeling&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2005" y="-2" as="geometry">
+            <mxPoint x="48" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-17" edge="1" parent="1" source="aX9zVHqTgjS4g55tVF5G-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="371" y="551.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=#EAF4EE;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;CURRENT EVIDENCE&lt;br&gt;&lt;br&gt;&lt;div dir=&quot;ltr&quot;&gt;XGBoost: MAE $38,661; R² = 0.133&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Outperforms both benchmarks&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Top SHAP features: product-management,&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;recruiting, robotics&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Predictive importance, not causal effects&lt;/div&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="412" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="tVjyR-gpBxepHBDeUHnj-1" edge="1" parent="1" source="aX9zVHqTgjS4g55tVF5G-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aX9zVHqTgjS4g55tVF5G-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=#F0ECF8;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 20px;&quot;&gt;EVALUATION&lt;/span&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;&lt;br style=&quot;&quot;&gt;&lt;/font&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;Chronological split:&lt;/font&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;2,069 training / 568 test postings&lt;/font&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;MAE and RMSE in USD; R²&lt;/font&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;SHAP: 500 test postings&lt;/font&gt;&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 20px;&quot;&gt;Ranking stability across training windows&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="798" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Garamond;fontSize=14;fillColor=#FFF1E3;" value="&lt;div dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 20px;&quot; face=&quot;Times New Roman&quot;&gt;NEXT REVISION&lt;br&gt;&lt;br&gt;&lt;div dir=&quot;ltr&quot;&gt;Audit unusual salary values&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Refine department labels&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Compare individual versus grouped skills&lt;/div&gt;&lt;div dir=&quot;ltr&quot;&gt;Validate on later data and unseen companies&lt;/div&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="181" width="345" x="26" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="aX9zVHqTgjS4g55tVF5G-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=27;" value="&lt;div&gt;Research Framework for Salaries in AI-Related Jobs&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="610" x="279.5" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
