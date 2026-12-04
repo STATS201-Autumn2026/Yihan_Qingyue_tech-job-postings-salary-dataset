@@ -2,7 +2,7 @@
   "repository": "DKU-STATS201-Autumn2026/Yihan_Qingyue_tech-job-postings-salary-dataset",
   "configuration": "L",
   "revision": "8e89cbb137e8b4ca40ac4f0ed6756ad6468c4c35",
-  "run_time_utc": "2026-11-29T13:46:51.067166+00:00",
+  "run_time_utc": "2026-12-04T15:22:23.504421+00:00",
   "python_version": "3.13.18",
   "package_versions": {
     "datasets": "4.8.5",
@@ -13,16 +13,16 @@
   "ai_skill_tags": [
     "computer-vision",
     "deep-learning",
-    "llm",
     "machine-learning",
     "nlp",
     "pytorch",
     "scikit-learn",
+    "spark",
     "tensorflow"
   ],
   "original_rows": 394300,
-  "cleaned_rows": 7122,
-  "usd_annual_rows": 6106,
+  "cleaned_rows": 5630,
+  "usd_annual_rows": 4846,
   "required_nonmissing_fields": [
     "department",
     "title",

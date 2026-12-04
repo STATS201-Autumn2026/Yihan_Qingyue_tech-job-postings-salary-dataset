@@ -1,0 +1,82 @@
+Feature,Training window: 80%,Training window: 90%,Training window: 100%
+department_autonomy software,20.0,22.0,22.0
+department_engineering,15.0,18.0,21.0
+department_finance & accounting : finance : finance,33.0,27.0,30.0
+department_infrequent_sklearn,40.0,23.0,16.0
+department_product,,44.0,42.0
+department_product & engineering,61.0,54.0,51.0
+department_sales,,,70.0
+department_software : software platform,,,70.0
+department_software engineering,67.0,67.0,70.0
+department_tactical recon & strike,65.0,63.0,70.0
+employment_type_full_time,6.0,4.0,8.0
+employment_type_infrequent_sklearn,23.0,25.0,28.0
+is_remote_False,11.0,15.0,14.0
+is_remote_True,24.0,20.0,27.0
+location_Canada,21.0,21.0,17.0
+location_United States,14.0,10.0,12.0
+location_infrequent_sklearn,10.0,12.0,13.0
+skill: accounting,67.0,61.0,25.0
+skill: airflow,67.0,65.0,55.0
+skill: ansible,,67.0,70.0
+skill: aws,17.0,16.0,19.0
+skill: azure,54.0,55.0,46.0
+skill: bigquery,67.0,67.0,70.0
+skill: c#,63.0,67.0,66.0
+skill: c++,4.0,6.0,4.0
+skill: ci-cd,53.0,37.0,59.0
+skill: communication,8.0,9.0,7.0
+skill: crm,28.0,30.0,41.0
+skill: customer-success,22.0,26.0,24.0
+skill: data-engineering,27.0,17.0,20.0
+skill: data-science,35.0,39.0,36.0
+skill: databricks,67.0,57.0,61.0
+skill: dbt,50.0,56.0,63.0
+skill: devops,34.0,66.0,54.0
+skill: docker,32.0,38.0,32.0
+skill: elasticsearch,59.0,62.0,70.0
+skill: embedded,25.0,24.0,26.0
+skill: etl,26.0,33.0,34.0
+skill: excel,9.0,8.0,9.0
+skill: gcp,51.0,49.0,57.0
+skill: gis,67.0,67.0,70.0
+skill: git,45.0,45.0,53.0
+skill: go,55.0,67.0,64.0
+skill: hardware,57.0,52.0,58.0
+skill: java,52.0,51.0,50.0
+skill: javascript,38.0,40.0,49.0
+skill: kafka,67.0,67.0,69.0
+skill: kotlin,46.0,34.0,31.0
+skill: kubernetes,44.0,53.0,38.0
+skill: legal,47.0,41.0,40.0
+skill: linux,39.0,47.0,48.0
+skill: llm,5.0,7.0,6.0
+skill: looker,56.0,59.0,56.0
+skill: microservices,62.0,67.0,67.0
+skill: node.js,58.0,60.0,60.0
+skill: nosql,49.0,46.0,43.0
+skill: numpy,67.0,67.0,70.0
+skill: pandas,67.0,67.0,70.0
+skill: power-bi,30.0,28.0,23.0
+skill: product-management,2.0,1.0,1.0
+skill: project-management,7.0,5.0,5.0
+skill: python,16.0,11.0,10.0
+skill: qa-testing,64.0,58.0,68.0
+skill: react,48.0,43.0,47.0
+skill: recruiting,1.0,2.0,2.0
+skill: rest-api,,,65.0
+skill: robotics,3.0,3.0,3.0
+skill: rust,36.0,36.0,35.0
+skill: sales,18.0,19.0,18.0
+skill: salesforce,12.0,14.0,15.0
+skill: sap,60.0,67.0,70.0
+skill: scala,31.0,42.0,44.0
+skill: security,41.0,29.0,33.0
+skill: snowflake,66.0,64.0,62.0
+skill: sql,19.0,31.0,37.0
+skill: statistics,13.0,13.0,11.0
+skill: tableau,43.0,48.0,52.0
+skill: terraform,37.0,35.0,39.0
+skill: typescript,42.0,50.0,45.0
+skill: ui-ux,29.0,32.0,29.0
+title_infrequent_sklearn,67.0,67.0,70.0

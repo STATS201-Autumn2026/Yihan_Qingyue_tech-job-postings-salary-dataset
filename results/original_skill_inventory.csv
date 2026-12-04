@@ -12,7 +12,7 @@ customer-success,19063,False
 ci-cd,18063,False
 machine-learning,17598,True
 crm,17423,False
-llm,17130,True
+llm,17130,False
 azure,14454,False
 salesforce,13698,False
 typescript,13451,False
@@ -32,7 +32,7 @@ ui-ux,8881,False
 linux,8685,False
 robotics,8530,False
 statistics,7738,False
-spark,7410,False
+spark,7410,True
 terraform,7317,False
 c++,7285,False
 git,7263,False

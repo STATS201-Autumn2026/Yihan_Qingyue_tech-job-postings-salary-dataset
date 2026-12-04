@@ -1,0 +1,82 @@
+Feature,Mean absolute SHAP
+skill: product-management,0.036066465
+skill: recruiting,0.033265296
+skill: robotics,0.029084342
+skill: c++,0.023312112
+skill: project-management,0.02088682
+skill: llm,0.019833345
+skill: communication,0.01979444
+employment_type_full_time,0.019611744
+skill: excel,0.014093523
+skill: python,0.013406981
+skill: statistics,0.013137673
+location_United States,0.012978291
+location_infrequent_sklearn,0.011910972
+is_remote_False,0.011067973
+skill: salesforce,0.009633497
+department_infrequent_sklearn,0.009632284
+location_Canada,0.00880126
+skill: sales,0.007470608
+skill: aws,0.007011456
+skill: data-engineering,0.0065513323
+department_engineering,0.006079583
+department_autonomy software,0.004701701
+skill: power-bi,0.00459856
+skill: customer-success,0.003753806
+skill: accounting,0.0029756236
+skill: embedded,0.0029574498
+is_remote_True,0.002705814
+employment_type_infrequent_sklearn,0.0026684534
+skill: ui-ux,0.0025895936
+department_finance & accounting : finance : finance,0.00247837
+skill: kotlin,0.002231547
+skill: docker,0.002053028
+skill: security,0.0019851453
+skill: etl,0.0019365461
+skill: rust,0.0018376008
+skill: data-science,0.0016834494
+skill: sql,0.0016058368
+skill: kubernetes,0.0013702364
+skill: terraform,0.0013206829
+skill: legal,0.0013179084
+skill: crm,0.0011478215
+department_product,0.0010130963
+skill: nosql,0.0010027359
+skill: scala,0.0010016161
+skill: typescript,0.0009091722
+skill: azure,0.00083799986
+skill: react,0.0008246671
+skill: linux,0.00081814965
+skill: javascript,0.00074803573
+skill: java,0.0006666378
+department_product & engineering,0.00042311384
+skill: tableau,0.00042193758
+skill: git,0.00035286808
+skill: devops,0.00035249887
+skill: airflow,0.00033649954
+skill: looker,0.00027401437
+skill: gcp,0.00022437835
+skill: hardware,0.00020804374
+skill: ci-cd,0.00020417265
+skill: node.js,0.00020206967
+skill: databricks,0.00019888903
+skill: snowflake,0.0001445128
+skill: dbt,0.00014085343
+skill: go,0.00012260416
+skill: rest-api,7.298103e-05
+skill: c#,5.714068e-05
+skill: microservices,4.987388e-05
+skill: qa-testing,4.3002798e-05
+skill: kafka,3.472834e-05
+department_sales,0.0
+department_software : software platform,0.0
+department_software engineering,0.0
+department_tactical recon & strike,0.0
+title_infrequent_sklearn,0.0
+skill: elasticsearch,0.0
+skill: bigquery,0.0
+skill: ansible,0.0
+skill: gis,0.0
+skill: numpy,0.0
+skill: pandas,0.0
+skill: sap,0.0

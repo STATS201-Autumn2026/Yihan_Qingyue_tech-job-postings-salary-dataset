@@ -1,648 +1,582 @@
 department,postings,median_salary,mean_salary
-engineering,1215,215000.0,220023.4905349794
-product,205,200000.0,208359.1219512195
-marketing,118,162500.0,160771.38135593222
-sales,118,193750.0,206803.9661016949
-research,101,292500.0,290139.77722772275
-operations,84,154250.0,151451.3392857143
-it,64,162125.0,172076.5234375
-gtm,55,185000.0,193336.36363636365
-customer success,55,157500.0,151636.36363636365
-software,53,215000.0,205264.15094339623
-epd,51,247500.0,236794.11764705883
-software engineering,50,191500.0,190846.125
-go to market,47,237500.0,219528.72340425532
+engineering,836,215000.0,221711.48983253588
+product,106,201250.0,210361.79245283018
+research,92,297500.0,291300.1902173913
+sales,66,168750.0,171353.57575757575
+marketing,62,175000.0,164964.7258064516
+operations,56,140000.0,146329.4642857143
+software,48,215500.0,209145.83333333334
+it,48,150000.0,162726.35416666666
+epd,48,247500.0,233781.25
 tactical recon & strike,47,193000.0,198106.3829787234
-product & engineering,46,165000.0,176750.0
-data science,46,205000.0,213411.95652173914
-finance,37,192500.0,188449.63513513515
+data science,45,205000.0,212543.33333333334
+software engineering,43,191500.0,189542.0058139535
+all cost centers,37,238500.0,241254.5945945946
 autonomy software,36,266000.0,273000.0
-technology,34,197750.0,195733.82352941178
-product management & alliances - na,33,120000.0,129393.93939393939
-data,30,195950.0,184345.0
+gtm,35,195000.0,201228.57142857142
+product & engineering,34,156250.0,167514.70588235295
+customer success,30,160000.0,162733.33333333334
 software : software platform,30,193000.0,203416.66666666666
-product management,29,202500.0,213005.1724137931
+data,29,195000.0,176218.9655172414
 finance & accounting : finance : finance,28,114500.0,137125.0
-customer experience,26,152500.0,165615.38461538462
-r&d,26,223500.0,216701.92307692306
-scaling,25,339000.0,342920.0
-"engineering, product & design",25,228000.0,227684.0
-applied ai,24,325250.0,334541.6666666667
 cloud go-to-market (gtm),24,160000.0,163229.16666666666
-growth,24,160000.0,161833.33333333334
-people,22,170750.0,177040.9090909091
+scaling,24,339000.0,348458.3333333333
+finance,23,194750.0,201418.97826086957
+people,22,167875.0,174631.81818181818
+technology,22,190000.0,187940.9090909091
+product management,21,196500.0,203233.33333333334
 mission systems : battlespace awareness engineering,21,167000.0,170904.7619047619
+applied ai,21,311500.0,333952.38095238095
 machine learning,21,215000.0,228607.14285714287
-g&a,20,203250.0,189925.0
 software systems,20,254000.0,253450.0
-legal,20,230000.0,210700.0
-air dominance & strike : mission engineering : systems engineering,19,193000.0,201078.94736842104
+r&d,20,221500.0,212462.5
+dev,19,167500.0,162105.26315789475
 air dominance & strike : air dominance & strike engineering : mission software engineering,19,193000.0,200684.2105263158
-commercial,18,167500.0,166499.44444444444
+air dominance & strike : mission engineering : systems engineering,19,193000.0,201078.94736842104
 hardware platform : hardware test operations : hardware test operations,18,170000.0,159138.88888888888
-forward deployed engineering,18,205000.0,196777.77777777778
-revenue,18,167562.5,165493.05555555556
+customer experience,18,152500.0,159361.11111111112
+go to market,17,237500.0,234800.0
 software platforms and product,17,191500.0,216147.0588235294
-tech,17,182500.0,182411.76470588235
-research & development,17,170000.0,184245.67647058822
 maritime & maneuver dominance : maneuver dominance engineering : md - me,16,170000.0,189343.75
-legal engineering,16,275000.0,288375.0
-core operations : eh&s : eh&s,15,130500.0,127666.66666666667
-algorithms & data,15,250750.0,266966.6666666667
-hardware,15,175000.0,173010.6
+data engineering,16,257995.0,253957.09375
 maritime & maneuver dominance : maneuver dominance engineering : mission software engineering,15,222000.0,225300.0
-safety systems,15,370000.0,364233.3333333333
-security,15,245000.0,240653.33333333334
-delivery & customer success,15,188050.0,184190.0
+product management & alliances - na,15,120000.0,127666.66666666667
+algorithms & data,15,250750.0,266966.6666666667
+core operations : eh&s : eh&s,15,130500.0,127666.66666666667
+hardware,15,175000.0,173010.6
+g&a,15,201500.0,189633.33333333334
+growth,15,152500.0,161100.0
 templates: eng,14,222000.0,218928.57142857142
-manufacturing : manufacturing engineering : manufacturing automation,14,160000.0,157321.42857142858
-research and development,14,172500.0,193357.14285714287
-hardware platform : hardware test operations : test & evaluation,14,131000.0,136607.14285714287
 afs : intelligence systems engineering : software - intelligence systems,14,170000.0,176071.42857142858
-core engineering,14,279203.25,269669.46428571426
-cloud engineering,14,237500.0,237721.7857142857
-value engineering,14,163500.0,169017.85714285713
+hardware platform : hardware test operations : test & evaluation,14,131000.0,136607.14285714287
+manufacturing : manufacturing engineering : manufacturing automation,14,160000.0,157321.42857142858
 15-software engineering,14,167885.0,162531.7857142857
-technology and innovation,13,192500.0,205674.61538461538
-automation,13,238500.0,258846.15384615384
-hardware platform : hardware engineering services,13,164500.0,163423.07692307694
-hardware platform : core technology products,13,222000.0,195653.84615384616
-business & operations,13,110000.0,96153.84615384616
-core operations : real estate & facilities : facilities,13,114500.0,126192.30769230769
-"engineering, infrastructure and operations",13,242150.0,247423.07692307694
 afs : space engineering,13,193000.0,186307.6923076923
-monetization,12,280260.25,296965.5833333333
-design,12,245750.0,247035.20833333334
-connected warfare : mission command engineering : mission software engineering,12,209500.0,216583.33333333334
+hardware platform : hardware engineering services,13,164500.0,163423.07692307694
+safety systems,13,370000.0,362576.92307692306
+hardware platform : core technology products,13,222000.0,195653.84615384616
+tech,13,195000.0,197384.61538461538
+technology and innovation,13,192500.0,207661.15384615384
+core operations : real estate & facilities : facilities,13,114500.0,126192.30769230769
+revenue,13,161250.0,150586.53846153847
+business & operations,13,110000.0,96153.84615384616
+research & development,12,165000.0,168243.08333333334
 air dominance & strike : autonomous airpower engineering,12,193000.0,201083.33333333334
+core engineering,12,285218.5,293781.0416666667
+connected warfare : mission command engineering : mission software engineering,12,209500.0,216583.33333333334
 finance & accounting : accounting : accounting,12,114500.0,139291.66666666666
-sales engineering,12,120347.5,114311.45833333333
-all cost centers,11,296850.0,270559.0909090909
+consulting,12,100000.0,168675.0
 front office,11,300000.0,300000.0
-hardware engineering,11,170000.0,189902.77272727274
-manufacturing : manufacturing,11,146500.0,146409.0909090909
+monetization,11,289530.5,299327.0
+cloud engineering,11,237500.0,241191.36363636365
+commercial,11,170000.0,170635.45454545456
 ai and data,11,190000.0,206181.81818181818
-afs : air defense engineering,11,193000.0,190772.72727272726
 afs : space engineering : mission software engineering,11,193000.0,201045.45454545456
-strategy & analytics,10,218850.0,220840.0
-programs : deployments : technical operations,10,134000.0,137200.0
+starlink network engineering,11,212500.0,187500.0
+manufacturing : manufacturing,11,146500.0,146409.0909090909
+afs : air defense engineering,11,193000.0,190772.72727272726
 afs : air defense engineering : software engineering,10,222000.0,213100.0
-starshield ai engineering,10,285000.0,240000.0
-manufacturing : manufacturing engineering : manufacturing engineering,10,170000.0,176850.0
-legal and business affairs,10,150000.0,162200.0
-mission systems : electromagnetic warfare engineering,10,193000.0,203700.0
-maritime & maneuver dominance : maneuver dominance engineering : field test engineering,10,170000.0,170800.0
-go-to-market,10,165000.0,169500.0
-computer vision,10,147500.0,151500.0
+data & analytics,10,174500.0,171805.0
+strategy & analytics,10,218850.0,220840.0
+research and development,10,205000.0,204500.0
 enterprise,10,132000.0,140535.0
-data engineering,10,295006.5,275839.8
-analyst,10,134000.0,152248.624
-technical staff,10,355000.0,345250.0
+programs : deployments : technical operations,10,134000.0,137200.0
+maritime & maneuver dominance : maneuver dominance engineering : field test engineering,10,170000.0,170800.0
+sales engineering,10,120347.5,112473.75
+mission systems : electromagnetic warfare engineering,10,193000.0,203700.0
+computer vision,10,147500.0,151500.0
+legal and business affairs,10,150000.0,162200.0
+manufacturing : manufacturing engineering : manufacturing engineering,10,170000.0,176850.0
 maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : software engineering,9,222000.0,233888.88888888888
-manufacturing : aerostructures production : aerostructures production,9,126000.0,121000.0
-mission systems : imaging engineering,9,129000.0,156500.0
-marketing & sales,9,170000.0,183333.33333333334
-maritime & maneuver dominance : maritime us engineering : maritime - software,9,222000.0,223666.66666666666
-autonomy & algorithms,9,212000.0,204388.88888888888
-research & engineering,9,300000.0,300000.0
-science,9,197500.0,206527.77777777778
 air dominance & strike : air dominance & strike engineering : mission systems engineering,9,193000.0,198777.77777777778
-afs : air defense engineering : mission operations,9,146500.0,149888.88888888888
+research & engineering,9,300000.0,300000.0
+autonomy & algorithms,9,212000.0,204388.88888888888
 air dominance & strike : air dominance & strike engineering : program management,9,193000.0,207111.11111111112
-core operations : security : corporate physical security,9,170000.0,164777.77777777778
-customer engineering,9,170000.0,171666.66666666666
-corporate technology : arsenalos : arsenal engineering,9,256000.0,256666.66666666666
-manufacturing : imaging production : imaging - supply chain,9,170000.0,157611.11111111112
-deployed engineering,9,240000.0,229722.22222222222
-data & analytics,9,175000.0,177005.55555555556
+mission systems : imaging engineering,9,129000.0,156500.0
 core operations : real estate & facilities : design & construction,9,167000.0,158666.66666666666
-delta,9,140000.0,152222.22222222222
-analytics,8,165000.0,168937.5
-platform,8,250000.0,243875.0
-air dominance & strike : air dominance & strike hardware : mechanical systems,8,151500.0,171500.0
-sprinter health,8,190000.0,200937.5
+core operations : security : corporate physical security,9,170000.0,164777.77777777778
+legal,9,192500.0,186777.77777777778
+delta,9,167500.0,166944.44444444444
+manufacturing : aerostructures production : aerostructures production,9,126000.0,121000.0
+manufacturing : imaging production : imaging - supply chain,9,170000.0,157611.11111111112
+afs : air defense engineering : mission operations,9,146500.0,149888.88888888888
+"engineering, infrastructure and operations",9,228950.0,245355.55555555556
+maritime & maneuver dominance : maritime us engineering : maritime - software,9,222000.0,223666.66666666666
+corporate technology : arsenalos : arsenal engineering,9,256000.0,256666.66666666666
+value engineering,9,150000.0,150194.44444444444
+technical staff,9,350000.0,330833.3333333333
+manufacturing : manufacturing operations : production operations,8,118500.0,118125.0
+manufacturing : manufacturing engineering : production test,8,160000.0,185125.0
+manufacturing : manufacturing : manufacturing,8,181500.0,213625.0
+machine learning & research,8,181250.0,161875.0
+data science & analytics,8,215000.0,214375.0
+hardware engineering,8,183465.25,187366.3125
 ai simulation,8,193200.0,201250.0
 sales and marketing : business development : maritime capture,8,222000.0,222000.0
-ai research & systems,8,312500.0,303437.5
-artificial intelligence,8,257500.0,253735.1875
-connected warfare,8,186000.0,183500.0
-engineering: infrastructure,8,327250.0,331000.0
-data science & analytics,8,215000.0,214375.0
-machine learning & research,8,181250.0,161875.0
-manufacturing : manufacturing operations : production operations,8,118500.0,118125.0
-manufacturing : manufacturing : manufacturing,8,181500.0,213625.0
-manufacturing : manufacturing engineering : production test,8,160000.0,185125.0
 maritime & maneuver dominance : maritime digital infrastructure : digital infrastructure engineering,8,196000.0,196000.0
-user operations,7,266000.0,254857.14285714287
-mach vehicles,7,172500.0,171071.42857142858
-epdd,7,205000.0,206071.42857142858
-"engineering, product, and design",7,222500.0,218571.42857142858
-data science and machine learning,7,210500.0,217107.14285714287
-"engineering, product, design",7,205000.0,198571.42857142858
+air dominance & strike : air dominance & strike hardware : mechanical systems,8,151500.0,171500.0
+connected warfare,8,186000.0,183500.0
+sales department,8,165000.0,162437.5
+analytics,8,165000.0,168937.5
+analyst,8,156267.0,160649.8125
+tvscientific,7,237952.0,245635.5
 programs : deployments : integrated product support,7,254500.0,251000.0
-sdma,7,212500.0,218714.2857142857
-starlink network engineering,7,145000.0,170357.14285714287
+platform,7,200000.0,215923.07142857142
+maritime & maneuver dominance : maneuver dominance engineering : md - ee,7,163500.0,169428.57142857142
+people : talent acquisition : mfg recruiting,7,193000.0,180285.7142857143
 people : talent acquisition : ta operations,7,170000.0,161428.57142857142
 air dominance & strike : air dominance & strike hardware : electrical engineering,7,150000.0,158571.42857142858
-air dominance & strike : air dominance & strike engineering : business operations,7,170000.0,171285.7142857143
-people : talent acquisition : mfg recruiting,7,193000.0,180285.7142857143
-verification & validation,7,236000.0,247571.42857142858
-software development,7,225000.0,208928.57142857142
-talent,7,180000.0,172428.57142857142
-hardware operations : supply chain : product sourcing engineering,7,170000.0,167142.85714285713
-hardware engineering : quality : quality engineering,7,170000.0,170000.0
 manufacturing : rocket motor systems production : supply chain,7,146500.0,145357.14285714287
-manufacturing : undersea reconnaissance & strike - production : manufacturing engineering,7,146500.0,142500.0
-oversight engineering,7,222907.0,238961.92857142858
-application software,7,142500.0,132142.85714285713
-deployment,7,150000.0,155714.2857142857
-consulting,7,195000.0,217728.57142857142
+air dominance & strike : air dominance & strike engineering : business operations,7,170000.0,171285.7142857143
+ai research & systems,7,312500.0,307500.0
+data science and machine learning,7,210500.0,217107.14285714287
 hardware platform : quality engineering : product quality engineering,7,146500.0,148571.42857142858
-engineering & product,7,173500.0,184428.57142857142
-maritime & maneuver dominance : maneuver dominance engineering : md - ee,7,163500.0,169428.57142857142
-energy & utilities,6,132050.0,134116.66666666666
-ds operations,6,149514.25,148668.41666666666
-data science and engineering,6,176500.0,184166.66666666666
-corporate technology : corporateos : people solutions,6,256000.0,241666.66666666666
-sales and marketing : design : design,6,150000.0,141500.0
-programs : deployments,6,221250.0,202916.66666666666
-technical operations,6,197750.0,204333.33333333334
-support,6,128250.0,143658.33333333334
-solutions & services,6,145000.0,150333.33333333334
+sprinter health,7,190000.0,198214.2857142857
+hardware operations : supply chain : product sourcing engineering,7,170000.0,167142.85714285713
+software development,7,225000.0,208928.57142857142
+"engineering, product, design",7,205000.0,195714.2857142857
+verification & validation,7,236000.0,247571.42857142858
+hardware engineering : quality : quality engineering,7,170000.0,170000.0
+security,7,183000.0,221828.57142857142
+sdma,7,212500.0,218714.2857142857
+mach vehicles,7,172500.0,171071.42857142858
+science,7,197500.0,201785.7142857143
+manufacturing : undersea reconnaissance & strike - production : manufacturing engineering,7,146500.0,142500.0
+2. civil aviation,6,206250.0,210416.66666666666
 product development and management,6,193500.0,193500.0
-people operations,6,155000.0,138583.33333333334
-gbo,6,168250.0,198583.33333333334
-connected warfare : edge compute & communications engineering : connected warfare mechanical design,6,170000.0,172333.33333333334
+programs : deployments,6,221250.0,202916.66666666666
 flight system integration,6,275775.5,263048.6666666667
-hai delivery ops,6,178000.0,168416.66666666666
-connected warfare : warfighter systems engineering : mechanical engineering,6,154750.0,152416.66666666666
-managed detection response and security operations,6,130500.0,131916.66666666666
-afs : counter intrusion engineering : technical program management,6,207500.0,207500.0
-air dominance & strike : air dominance & strike hardware : propulsion,6,256000.0,247833.33333333334
-sales and marketing : business development : air dominance & strike capture,6,222000.0,216916.66666666666
-air dominance & strike : autonomous airpower engineering : program management,6,193000.0,196833.33333333334
-mission systems : imaging engineering : imaging - electrical engineering,6,158500.0,162750.0
-maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : systems engineering,6,207500.0,203666.66666666666
-mission systems : battlespace awareness engineering : battlespace awareness radar,6,194000.0,186333.33333333334
-mission systems : battlespace awareness engineering : battlespace awareness robotics fusion,6,222000.0,228083.33333333334
-mission systems : battlespace awareness engineering : battlespace awareness c2 systems,6,167500.0,182416.66666666666
-mission systems : battlespace awareness engineering : battlespace awareness manufacturing,6,99000.0,99833.33333333333
-hardware platform : core technology products : actuators,6,150000.0,155333.33333333334
-business development,6,155000.0,170333.33333333334
+corporate technology : corporateos : people solutions,6,256000.0,241666.66666666666
 manufacturing engineering,6,208000.0,204666.66666666666
-afs : discovery engineering : bladerunner,6,209500.0,204333.33333333334
 maritime & maneuver dominance : heavy metal - engineering & operations,6,222000.0,228333.33333333334
+managed detection response and security operations,6,130500.0,131916.66666666666
 legal and business affairs : legal : legal,6,274500.0,263666.6666666667
+sales and marketing : business development : air dominance & strike capture,6,222000.0,216916.66666666666
+sales and marketing : design : design,6,150000.0,141500.0
+hardware platform : core technology products : actuators,6,150000.0,155333.33333333334
+afs : counter intrusion engineering : technical program management,6,207500.0,207500.0
+afs : discovery engineering : bladerunner,6,209500.0,204333.33333333334
+"engineering, product, and design",6,217500.0,215416.66666666666
+talent,6,185000.0,176166.66666666666
+design,6,210000.0,212583.33333333334
 hardware platform : hardware test operations : dev test,6,170000.0,160750.0
+data science and engineering,6,176500.0,184166.66666666666
+maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : systems engineering,6,207500.0,203666.66666666666
 corporate technology,6,190562.5,173687.5
-echo,6,140000.0,140000.0
-product development,5,172500.0,174000.0
-product & design,5,220000.0,221124.4
-post sales,5,150000.0,142000.0
-pmo,5,235000.0,238800.0
-air dominance & strike : air dominance & strike hardware : air vehicle structures,5,150000.0,146900.0
-air dominance & strike : air dominance & strike hardware : low observables / survivability,5,150000.0,147900.0
-programs : demand & supply planning : demand & supply planning,5,222000.0,203000.0
-professional services,5,192200.0,186580.0
-recruiting,5,142500.0,157826.5
-afs : air defense engineering : chief engineering,5,150000.0,167200.0
-risk,5,155000.0,146700.0
-systems,5,160000.0,168132.4
-1. defense,5,200000.0,221500.0
-zero trust exchange,5,187000.0,203450.0
-all cost center,5,210715.0,195058.0
-maritime & maneuver dominance : maneuver dominance engineering : program management,5,171000.0,168800.0
-business applications,5,209000.0,216600.0
-business operations : business operations : analytics,5,193000.0,194200.0
-business,5,182500.0,179200.0
-manufacturing : heavy metal - production : manufacturing engineering,5,150000.0,136400.0
+mission systems : battlespace awareness engineering : battlespace awareness manufacturing,6,99000.0,99833.33333333333
+mission systems : battlespace awareness engineering : battlespace awareness robotics fusion,6,222000.0,228083.33333333334
+air dominance & strike : air dominance & strike hardware : propulsion,6,256000.0,247833.33333333334
+mission systems : battlespace awareness engineering : battlespace awareness c2 systems,6,167500.0,182416.66666666666
+robotics,6,191218.75,184468.75
+mission systems : battlespace awareness engineering : battlespace awareness radar,6,194000.0,186333.33333333334
+air dominance & strike : autonomous airpower engineering : program management,6,193000.0,196833.33333333334
+connected warfare : warfighter systems engineering : mechanical engineering,6,154750.0,152416.66666666666
+mission systems : imaging engineering : imaging - electrical engineering,6,158500.0,162750.0
+connected warfare : edge compute & communications engineering : connected warfare mechanical design,6,170000.0,172333.33333333334
+business development,6,168000.0,174666.66666666666
+performance,6,82500.0,82500.0
+artificial intelligence,6,269940.75,271646.9166666667
+underwriting,5,182500.0,176800.0
 automated driving advanced development,5,219375.0,224250.0
-app modernization eng,5,162000.0,191800.0
-maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations,5,193000.0,204600.0
-air dominance & strike : mission engineering : operations analysis,5,183000.0,181300.0
-mission systems : battlespace awareness engineering : battlespace awareness air & missile defense,5,221000.0,215100.0
-air dominance & strike : autonomous airpower engineering : chief engineering,5,295000.0,260000.0
-people & talent,5,145000.0,153400.0
-architecture research lab (arl),5,285000.0,280200.0
-global product r&d center,5,245000.0,248500.0
-hardware platform : configuration management and engineering systems : configuration management,5,130500.0,150400.0
-enterprise operations,5,240000.0,273000.0
-connected warfare : edge compute & communications engineering : architecture,5,186000.0,178800.0
-deployment strategists,5,202500.0,219000.0
-development,5,245000.0,247400.0
-direct procurement,5,182500.0,179700.0
-consumer products,5,309000.0,356900.0
-agi computing lab,5,208000.0,201000.0
-defense,5,190000.0,191000.0
-core operations : security : industrial and special program security,5,129000.0,128500.0
+programs : demand & supply planning : demand & supply planning,5,222000.0,203000.0
+business operations : business operations : analytics,5,193000.0,194200.0
 core operations : security : counterintelligence,5,150000.0,135800.0
-corporate technology : product security : product security,5,204500.0,197600.0
-credit,5,185000.0,193600.0
-corporate technology : corporateos,5,150000.0,150000.0
-corporate technology : corporateos : finance solutions,5,170000.0,169900.0
+maritime & maneuver dominance : maneuver dominance engineering : program management,5,171000.0,168800.0
+core operations : security : industrial and special program security,5,129000.0,128500.0
+maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations,5,193000.0,204600.0
+connected warfare : edge compute & communications engineering : architecture,5,186000.0,178800.0
+air dominance & strike : autonomous airpower engineering : chief engineering,5,295000.0,260000.0
+air dominance & strike : mission engineering : operations analysis,5,183000.0,181300.0
+air dominance & strike : air dominance & strike hardware : low observables / survivability,5,150000.0,147900.0
 corporate technology : arsenalos,5,193000.0,191700.0
-tvscientific,5,237952.0,251855.4
-trust based solutions,5,172500.0,179700.0
-2. civil aviation,5,200000.0,205000.0
-46-machining production,4,145367.5,136280.0
-integration & test,4,162500.0,154875.0
-afs : discovery engineering : discovery engineering,4,248750.0,258375.0
-afs : intelligence systems engineering,4,196000.0,191000.0
-corporate technology : infrastructure engineering : network engineering,4,196000.0,191000.0
-corporate technology : business operations,4,144750.0,144750.0
-corporate technology : business systems : business systems engineering,4,222000.0,222000.0
-manufacturing : aerostructures production : supply chain,4,137750.0,131250.0
-manufacturing : manufacturing : production operations,4,100000.0,100000.0
-manufacturing : manufacturing engineering : manufacturing development,4,169750.0,169750.0
-manufacturing : undersea dominance - production : manufacturing engineering,4,137750.0,137750.0
-information technology - corporate,4,157500.0,161875.0
-infra & platform engineering,4,142500.0,142500.0
-manufacturing : undersea dominance - production : supply chain,4,132750.0,131750.0
-atg,4,275198.5,263092.75
-autonomy,4,185000.0,179375.0
-hardware platform : hardware engineering services : lethality,4,193000.0,182250.0
-hardware platform : hardware engineering services : materials engineering,4,170000.0,160250.0
-bci applications,4,211750.0,215625.0
-clinical,4,240000.0,233125.0
-clinical development,4,287750.0,325500.0
-hardware platform : hardware engineering services : electrical engineering design,4,212500.0,223375.0
+air dominance & strike : air dominance & strike hardware : air vehicle structures,5,150000.0,146900.0
+marketing & pr,5,197500.0,186500.0
+consumer products,5,309000.0,356900.0
+mission systems : battlespace awareness engineering : battlespace awareness air & missile defense,5,221000.0,215100.0
+technical operations,5,211500.0,225000.0
+business applications,5,209000.0,216600.0
+product operations,5,180000.0,144000.0
+hardware platform : configuration management and engineering systems : configuration management,5,130500.0,150400.0
+direct procurement,5,182500.0,179700.0
+depositions,5,85000.0,85000.0
+development,5,244000.0,230400.0
+"engineering, product & design",5,248200.0,260520.0
+corporate technology : corporateos : finance solutions,5,170000.0,169900.0
+afs : air defense engineering : chief engineering,5,150000.0,167200.0
+elc,5,39500.0,49100.0
+defense,5,190000.0,191000.0
+corporate technology : product security : product security,5,204500.0,197600.0
+corporate technology : corporateos,5,150000.0,150000.0
+credit,5,185000.0,193600.0
+manufacturing : heavy metal - production : manufacturing engineering,5,150000.0,136400.0
+1. defense,5,200000.0,221500.0
+pmo,5,235000.0,238800.0
+trust based solutions,5,172500.0,170400.0
+revenue support,4,79775.0,89787.5
+mission systems : electromagnetic warfare engineering : electronic warfare,4,170000.0,178000.0
+people : people business partners,4,171500.0,171500.0
 maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : field test engineering,4,130500.0,127750.0
 maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : program & product management,4,193000.0,182250.0
-hardware operations : supply chain : material flow engineering,4,150500.0,156250.0
-hardware operations : supply chain : procurement,4,160000.0,160500.0
-amer engineering,4,287500.0,310625.0
-analytics & engineering,4,212500.0,219375.0
-mission systems : electromagnetic warfare engineering : electronic warfare,4,170000.0,178000.0
-gtm ops & enable,4,158000.0,158000.0
-mission systems : electromagnetic warfare engineering : ew rf,4,222000.0,209000.0
-motion planning,4,175000.0,190000.0
-general & administrative,4,238055.75,238190.375
-nondestructive evaluation - engineering,4,145000.0,147500.0
 corporate operations : corporate operations : cao office,4,130500.0,123250.0
-afs : space engineering : electrical engineering,4,196000.0,191000.0
-afs : space engineering : gnc & simulation engineering,4,207500.0,207500.0
-afs : space engineering : space engineering,4,256250.0,239250.0
-starshield software engineering,4,137500.0,136875.0
-starship software engineering,4,197500.0,197500.0
-open jobs,4,172750.0,167687.5
-partnerships,4,200000.0,200625.0
-"air dominance & strike : air dominance & strike vehicle software : guidance, navigation & control (gnc)",4,209500.0,200750.0
-falcon and dragon avionics & software engineering,4,135000.0,149375.0
-people : people business partners,4,171500.0,171500.0
+corporate technology : arsenalos : engineering solutions,4,150000.0,150000.0
+mission systems : electromagnetic warfare engineering : ew rf,4,222000.0,209000.0
+raptor chamber and nozzle - engineering,4,107500.0,107500.0
+product engineering,4,177500.0,176250.0
 connected warfare : edge compute & communications engineering : ecc next,4,170000.0,181250.0
+motion planning,4,175000.0,190000.0
+clinical development,4,287750.0,325500.0
 power markets,4,172500.0,171250.0
-product & operations,4,157500.0,157500.0
-engineering team,4,230000.0,231875.0
+r&d operations,4,210000.0,218750.0
+quantitative research,4,250000.0,250000.0
+nondestructive evaluation - engineering,4,145000.0,147500.0
+"air dominance & strike : air dominance & strike vehicle software : guidance, navigation & control (gnc)",4,209500.0,200750.0
 air dominance & strike : air dominance & strike hardware : aerodynamics & performance,4,181500.0,181500.0
-"product, design, & analytics",4,160500.0,160000.0
-software : software platform : dope,4,222000.0,222000.0
+atg,4,275198.5,263092.75
+analytics & engineering,4,212500.0,219375.0
+architecture research lab (arl),4,285000.0,265750.0
+epdd,4,202500.0,198750.0
+46-machining production,4,145367.5,136280.0
+business,4,183750.0,183375.0
+program management,4,195000.0,205000.0
+falcon and dragon avionics & software engineering,4,135000.0,149375.0
+5151 software systems cos,4,141250.0,167500.0
+technical program management,4,231750.0,263000.0
+early childhood,4,18550.0,18550.0
+starship software engineering,4,197500.0,197500.0
+starshield software engineering,4,137500.0,136875.0
+starshield ai engineering,4,228750.0,228750.0
+hardware operations : supply chain : procurement,4,160000.0,160500.0
+hardware operations : supply chain : material flow engineering,4,150500.0,156250.0
+afs : space engineering : space engineering,4,256250.0,239250.0
+agi computing lab,4,208000.0,208250.0
 software : software platform : lattice sdk,4,186000.0,186000.0
 software quality assurance,4,185250.0,191875.0
-program management,4,195000.0,205000.0
-dev,4,172500.0,172500.0
+afs : intelligence systems engineering,4,196000.0,191000.0
+afs : discovery engineering : discovery engineering,4,248750.0,258375.0
+hardware platform : hardware engineering services : lethality,4,193000.0,182250.0
+hardware platform : hardware engineering services : materials engineering,4,170000.0,160250.0
+hardware platform : hardware engineering services : electrical engineering design,4,212500.0,223375.0
 dram design lab (ddl),4,285000.0,265750.0
-quantitative research,4,250000.0,250000.0
-r&d operations,4,210000.0,218750.0
-raptor chamber and nozzle - engineering,4,107500.0,107500.0
-revenue operations,4,142000.0,142875.0
-revenue support,4,79775.0,89787.5
-sales enablement programs,4,163750.0,165625.0
+infra & platform engineering,4,142500.0,142500.0
+deployment,4,150000.0,150000.0
 data collection,4,5.0,5.125
-ai security dept,4,213562.5,219140.625
-ai strategy,4,131250.0,145000.0
-ai/ml,4,200000.0,200000.0
-science & engineering,4,268750.0,257500.0
 securities,4,265000.0,263750.0
-5151 software systems cos,4,141250.0,167500.0
-corporate technology : arsenalos : engineering solutions,4,150000.0,150000.0
+afs : space engineering : electrical engineering,4,196000.0,191000.0
 corporate technology : arsenalos : software product & design,4,193000.0,193000.0
-36000 - creative services,4,83700.0,84012.5
-technical program management,4,231750.0,263000.0
-corporate technology : corporateos : corporate data & engineering,3,193000.0,193000.0
-corporate technology : corporate technology platform : platform engineering,3,193000.0,205000.0
+afs : space engineering : gnc & simulation engineering,4,207500.0,207500.0
+manufacturing : undersea dominance - production : manufacturing engineering,4,137750.0,137750.0
+manufacturing : manufacturing : production operations,4,100000.0,100000.0
+manufacturing : manufacturing engineering : manufacturing development,4,169750.0,169750.0
+corporate technology : infrastructure engineering : network engineering,4,196000.0,191000.0
+manufacturing : undersea dominance - production : supply chain,4,132750.0,131750.0
+sales enablement programs,4,163750.0,165625.0
+ai/ml,4,200000.0,200000.0
+corporate technology : business operations,4,144750.0,144750.0
+corporate technology : business systems : business systems engineering,4,222000.0,222000.0
+automation,4,239750.0,227250.0
+customer service,4,54250.0,54375.0
+bci applications,4,211750.0,215625.0
+"product, design, & analytics",4,160500.0,160000.0
+software : software platform : dope,4,222000.0,222000.0
+manufacturing : aerostructures production : supply chain,4,137750.0,131250.0
+18-manufacturing engineering,3,169700.0,160330.0
+travel tech,3,250000.0,266666.6666666667
+56-supply chain,3,123547.5,145120.83333333334
+account management,3,105000.0,109166.66666666667
+experience,3,223489.0,241073.83333333334
 41-production management,3,158630.0,150970.0
-technical project management,3,176250.0,169166.66666666666
-information technology,3,207250.0,189564.0116666667
-information security,3,150000.0,140000.0
-indirect procurement,3,192500.0,211333.33333333334
-implementation,3,125000.0,145000.0
-manufacturing : quality control : production operations,3,100000.0,105666.66666666667
-data & ai consulting,3,166500.0,177666.66666666666
-ai generation engine,3,225400.0,216200.0
-ai digital solutions,3,158400.0,153600.0
-builder,3,229400.0,229400.0
-afs : intelligence systems engineering : deployment operations,3,170000.0,187333.33333333334
+far.ai,3,132500.0,122500.0
 80-business development,3,183230.0,185466.66666666666
-tech delivery office,3,145350.0,143150.0
-talent acquisition,3,142500.0,120833.33333333333
-tactical recon & strike : tactical recon & strike engineering : software,3,256000.0,227333.33333333334
-manufacturing : imaging production : imaging - quality manufacturing,3,193000.0,185666.66666666666
-hardware platform : quality engineering : system safety engineering,3,193000.0,202666.66666666666
-hardware platform : quality engineering : reliability engineering,3,222000.0,212333.33333333334
-robotics,3,197437.5,200604.16666666666
-revenue and success,3,252500.0,240833.33333333334
-sensor intelligence,3,182500.0,182500.0
-hardware platform : quality engineering,3,146500.0,137500.0
-hardware platform : hardware test operations : rapid integration & test,3,193000.0,187833.33333333334
-manufacturing : undersea dominance - production : quality engineering,3,101500.0,115666.66666666667
-systems engineering,3,212500.0,199090.66666666666
-customer operations,3,183500.0,199500.0
-credit risk management,3,134500.0,158500.0
-hardware operations : supply chain : global sourcing & supplier development,3,222000.0,212333.33333333334
+technical staff - ml,3,312500.0,300000.0
+technical staff - engineering,3,240000.0,238333.33333333334
+people & talent,3,145000.0,143333.33333333334
+algo,3,650000.0,545833.3333333334
+oversight engineering,3,250271.0,256081.83333333334
+open jobs,3,151500.0,156166.66666666666
+people operations,3,120000.0,122166.66666666667
+expert evaluations & benchmarking,3,157500.0,169166.66666666666
+enterprise applications,3,211000.0,197000.0
+53-people operations,3,129725.0,118901.66666666667
+production,3,130000.0,137500.0
+autonomy,3,185000.0,189166.66666666666
+builder,3,229400.0,229400.0
+product & experience,3,180000.0,180000.0
+places and build,3,179500.0,184833.33333333334
+pisgah,3,75000.0,64166.666666666664
+application software,3,115000.0,115833.33333333333
+app modernization eng,3,157500.0,149333.33333333334
+core product & platform,3,339000.0,339000.0
 maritime & maneuver dominance : undersea dominance - engineering & operations,3,222000.0,233333.33333333334
-corporate technology : information security : product security,3,193000.0,194166.66666666666
-hardware engineering : quality,3,170000.0,170000.0
-gtm/revenue,3,145000.0,160833.33333333334
-engineering & operations,3,187500.0,181666.66666666666
-sales and marketing : business development : mission systems capture,3,222000.0,233333.33333333334
+air dominance & strike : air dominance & strike hardware : electrical integration,3,170000.0,163333.33333333334
+air dominance & strike : air dominance & strike hardware : emc engineering,3,150000.0,156666.66666666666
 sales and marketing : business development : air defense capture,3,256000.0,244333.33333333334
 sales and marketing : business development,3,256000.0,256000.0
-"data, ml, & underwriting",3,205000.0,203333.33333333334
+programs : deployments : product operations,3,103000.0,98666.66666666667
+people : people operations : core people operations,3,150000.0,150000.0
+people : talent acquisition : sourcing,3,170000.0,156833.33333333334
+risk,3,171000.0,154500.0
+"air dominance & strike : air dominance & strike vehicle software : modeling, simulation & analysis",3,193000.0,192333.33333333334
+recruiting,3,142500.0,161666.66666666666
 connected warfare : mission command engineering : mission operations,3,222000.0,210333.33333333334
-marketing management,3,178500.0,184500.0
-field,3,270000.0,300000.0
 mission systems : imaging engineering : imaging - structural and thermal analysis,3,170000.0,170000.0
 mission systems : imaging engineering : imaging - production and qa software,3,222000.0,222000.0
 mission systems : imaging engineering : imaging - airs,3,129000.0,134833.33333333334
-operational deployment,3,167500.0,203333.33333333334
-openai for gov,3,225750.0,225383.33333333334
-creative development,3,105000.0,110833.33333333333
-creative,3,190000.0,205333.33333333334
-customer outcomes,3,221900.0,199350.0
-corporate,3,135000.0,120500.0
-core product & platform,3,339000.0,339000.0
-"air dominance & strike : air dominance & strike vehicle software : modeling, simulation & analysis",3,193000.0,192333.33333333334
-far.ai,3,132500.0,122500.0
-exposure management & security operations,3,144500.0,170000.0
-expert evaluations & benchmarking,3,157500.0,169166.66666666666
-experience,3,223489.0,241073.83333333334
-customer success & support,3,152500.0,147500.0
-customer solutions group,3,262500.0,254166.66666666666
-production,3,130000.0,137500.0
-quality,3,140000.0,128986.5
-delivery,3,166500.0,156000.0
-accounting,3,178500.0,171500.0
-programs : deployments : product operations,3,103000.0,98666.66666666667
-others,3,173100.0,184200.0
-other,3,200000.0,246666.66666666666
-enterprise sales,3,325000.0,249166.66666666666
-enterprise applications,3,211000.0,197000.0
-engineering: fullstack,3,327000.0,303166.6666666667
-engineering: backend,3,327000.0,303166.6666666667
-product engineering,3,175000.0,175000.0
-product and engineering,3,185000.0,165000.0
-solutions,3,190000.0,173333.33333333334
-solution engineering,3,190781.0,190781.0
-software : software platform : lattice c2 staff,3,193000.0,202666.66666666666
-places and build,3,179500.0,184833.33333333334
-people : talent acquisition : sourcing,3,170000.0,156833.33333333334
-people : people operations : core people operations,3,150000.0,150000.0
-algo,3,650000.0,545833.3333333334
-air dominance & strike : air dominance & strike hardware : emc engineering,3,150000.0,156666.66666666666
-air dominance & strike : air dominance & strike hardware : electrical integration,3,170000.0,163333.33333333334
-"engineering, product, design (epd)",3,187500.0,202500.0
-"engineering, product, & design",3,210000.0,220000.0
-"engineering, product and design (l2)",3,213756.5,205244.33333333334
-56-supply chain,3,123547.5,145120.83333333334
-53-people operations,3,129725.0,118901.66666666667
-afs : discovery engineering : golden dome,3,222000.0,212333.33333333334
-afs : counter intrusion engineering : software engineering,3,193000.0,193000.0
+ai digital solutions,3,158400.0,153600.0
+ai generation engine,3,225400.0,216200.0
+manufacturing : undersea dominance - production : quality engineering,3,101500.0,115666.66666666667
+sales and marketing : business development : mission systems capture,3,222000.0,233333.33333333334
+corporate technology : corporateos : corporate data & engineering,3,193000.0,193000.0
+corporate technology : corporate technology platform : platform engineering,3,193000.0,205000.0
+judaic studies - elementary school,3,70000.0,62500.0
 it infrastructure,3,260000.0,255166.66666666666
-it corporate apps,3,161500.0,170816.66666666666
-afs : intelligence systems engineering : intelligence systems engineering,3,193000.0,227000.0
-tactical recon & strike : rocket motor systems engineering : arf - formulation,3,149500.0,155500.0
+science & engineering,3,272500.0,255000.0
+customer solutions group,3,262500.0,254166.66666666666
+credit risk management,3,134500.0,158500.0
+sensor intelligence,3,182500.0,182500.0
+corporate technology : information security : product security,3,193000.0,194166.66666666666
 corporate technology : information systems,3,199500.0,204833.33333333334
-technical staff - engineering,3,240000.0,238333.33333333334
-technical staff - ml,3,312500.0,300000.0
-travel tech,3,250000.0,266666.6666666667
-18-manufacturing engineering,3,169700.0,160330.0
-wealth management,3,175000.0,179166.66666666666
+manufacturing : quality control : production operations,3,100000.0,105666.66666666667
+manufacturing : imaging production : imaging - quality manufacturing,3,193000.0,185666.66666666666
+indirect procurement,3,192500.0,211333.33333333334
+hardware platform : quality engineering : system safety engineering,3,193000.0,202666.66666666666
+information technology (it),3,150000.0,150000.0
+information security,3,150000.0,140000.0
+information technology - corporate,3,160000.0,165000.0
+data & ai consulting,3,166500.0,177666.66666666666
+afs : discovery engineering : golden dome,3,222000.0,212333.33333333334
+digital infrastructure group (dig),3,217500.0,205833.33333333334
+hardware platform : quality engineering : reliability engineering,3,222000.0,212333.33333333334
+software : software platform : lattice c2 staff,3,193000.0,202666.66666666666
+afs : intelligence systems engineering : intelligence systems engineering,3,193000.0,227000.0
+afs : intelligence systems engineering : deployment operations,3,170000.0,187333.33333333334
+hardware platform : hardware test operations : rapid integration & test,3,193000.0,187833.33333333334
+hardware platform : quality engineering,3,146500.0,137500.0
+"data, ml, & underwriting",3,205000.0,203333.33333333334
+afs : counter intrusion engineering : software engineering,3,193000.0,193000.0
+tactical recon & strike : rocket motor systems engineering : arf - formulation,3,149500.0,155500.0
+tactical recon & strike : tactical recon & strike engineering : software,3,256000.0,227333.33333333334
+go-to-market,3,185000.0,173333.33333333334
+talent acquisition,3,142500.0,120833.33333333333
+gtm/revenue,3,145000.0,160833.33333333334
+ds operations,3,131400.0,128642.16666666667
+hardware operations : supply chain : global sourcing & supplier development,3,222000.0,212333.33333333334
+hardware engineering : quality,3,170000.0,170000.0
+general & administrative,3,192611.5,203703.83333333334
+general studies - elementary school,3,60000.0,60000.0
+global product r&d center,3,282500.0,299166.6666666667
+systems,3,163162.0,173554.0
+strategic initiatives,3,127500.0,136456.66666666666
+"engineering, product and design (l2)",3,213756.5,205244.33333333334
+engineering & product,3,173500.0,167000.0
+engineering & operations,3,187500.0,181666.66666666666
+zero trust exchange,2,204750.0,204750.0
 12-structures engineering,2,139892.5,139892.5
 16-am materials engineering,2,167885.0,167885.0
-video,2,107800.0,107800.0
-trading,2,177500.0,177500.0
-afs : frontier systems engineering : business operations,2,193000.0,193000.0
-corporate technology : strategic operations and transformation : enterprise systems architecture,2,160000.0,160000.0
-corporate technology : strategic operations and transformation : strategic ventures,2,230000.0,230000.0
-tactical recon & strike : rocket motor systems engineering,2,130500.0,130500.0
-tactical recon & strike : rocket motor systems engineering : electrical design,2,128500.0,128500.0
-"it, compliance, and security",2,238750.0,238750.0
-afs : counter intrusion engineering : sentry mechanical engineering,2,196000.0,196000.0
-afs : counter intrusion engineering : sentry software engineering,2,265500.0,265500.0
-afs : discovery engineering,2,193000.0,193000.0
-trust and safety ops,2,251886.5,251886.5
-tt - ux and product management,2,187500.0,187500.0
-x-bat engineering - software,2,177500.0,177500.0
-v-bat engineering - software,2,264100.0,264100.0
-vehicle integration engineering,2,216250.0,216250.0
-engineering org,2,229625.0,229625.0
-air dominance & strike : air dominance & strike hardware : digital design,2,156000.0,156000.0
-air dominance & strike : air dominance & strike vehicle software : flight software,2,192000.0,192000.0
-"product, customer applications",2,171250.0,171250.0
-people experience,2,173750.0,173750.0
-peopleloop,2,270000.0,270000.0
-personalization,2,191555.25,191555.25
-customer success (cx),2,185000.0,185000.0
-data & ai,2,172500.0,172500.0
-software : software platform : mission software engineering,2,222000.0,222000.0
-software : software platform : sensor simulation,2,193000.0,193000.0
-core platform,2,210375.0,210375.0
-editorial,2,105000.0,105000.0
-product & marketing,2,108000.0,108000.0
-product & technology,2,183250.0,183250.0
-product and design,2,200512.5,200512.5
-engineering : blades,2,284000.0,284000.0
-engineering : infrastructure,2,227250.0,227250.0
-communications,2,160000.0,160000.0
-compliance,2,85560.0,85560.0
-engineering: ml/ai research,2,226250.0,226250.0
-platform safety engineering and analysis,2,238000.0,238000.0
-process development,2,132500.0,132500.0
-operations & strategy,2,137500.0,137500.0
-partner development,2,175000.0,175000.0
-enterprise security,2,204250.0,204250.0
-equity midfreq 5,2,231250.0,231250.0
-esm now360,2,182500.0,182500.0
-programs : deployments : product support engineering,2,150000.0,150000.0
-actuarial,2,154375.0,154375.0
-afs : counter intrusion engineering : product management,2,193000.0,193000.0
-dfm & project engineering,2,89500.0,89500.0
-raptor systems - engineering,2,167500.0,167500.0
-"product, design, and engineering",2,185000.0,185000.0
-software - systems,2,211500.0,211500.0
-software : software platform : deviceos,2,193000.0,193000.0
-ai,2,185000.0,185000.0
-executive,2,254000.0,254000.0
-faculty of science,2,109496.0,109496.0
-federal,2,200000.0,200000.0
-air dominance & strike : mission autonomy engineering : mfx factory,2,193000.0,193000.0
-financial planning & analysis,2,110000.0,110000.0
-flight reliability,2,163750.0,163750.0
-foundation ai,2,247500.0,247500.0
-afs : intelligence systems engineering : mission operations,2,162750.0,162750.0
-solutions delivery,2,135000.0,135000.0
-special projects,2,280000.0,280000.0
-sre,2,135600.0,135600.0
-credit and risk,2,107000.0,107000.0
-operations & communications,2,142500.0,142500.0
-mission systems : electromagnetic warfare engineering : ew programs,2,176250.0,176250.0
-mission systems : electromagnetic warfare engineering : ew ui / hmi software,2,222000.0,222000.0
-mission systems : imaging engineering : imaging - firmware engineering,2,191500.0,191500.0
-ml,2,387500.0,387500.0
-modeling,2,282500.0,282500.0
-general,2,287500.0,287500.0
-general marketing,2,239375.0,239375.0
-global business & government affairs,2,161250.0,161250.0
-global business affairs,2,80700.0,80700.0
-global enablement,2,137800.0,137800.0
-finance & accounting : accounting,2,114500.0,114500.0
-finance & operations,2,127500.0,127500.0
-campus,2,225000.0,225000.0
-campus quantitative research,2,275000.0,275000.0
-client management,2,162500.0,162500.0
-marketing & communications,2,175750.0,175750.0
-marketing & product development,2,165560.08000000002,165560.08000000002
-materials engineering - development application,2,135625.0,135625.0
-sales - usa,2,127500.0,127500.0
-datacenter engineering,2,261325.0,261325.0
-deeptune,2,137500.0,137500.0
-sales and marketing : business development : connected warfare capture,2,239000.0,239000.0
-electrical engineering,2,276750.0,276750.0
-energy & materials,2,216937.5,216937.5
-engineering & analytics,2,262500.0,262500.0
-programs : demand & supply planning,2,114000.0,114000.0
-programs : deployments : deployment operations,2,150000.0,150000.0
-programs : deployments : global logistics,2,150250.0,150250.0
-"amp, na delivery",2,145500.0,145500.0
-anthuria,2,167500.0,167500.0
-mission systems : battlespace awareness engineering : radar applications group,2,206750.0,206750.0
-mission systems : electromagnetic warfare engineering : ew,2,243750.0,243750.0
-mission systems : electromagnetic warfare engineering : ew embedded software,2,207500.0,207500.0
-gtm operations,2,264250.0,264250.0
-hardware operations : launched effects supply chain : le procurement,2,137750.0,137750.0
-corporate technology : information security : corporate assurance,2,170000.0,170000.0
-clinical product,2,134250.0,134250.0
-hardware platform : core technology products : core technology products,2,239000.0,239000.0
-hardware platform : core technology products : propulsion,2,160000.0,160000.0
-maritime & maneuver dominance : maritime enabling technology,2,181500.0,181500.0
-maritime & maneuver dominance : maritime enabling technology : robotics software,2,275500.0,275500.0
-maritime & maneuver dominance : maritime us engineering,2,193000.0,193000.0
-maritime & maneuver dominance : surface dominance - engineering & operations : electrical engineering,2,160000.0,160000.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : electrical engineering,2,160000.0,160000.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : field test engineering,2,122500.0,122500.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : mechanical engineering,2,160000.0,160000.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : program & product management,2,213000.0,213000.0
-hardware platform : configuration management and engineering systems,2,158250.0,158250.0
-client service,2,170500.0,170500.0
-client success,2,88750.0,88750.0
-cs operations,2,216750.0,216750.0
-cto office,2,195000.0,195000.0
-cumberland engineering & devops,2,200000.0,200000.0
-core operations : real estate & facilities : strategic real estate,2,192500.0,192500.0
-strategic projects,2,227565.0,227565.0
-strategy & operations,2,337500.0,337500.0
-sunbeam,2,220000.0,220000.0
-systems & safety,2,206250.0,206250.0
-tactical recon & strike : launched effects engineering : electrical engineering,2,196000.0,196000.0
-tactical recon & strike : precision engagement systems engineering,2,171500.0,171500.0
-tactical recon & strike : precision engagement systems engineering : chief engineering,2,207500.0,207500.0
-manufacturing : undersea reconnaissance & strike - production,2,109500.0,109500.0
-manufacturing operations program management,2,204500.0,204500.0
-manufacturing test & diagnostics,2,204500.0,204500.0
-maritime & maneuver dominance,2,181500.0,181500.0
-data & analytics: data engineering,2,150000.0,150000.0
-data & platform,2,201750.0,201750.0
-data products,2,240000.0,240000.0
-sales operations (s&m),2,177500.0,177500.0
-sales other,2,141125.0,141125.0
-services,2,111175.0,111175.0
-sierra studio jobs,2,80000.0,80000.0
-simulation,2,150000.0,150000.0
-regulatory & compliance,2,231081.75,231081.75
-research / strategies,2,220000.0,220000.0
-research systems,2,258750.0,258750.0
-risk and strategy,2,272500.0,272500.0
-sales & marketing,2,188125.0,188125.0
-hardware platform : quality engineering : quality engineering,2,150250.0,150250.0
-hardware platform : quality engineering : quality systems engineering,2,130250.0,130250.0
-maritime & maneuver dominance : maneuver dominance engineering : business operations,2,161750.0,161750.0
-maritime & maneuver dominance : maneuver dominance engineering : md - advanced capabilities,2,193000.0,193000.0
-maritime & maneuver dominance : maneuver dominance engineering : systems engineering,2,204750.0,204750.0
-maritime & maneuver dominance : maritime advanced capabilities : operations analysis,2,193000.0,193000.0
-maritime & maneuver dominance : maritime advanced capabilities : program & product management,2,256000.0,256000.0
-business intelligence & analytics,2,183750.0,183750.0
-business operations,2,133750.0,133750.0
-business systems,2,185000.0,185000.0
-manufacturing,2,160500.0,160500.0
-manufacturing : heavy metal - production,2,150000.0,150000.0
-manufacturing : imaging production : imaging - manufacturing leadership,2,305000.0,305000.0
-78000 - executive,2,181250.0,181250.0
-83-sales & marketing,2,110960.0,110960.0
-technology development,2,127250.0,127250.0
-sales and marketing : business development : strategic growth,2,165000.0,165000.0
-ai engineering,2,212500.0,212500.0
-ai lab,2,255000.0,255000.0
-ai products,2,312500.0,312500.0
-manufacturing : sentry production : manufacturing engineering,2,150000.0,150000.0
-health & medical,2,213750.0,213750.0
-human resources,2,137678.5,137678.5
-information technology (it),2,150000.0,150000.0
-31000 - amazon,2,118200.0,118200.0
-ai agents,2,167750.0,167750.0
-legal and business affairs : proposals : proposals,2,130750.0,130750.0
-legal and environmental operations - starbase,2,217500.0,217500.0
-brand partnerships,2,120250.0,120250.0
-"vehicle integration, testing & validation",2,216000.0,216000.0
-19-test engineering,2,176260.0,176260.0
-learning & development,2,189000.0,189000.0
-legal & compliance,2,138750.0,138750.0
-legal and business affairs : legal : compliance,2,256000.0,256000.0
-corporate technology : classified systems : classified operations,2,181250.0,181250.0
 weather,2,30000.0,30000.0
-23-automation engineering,2,176260.0,176260.0
+19-test engineering,2,176260.0,176260.0
+tactical recon & strike : rocket motor systems engineering : electrical design,2,128500.0,128500.0
+tactical recon & strike : rocket motor systems engineering,2,130500.0,130500.0
+tactical recon & strike : precision engagement systems engineering : chief engineering,2,207500.0,207500.0
+field,2,250000.0,250000.0
+faculty of science,2,109496.0,109496.0
+equity midfreq 5,2,231250.0,231250.0
+enterprise security,2,204250.0,204250.0
+enterprise operations,2,350000.0,350000.0
+"vehicle integration, testing & validation",2,216000.0,216000.0
+tactical recon & strike : precision engagement systems engineering,2,171500.0,171500.0
+tactical recon & strike : launched effects engineering : electrical engineering,2,196000.0,196000.0
+afs : counter intrusion engineering : product management,2,193000.0,193000.0
+actuarial,2,154375.0,154375.0
+accounting,2,198500.0,198500.0
+systems engineering,2,188750.0,188750.0
+systems & safety,2,206250.0,206250.0
+support,2,190125.0,190125.0
+sunbeam,2,220000.0,220000.0
+strategy & operations,2,337500.0,337500.0
+engineering: ml/ai research,2,226250.0,226250.0
+engineering: infrastructure,2,356750.0,356750.0
+engineering : blades,2,284000.0,284000.0
+financial planning & analysis,2,110000.0,110000.0
+finance & accounting : accounting,2,114500.0,114500.0
+sre,2,135600.0,135600.0
+solution engineering,2,190781.0,190781.0
+software : software platform : sensor simulation,2,193000.0,193000.0
+software : software platform : mission software engineering,2,222000.0,222000.0
+afs : frontier systems engineering : business operations,2,193000.0,193000.0
+afs : discovery engineering,2,193000.0,193000.0
+afs : counter intrusion engineering : sentry software engineering,2,265500.0,265500.0
+afs : counter intrusion engineering : sentry mechanical engineering,2,196000.0,196000.0
+software : software platform : deviceos,2,193000.0,193000.0
+software - systems,2,211500.0,211500.0
+simulation,2,150000.0,150000.0
+sigma computing,2,297500.0,297500.0
+global enablement,2,137800.0,137800.0
+global business affairs,2,80700.0,80700.0
+gbo,2,180750.0,180750.0
+foundation ai,2,247500.0,247500.0
+forward deployed engineering,2,307500.0,307500.0
+afs : intelligence systems engineering : mission operations,2,162750.0,162750.0
+sales other,2,141125.0,141125.0
+sales development representatives,2,77925.0,77925.0
+ai lab,2,255000.0,255000.0
+sales and marketing : business development : strategic growth,2,165000.0,165000.0
+sales and marketing : business development : connected warfare capture,2,239000.0,239000.0
+sales - usa,2,127500.0,127500.0
+sales & marketing,2,188125.0,188125.0
+sales & business development,2,93750.0,93750.0
+air dominance & strike : air dominance & strike vehicle software : flight software,2,192000.0,192000.0
+air dominance & strike : air dominance & strike hardware : digital design,2,156000.0,156000.0
+risk and strategy,2,272500.0,272500.0
+energy & materials,2,216937.5,216937.5
+gtm operations,2,264250.0,264250.0
+research systems,2,258750.0,258750.0
+air dominance & strike : mission autonomy engineering : mfx factory,2,193000.0,193000.0
+research / strategies,2,220000.0,220000.0
+raptor systems - engineering,2,167500.0,167500.0
+quality,2,123479.75,123479.75
+amer engineering,2,333750.0,333750.0
+programs : deployments : product support engineering,2,150000.0,150000.0
+programs : deployments : global logistics,2,150250.0,150250.0
+programs : deployments : deployment operations,2,150000.0,150000.0
+programs : demand & supply planning,2,114000.0,114000.0
+brand partnerships,2,120250.0,120250.0
+professional services,2,192200.0,192200.0
+"product, design, and engineering",2,185000.0,185000.0
+hardware platform : core technology products : propulsion,2,160000.0,160000.0
+hardware platform : core technology products : core technology products,2,239000.0,239000.0
+hardware platform : configuration management and engineering systems,2,158250.0,158250.0
+hardware operations : launched effects supply chain : le procurement,2,137750.0,137750.0
+campus quantitative research,2,275000.0,275000.0
+campus,2,225000.0,225000.0
+business intelligence & analytics,2,183750.0,183750.0
+product development,2,154250.0,154250.0
+product design,2,155500.0,155500.0
+product and engineering,2,185000.0,185000.0
+product and design,2,203750.0,203750.0
+product & technology,2,150250.0,150250.0
+product & marketing,2,108000.0,108000.0
+product & design,2,217500.0,217500.0
+process development,2,132500.0,132500.0
+pre-sales,2,197000.0,197000.0
+dfm & project engineering,2,89500.0,89500.0
+platform safety engineering and analysis,2,238000.0,238000.0
+personalization,2,191555.25,191555.25
+people experience,2,173750.0,173750.0
+clinical,2,191250.0,191250.0
+others,2,189750.0,189750.0
+operations & communications,2,142500.0,142500.0
+music,2,158368.0,158368.0
+modeling,2,282500.0,282500.0
+ml,2,387500.0,387500.0
+mission systems : imaging engineering : imaging - firmware engineering,2,191500.0,191500.0
+mission systems : electromagnetic warfare engineering : ew ui / hmi software,2,222000.0,222000.0
+mission systems : electromagnetic warfare engineering : ew programs,2,176250.0,176250.0
+mission systems : electromagnetic warfare engineering : ew embedded software,2,207500.0,207500.0
+health & medical,2,213750.0,213750.0
+data products,2,240000.0,240000.0
+hardware platform : quality engineering : quality systems engineering,2,130250.0,130250.0
+hardware platform : quality engineering : quality engineering,2,150250.0,150250.0
+mission systems : electromagnetic warfare engineering : ew,2,243750.0,243750.0
+mission systems : battlespace awareness engineering : radar applications group,2,206750.0,206750.0
+core operations : real estate & facilities : strategic real estate,2,192500.0,192500.0
+materials engineering - development application,2,135625.0,135625.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : program & product management,2,213000.0,213000.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : mechanical engineering,2,160000.0,160000.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : field test engineering,2,122500.0,122500.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : electrical engineering,2,160000.0,160000.0
+maritime & maneuver dominance : surface dominance - engineering & operations : electrical engineering,2,160000.0,160000.0
+maritime & maneuver dominance : maritime us engineering,2,193000.0,193000.0
+corporate,2,141250.0,141250.0
+core platform,2,210375.0,210375.0
+maritime & maneuver dominance : maritime enabling technology : robotics software,2,275500.0,275500.0
+maritime & maneuver dominance : maritime enabling technology,2,181500.0,181500.0
+maritime & maneuver dominance : maritime advanced capabilities : program & product management,2,256000.0,256000.0
+maritime & maneuver dominance : maritime advanced capabilities : operations analysis,2,193000.0,193000.0
+maritime & maneuver dominance : maneuver dominance engineering : systems engineering,2,204750.0,204750.0
+maritime & maneuver dominance : maneuver dominance engineering : md - advanced capabilities,2,193000.0,193000.0
+maritime & maneuver dominance : maneuver dominance engineering : business operations,2,161750.0,161750.0
+its,2,114500.0,114500.0
+integration & test,2,124750.0,124750.0
+information technology,2,224750.0,224750.0
+infant & toddler center,2,41250.0,41250.0
+corporate technology : information security : corporate assurance,2,170000.0,170000.0
+corporate technology : classified systems : classified operations,2,181250.0,181250.0
+maritime & maneuver dominance,2,181500.0,181500.0
+manufacturing test & diagnostics,2,204500.0,204500.0
+manufacturing operations program management,2,204500.0,204500.0
+legal and business affairs : legal : compliance,2,256000.0,256000.0
+legal & compliance,2,138750.0,138750.0
+data & platform,2,201750.0,201750.0
+data & ai,2,172500.0,172500.0
+customer success (cx),2,185000.0,185000.0
+learning & development,2,189000.0,189000.0
+manufacturing : undersea reconnaissance & strike - production,2,109500.0,109500.0
+creative,2,213000.0,213000.0
+corporate technology : strategic operations and transformation : strategic ventures,2,230000.0,230000.0
+corporate technology : strategic operations and transformation : enterprise systems architecture,2,160000.0,160000.0
+manufacturing : sentry production : manufacturing engineering,2,150000.0,150000.0
+manufacturing : imaging production : imaging - manufacturing leadership,2,305000.0,305000.0
+manufacturing : heavy metal - production,2,150000.0,150000.0
+manufacturing (mfg),2,130000.0,130000.0
+customer outcomes,2,221900.0,221900.0
+customer engineering,2,161250.0,161250.0
+cumberland engineering & devops,2,200000.0,200000.0
+cto office,2,195000.0,195000.0
+manufacturing,2,160500.0,160500.0
+management,2,62250.0,62250.0
+legal and environmental operations - starbase,2,217500.0,217500.0
+legal and business affairs : proposals : proposals,2,130750.0,130750.0
+video,2,107800.0,107800.0
+technology development,2,127250.0,127250.0
 technical - non-engineering,2,206000.0,206000.0
-391 business analytics,1,93280.0,93280.0
+83-sales & marketing,2,110960.0,110960.0
+vehicle integration engineering,2,216250.0,216250.0
+v-bat engineering - software,2,264100.0,264100.0
+tt - ux and product management,2,187500.0,187500.0
+trust and safety ops,2,251886.5,251886.5
+trading,2,177500.0,177500.0
+31000 - amazon,2,118200.0,118200.0
+23-automation engineering,2,176260.0,176260.0
+"ficc options infrastructure, tools, & analytics",1,237500.0,237500.0
+ficc options execution software engineering,1,237500.0,237500.0
+executive team,1,275000.0,275000.0
+epm,1,95550.0,95550.0
+enterprise systems,1,225000.0,225000.0
+enterprise sales,1,97500.0,97500.0
+enterprise functions,1,119500.0,119500.0
+enterprise development support,1,154475.0,154475.0
+enterprise agents,1,410000.0,410000.0
+vehicle program management & robot line vh7,1,215000.0,215000.0
+afs : counter intrusion engineering : mission operations,1,130500.0,130500.0
+afs : counter intrusion engineering : leadership,1,100000.0,100000.0
+afs : air defense engineering : management reserve,1,170000.0,170000.0
+advertising r&d,1,223489.0,223489.0
+advanced software r&d,1,185000.0,185000.0
+administration and finance,1,196369.0,196369.0
+manufacturing : imaging production : imaging - manufacturing operations,1,150000.0,150000.0
+manufacturing : autonomous airpower manufacturing operations : production operations,1,128500.0,128500.0
+customer strategy & operations,1,135000.0,135000.0
+customer software,1,200000.0,200000.0
+customer project management,1,117850.0,117850.0
+cs operations,1,225250.0,225250.0
+credit and risk,1,185000.0,185000.0
+credit & risk,1,250000.0,250000.0
+machine learning engineering,1,300000.0,300000.0
+machine learning and data engineer,1,180000.0,180000.0
+logistics,1,191500.0,191500.0
 1x world model lab,1,300000.0,300000.0
-22-program management,1,159885.0,159885.0
-28600 - consumer experience,1,145000.0,145000.0
-31-manufacturing development engineering,1,152620.0,152620.0
-33000 - growth,1,170000.0,170000.0
-user acquisition,1,120000.0,120000.0
-44-quality operations,1,130130.0,130130.0
-52-finance,1,129725.0,129725.0
-6100-engineering,1,167500.0,167500.0
-technical - engineering,1,118000.0,118000.0
-corporate technology : corporate technology platform : data platform,1,193000.0,193000.0
-corporate technology : classified systems : classified it,1,100000.0,100000.0
-corporate technology : classified systems : classified infrastructure,1,193000.0,193000.0
+voice,1,157500.0,157500.0
 10210 - robotics,1,122500.0,122500.0
-account management + customer success,1,195000.0,195000.0
-account executive,1,105300.0,105300.0
-92740-finance & accounting,1,116000.0,116000.0
-technical,1,250000.0,250000.0
-teacher,1,72500.0,72500.0
-tax & treasury,1,191000.0,191000.0
-tax,1,145000.0,145000.0
-tanagram,1,215000.0,215000.0
-take off team,1,242250.0,242250.0
-tactical recon & strike : rocket motor systems engineering : thermal,1,146500.0,146500.0
-tactical recon & strike : rocket motor systems engineering : systems engineering,1,167000.0,167000.0
-afs : discovery engineering : cyber,1,222000.0,222000.0
-afs : counter intrusion engineering : sentry electrical engineering,1,150000.0,150000.0
-afs : counter intrusion engineering : sentry architect,1,170000.0,170000.0
-instructors,1,197500.0,197500.0
-infrastructure engineering,1,160000.0,160000.0
-infrastructure & security team,1,165000.0,165000.0
-leadership (engineering),1,272250.0,272250.0
-leadership,1,242000.0,242000.0
-kato,1,175000.0,175000.0
-its,1,120000.0,120000.0
-ita pmo,1,226500.0,226500.0
-it project management,1,119000.0,119000.0
-it data strategy,1,221000.0,221000.0
-irbd,1,137500.0,137500.0
-io - servicenow,1,150000.0,150000.0
-internal ops,1,120000.0,120000.0
+vehicle software & electrical engineering,1,155000.0,155000.0
+templates : intern,1,130500.0,130500.0
+corporate technology : infrastructure engineering : infrastructure engineering,1,146500.0,146500.0
+corporate technology : infrastructure engineering : cloud foundations,1,170000.0,170000.0
+corporate technology : information security : security engineering,1,174500.0,174500.0
+corporate technology : information security : program protection,1,193000.0,193000.0
+corporate technology : information security : product security operations,1,170000.0,170000.0
+manufacturing : sentry production : leadership,1,130500.0,130500.0
+manufacturing : rocket motor systems production : manufacturing engineer - frp,1,131000.0,131000.0
+manufacturing : rocket motor systems production : manufacturing engineer - devops,1,146500.0,146500.0
 manufacturing : rocket motor systems production : leadership,1,311000.0,311000.0
 manufacturing : rocket motor systems production : full rate production,1,149500.0,149500.0
 manufacturing : rocket motor systems production : devops production,1,61000.0,61000.0
@@ -651,94 +585,94 @@ manufacturing : manufacturing engineering : digital manufacturing,1,129000.0,129
 manufacturing : manufacturing engineering,1,100000.0,100000.0
 manufacturing : launched effects production : quality,1,146500.0,146500.0
 manufacturing : launched effects production : manufacturing engineering,1,129000.0,129000.0
-manufacturing : imaging production : imaging - manufacturing operations,1,150000.0,150000.0
-manufacturing : autonomous airpower manufacturing operations : production operations,1,128500.0,128500.0
-business development/strategy,1,145000.0,145000.0
-business analytics,1,122370.0,122370.0
-business - non sales,1,120500.0,120500.0
-bto,1,120050.0,120050.0
-brokerage,1,50000.0,50000.0
-afs : discovery engineering : ml infrastructure,1,222000.0,222000.0
+manufacturing : undersea reconnaissance & strike - production : production operations,1,146500.0,146500.0
+data intelligence,1,129000.0,129000.0
+data delivery,1,160000.0,160000.0
+data center operations (dig),1,198500.0,198500.0
+data center business,1,142000.0,142000.0
+data & analytics: data engineering,1,195000.0,195000.0
+customer support & operations,1,90500.0,90500.0
+customer success center of excellence,1,157000.0,157000.0
+customer success / professional services,1,205000.0,205000.0
+leadership (product),1,299000.0,299000.0
+leadership (engineering),1,272250.0,272250.0
+manufacturing : undersea reconnaissance & strike - production : manufacturing technicians,1,86500.0,86500.0
+creative services,1,81650.0,81650.0
+corporate technology : strategic operations and transformation : strategic integration & global operations,1,150000.0,150000.0
+corporate technology : strategic operations and transformation : master data management,1,150000.0,150000.0
+corporate technology : infrastructure engineering : infrastructure operations,1,131000.0,131000.0
+infrastructure & security team,1,165000.0,165000.0
+information security (3210),1,195000.0,195000.0
+industrial and creative design,1,260000.0,260000.0
+implementations,1,120000.0,120000.0
+implementation,1,225000.0,225000.0
+human-centered ai,1,214750.0,214750.0
+corporate technology : information security : detection and response,1,193000.0,193000.0
+corporate technology : information security,1,131000.0,131000.0
+corporate technology : corporate technology platform : data platform,1,193000.0,193000.0
+corporate technology : classified systems : classified it,1,100000.0,100000.0
+corporate technology : classified systems : classified infrastructure,1,193000.0,193000.0
+corporate technology : arsenalos : factory systems,1,145000.0,145000.0
 maritime & maneuver dominance : heavy metal - engineering & operations : systems engineering,1,256000.0,256000.0
 maritime & maneuver dominance : heavy metal - engineering & operations : software engineering,1,339000.0,339000.0
 maritime & maneuver dominance : heavy metal - engineering & operations : program & product management,1,222000.0,222000.0
 manufacturing : undersea reconnaissance & strike - production : supply chain,1,150000.0,150000.0
-manufacturing : undersea reconnaissance & strike - production : production operations,1,146500.0,146500.0
-manufacturing : undersea reconnaissance & strike - production : manufacturing technicians,1,86500.0,86500.0
-information security (3210),1,195000.0,195000.0
-industrial engineering,1,110000.0,110000.0
-industrial design,1,75000.0,75000.0
-industrial and creative design,1,260000.0,260000.0
-implementations,1,120000.0,120000.0
-human-centered ai,1,214750.0,214750.0
-hq - retail admin,1,93400.0,93400.0
-manufacturing : sentry production : leadership,1,130500.0,130500.0
-manufacturing : rocket motor systems production : manufacturing engineer - frp,1,131000.0,131000.0
-manufacturing : rocket motor systems production : manufacturing engineer - devops,1,146500.0,146500.0
-"body, closures and chassis",1,206000.0,206000.0
-blockchain security engineering,1,150000.0,150000.0
-blackbird,1,150000.0,150000.0
-banking,1,175500.0,175500.0
-backend engineering,1,157500.0,157500.0
-autonomy safety assurance,1,153500.0,153500.0
-hardware platform : hardware test operations,1,100000.0,100000.0
-hardware platform : hardware platform operations : hardware engineering operations,1,295000.0,295000.0
-hardware platform : hardware engineering services : thermal design,1,170000.0,170000.0
-hardware platform : hardware engineering services : structural analysis,1,150000.0,150000.0
-hardware platform : hardware engineering services : rf & comms,1,144500.0,144500.0
-hardware platform : hardware engineering services : firmware,1,222000.0,222000.0
-hardware platform : hardware engineering services : explosives engineering & operations,1,165000.0,165000.0
-hardware platform : hardware engineering services : electrical power systems,1,222000.0,222000.0
-atlas search,1,157500.0,157500.0
-asic,1,212500.0,212500.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : systems engineering,1,193000.0,193000.0
-maritime & maneuver dominance : undersea dominance - engineering & operations : chief engineering,1,295000.0,295000.0
 maritime & maneuver dominance : surface dominance - engineering & operations : software engineering,1,294500.0,294500.0
+corporate operations : corporate operations : revenue operations & corporate planning,1,170000.0,170000.0
+corporate non-tech,1,85000.0,85000.0
+corporate development,1,115600.0,115600.0
+corporate - marketing,1,210000.0,210000.0
+corporate & technology,1,165000.0,165000.0
+core operations : security : physical security,1,170000.0,170000.0
 maritime & maneuver dominance : maritime enabling technology : software engineering,1,222000.0,222000.0
-hardware platform : hardware engineering services : electrical lab,1,134500.0,134500.0
-hardware platform : hardware engineering services : electrical engineering services,1,222000.0,222000.0
-hardware platform : core technology products : palmer design engineering,1,150000.0,150000.0
-hardware platform : core technology products : new product introduction,1,170000.0,170000.0
-hardware platform : core technology products : battery mechanical engineering,1,193000.0,193000.0
-cloud operations,1,146500.0,146500.0
-clinical operations,1,171000.0,171000.0
-clinical affairs,1,167280.0,167280.0
 maritime & maneuver dominance : maritime division leadership : division leadership & operations,1,170000.0,170000.0
 maritime & maneuver dominance : maneuver dominance engineering : mission operations,1,222000.0,222000.0
-brand,1,145000.0,145000.0
-brain interfaces hardware,1,175750.0,175750.0
-marketing and communications,1,112500.0,112500.0
-marketing & growth,1,200000.0,200000.0
-marketing & ecommerce,1,140000.0,140000.0
-marketing & communication,1,130000.0,130000.0
-marketing & comms,1,180000.0,180000.0
-market operations,1,150000.0,150000.0
-client engagement,1,145000.0,145000.0
-channels,1,117200.0,117200.0
-channel programs,1,103600.0,103600.0
-carrier & efm,1,112200.0,112200.0
-campus trading analyst,1,250000.0,250000.0
-hardware operations : supply chain : warehousing & transportation,1,193000.0,193000.0
-hardware operations : supply chain,1,146500.0,146500.0
-hardware operations : launched effects supply chain : warehousing & transportation,1,99000.0,99000.0
-hardware operations : launched effects supply chain : supply chain,1,99000.0,99000.0
-maritime & maneuver dominance : undersea reconnaissance & strike - engineering and operations : mechanical engineering,1,170000.0,170000.0
-ground software,1,182500.0,182500.0
-grid & operations,1,130000.0,130000.0
-mission systems : electromagnetic warfare engineering : ew electro-mechanical,1,170000.0,170000.0
-mission systems : electromagnetic warfare engineering : ew electrical,1,222000.0,222000.0
-mission systems : electromagnetic warfare engineering : ew architecture,1,222000.0,222000.0
+ita pmo,1,226500.0,226500.0
+irbd,1,137500.0,137500.0
+internal ops,1,120000.0,120000.0
+insurance,1,162500.0,162500.0
+instructors,1,197500.0,197500.0
+inside sales,1,47500.0,47500.0
+core operations : events,1,80000.0,80000.0
+core operations : eh&s,1,101500.0,101500.0
+core development,1,250000.0,250000.0
+controls,1,175000.0,175000.0
+contra labs,1,175000.0,175000.0
+connected warfare : warfighter systems engineering : software engineering,1,339000.0,339000.0
 miscellaneous,1,200000.0,200000.0
-applications engineering,1,135000.0,135000.0
-app,1,190000.0,190000.0
-altitude,1,131850.0,131850.0
-all departments,1,182890.5,182890.5
-member operations,1,158500.0,158500.0
-member care,1,165000.0,165000.0
 markets & trading,1,125000.0,125000.0
-"marketing, communications, and brand",1,377450.0,377450.0
 marketing team,1,197500.0,197500.0
 marketing operations,1,128100.0,128100.0
+marketing & ecommerce,1,140000.0,140000.0
+marketing & communications,1,77500.0,77500.0
+marketing & communication,1,130000.0,130000.0
+maritime & maneuver dominance : undersea reconnaissance & strike - engineering and operations : mechanical engineering,1,170000.0,170000.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : systems engineering,1,193000.0,193000.0
+maritime & maneuver dominance : undersea dominance - engineering & operations : chief engineering,1,295000.0,295000.0
+mission systems : electromagnetic warfare engineering : ew electrical,1,222000.0,222000.0
+human resources,1,152500.0,152500.0
+hq - retail admin,1,93400.0,93400.0
+hq - planning & allocation,1,117000.0,117000.0
+deployments & support,1,80000.0,80000.0
+demand planning,1,85000.0,85000.0
+demand generation & growth,1,130350.0,130350.0
+datacenter engineering,1,267530.0,267530.0
+data science / ai,1,150000.0,150000.0
+data platform,1,227875.0,227875.0
+data operations,1,180300.0,180300.0
+hardware platform : hardware test operations,1,100000.0,100000.0
+hardware platform : hardware platform operations : hardware engineering operations,1,295000.0,295000.0
+mission systems : electromagnetic warfare engineering : ew architecture,1,222000.0,222000.0
+core operations : real estate & facilities : re&f operations,1,170000.0,170000.0
+core operations : real estate & facilities : core operations,1,53500.0,53500.0
+compute / finance,1,180000.0,180000.0
+compliance,1,83620.0,83620.0
+ml & data,1,225000.0,225000.0
+"mission systems : imaging engineering : imaging - system engineering,integration and test",1,167000.0,167000.0
+mission systems : imaging engineering : imaging - sw quality assurance,1,170000.0,170000.0
+mission systems : imaging engineering : imaging - realtime processing software,1,191500.0,191500.0
+mission systems : imaging engineering : imaging - product program management,1,193000.0,193000.0
+mission systems : imaging engineering : imaging - product chief engineering,1,222000.0,222000.0
 mission systems : imaging engineering : imaging - optical engineering,1,167000.0,167000.0
 mission systems : imaging engineering : imaging - mission operations,1,170000.0,170000.0
 mission systems : imaging engineering : imaging - mechanical engineering,1,150000.0,150000.0
@@ -746,63 +680,43 @@ mission systems : imaging engineering : imaging - interfaces software,1,193000.0
 mission systems : imaging engineering : imaging - hardware product leads,1,191500.0,191500.0
 mission systems : imaging engineering : imaging - engineering technicians,1,100000.0,100000.0
 mission systems : imaging engineering : imaging - deployment ops,1,114500.0,114500.0
-hardware engineering : test & evaluation,1,170000.0,170000.0
-hai research,1,387500.0,387500.0
-gto,1,161000.0,161000.0
-gtm strategy & operations,1,229500.0,229500.0
-gtm exec,1,260000.0,260000.0
-growth marketing,1,115000.0,115000.0
-growth engineering,1,210000.0,210000.0
-growth & sales,1,237500.0,237500.0
-growth & analytics,1,225000.0,225000.0
-fraud intelligence,1,210000.0,210000.0
+mission systems : electromagnetic warfare engineering : ew electro-mechanical,1,170000.0,170000.0
+office experience,1,114700.0,114700.0
+northeast,1,117500.0,117500.0
 network services & client support,1,299500.0,299500.0
 network engineering,1,205000.0,205000.0
 n/a,1,142500.0,142500.0
-music,1,161736.0,161736.0
 multiple teams,1,130000.0,130000.0
 ms security,1,180000.0,180000.0
 molecular biology,1,95550.0,95550.0
 modulate.ai,1,155000.0,155000.0
 ml engineering,1,385000.0,385000.0
-ml & data,1,225000.0,225000.0
-"mission systems : imaging engineering : imaging - system engineering,integration and test",1,167000.0,167000.0
-mission systems : imaging engineering : imaging - sw quality assurance,1,170000.0,170000.0
-mission systems : imaging engineering : imaging - realtime processing software,1,191500.0,191500.0
-mission systems : imaging engineering : imaging - product program management,1,193000.0,193000.0
-mission systems : imaging engineering : imaging - product chief engineering,1,222000.0,222000.0
-finanzen,1,155000.0,155000.0
-financial planning and analysis,1,142894.0,142894.0
-finance - others,1,163800.0,163800.0
-finance & business performance,1,235000.0,235000.0
-finance & accounting,1,157500.0,157500.0
-field sales,1,275000.0,275000.0
-field and channel marketing,1,126500.0,126500.0
-global demand center,1,154000.0,154000.0
-global communications,1,104000.0,104000.0
-global commercial operation center,1,97500.0,97500.0
-global affairs,1,280000.0,280000.0
-geotab vitality,1,116800.0,116800.0
-general assembly,1,140500.0,140500.0
-g&a - gist,1,225000.0,225000.0
-futurehouse,1,285000.0,285000.0
-fulfillment,1,127500.0,127500.0
-air dominance & strike : mission autonomy engineering : mission software engineering,1,275000.0,275000.0
-air dominance & strike : mission autonomy engineering : mfx vehicles,1,275000.0,275000.0
-air dominance & strike : mission autonomy engineering : mfx coordinated effects,1,193000.0,193000.0
-"ficc options infrastructure, tools, & analytics",1,237500.0,237500.0
-ficc options execution software engineering,1,237500.0,237500.0
-executive team,1,275000.0,275000.0
-epm,1,95550.0,95550.0
-enterprise systems,1,225000.0,225000.0
-air dominance & strike : air dominance & strike vehicle software : mission software engineering,1,193000.0,193000.0
+connected warfare : warfighter systems engineering : program management,1,170000.0,170000.0
+connected warfare : warfighter systems engineering : hardware engineering,1,242000.0,242000.0
+connected warfare : mission command engineering : reliability engineering,1,167000.0,167000.0
+connected warfare : edge compute & communications engineering : mission operations,1,130500.0,130500.0
+connected warfare : edge compute & communications engineering : ground systems mechanical design,1,184000.0,184000.0
+connected warfare : edge compute & communications engineering : connected warfare electrical design,1,165000.0,165000.0
+commit analytics and data platform,1,145000.0,145000.0
+commercial legal affairs,1,165000.0,165000.0
+commercial excellence,1,161000.0,161000.0
+cloud operations,1,146500.0,146500.0
+clinical product,1,134250.0,134250.0
+clinical affairs,1,167280.0,167280.0
+clients,1,180000.0,180000.0
+client success,1,77500.0,77500.0
+people : people business partners : people business partners,1,130500.0,130500.0
+people & culture,1,170000.0,170000.0
+partnerships & sales,1,120000.0,120000.0
+partnerships,1,152500.0,152500.0
 overview us,1,225000.0,225000.0
 ops,1,100000.0,100000.0
-operations team,1,167500.0,167500.0
-office experience,1,114700.0,114700.0
-fp&a,1,250000.0,250000.0
-founder's office,1,165000.0,165000.0
-foresight,1,120000.0,120000.0
+openai for gov,1,237500.0,237500.0
+office of innovation & technology,1,80000.0,80000.0
+platform safety assurance,1,207000.0,207000.0
+platform infrastructure,1,205000.0,205000.0
+platform biology,1,125000.0,125000.0
+platform & infrastructure,1,312500.0,312500.0
 pipes,1,182500.0,182500.0
 pipeline,1,180000.0,180000.0
 perception,1,172500.0,172500.0
@@ -812,112 +726,111 @@ people : talent acquisition : leadership,1,193000.0,193000.0
 people : talent acquisition,1,163000.0,163000.0
 people : people operations : people operations,1,170000.0,170000.0
 people : people operations : employee experience,1,150000.0,150000.0
-people : people business partners : people business partners,1,130500.0,130500.0
-people & culture,1,170000.0,170000.0
-partnerships & brand marketing,1,225000.0,225000.0
-algo technology & software engineering,1,400000.0,400000.0
-air dominance & strike : test & evaluation air dominance & strike engineering : autonomous airpower test,1,170000.0,170000.0
-air dominance & strike : od air dominance & strike leadership & ops : business operations,1,150000.0,150000.0
-air dominance & strike : mission autonomy engineering : program management,1,165000.0,165000.0
-posttrade,1,175000.0,175000.0
-post-sales,1,112500.0,112500.0
-portfolio companies,1,215000.0,215000.0
-policy & government affairs,1,145000.0,145000.0
-platform safety assurance,1,207000.0,207000.0
-enterprise functions,1,119500.0,119500.0
-enterprise development support,1,154475.0,154475.0
-enterprise agents,1,410000.0,410000.0
-connected warfare : edge compute & communications engineering : mission operations,1,130500.0,130500.0
-connected warfare : edge compute & communications engineering : ground systems mechanical design,1,184000.0,184000.0
-connected warfare : edge compute & communications engineering : connected warfare electrical design,1,165000.0,165000.0
-compute / finance,1,180000.0,180000.0
 compensation,1,218000.0,218000.0
-platform infrastructure,1,205000.0,205000.0
-platform biology,1,125000.0,125000.0
-platform & services,1,110000.0,110000.0
-product operations,1,149332.5,149332.5
-product marketing,1,137000.0,137000.0
-product managers,1,177500.0,177500.0
-product management ops,1,95550.0,95550.0
-product management core,1,135600.0,135600.0
-product management & program management,1,202500.0,202500.0
-product design,1,149000.0,149000.0
-product and ux,1,260000.0,260000.0
-product and experience,1,135000.0,135000.0
-product & technical program mgmt,1,207000.0,207000.0
-product & strategy,1,145000.0,145000.0
-product & experience,1,180000.0,180000.0
-product & business development,1,137500.0,137500.0
-pre-sales,1,191500.0,191500.0
-pr & communications,1,155000.0,155000.0
-power systems,1,200000.0,200000.0
-product/gtm,1,165000.0,165000.0
-product team,1,270000.0,270000.0
-air dominance & strike : air dominance & strike hardware : tooling design,1,291500.0,291500.0
-air dominance & strike : air dominance & strike hardware : electrical test,1,150000.0,150000.0
-air dominance & strike : air dominance & strike hardware : air vehicle lead,1,190000.0,190000.0
+communications,1,195000.0,195000.0
 communication & marketing,1,109819.0,109819.0
-commit analytics and data platform,1,145000.0,145000.0
-commercial legal affairs,1,165000.0,165000.0
-commercial excellence,1,161000.0,161000.0
-engineering operations,1,205000.0,205000.0
-engineering infrastructure,1,172500.0,172500.0
-engineering : foundations,1,238000.0,238000.0
-engineering - us remote,1,275000.0,275000.0
-engineering - na,1,145000.0,145000.0
-product support,1,108500.0,108500.0
-product r&d,1,140000.0,140000.0
-programs : deployments : customer training,1,193000.0,193000.0
-programs : corporate operations engineering : finance,1,114000.0,114000.0
-program management & qa,1,222500.0,222500.0
-engineering & modeling,1,164650.0,164650.0
-engineering & data science,1,276500.0,276500.0
-enablement,1,73000.0,73000.0
-employer revenue,1,175500.0,175500.0
-embedded software,1,135600.0,135600.0
-embedded engineering,1,135600.0,135600.0
-ehs - hawthorne,1,155000.0,155000.0
-ehs,1,239000.0,239000.0
-ecosystem,1,100000.0,100000.0
-earned media,1,137500.0,137500.0
-early career,1,140000.0,140000.0
-products,1,320000.0,320000.0
-production support,1,117500.0,117500.0
-advisory services,1,157500.0,157500.0
-advertising r&d,1,223489.0,223489.0
-advanced software r&d,1,185000.0,185000.0
-administration and finance,1,196369.0,196369.0
-administration,1,225000.0,225000.0
-accounting & finance,1,161250.0,161250.0
-project delivery,1,122500.0,122500.0
-programs : program security : industrial and special program security,1,150000.0,150000.0
-programs : mission success : training & adoption,1,123000.0,123000.0
-programs : global defense programs : mission operations,1,295000.0,295000.0
-programs : deployments : training & adoption,1,123000.0,123000.0
-programs : deployments : technical publications,1,113000.0,113000.0
-programs : deployments : sustainment engineering,1,131000.0,131000.0
-programs : deployments : mission readiness,1,80000.0,80000.0
-programs : deployments : government property,1,129000.0,129000.0
-programs : deployments : deployments warehousing,1,256000.0,256000.0
+hardware platform : hardware engineering services : structural analysis,1,150000.0,150000.0
+hardware platform : hardware engineering services : rf & comms,1,144500.0,144500.0
 distribution,1,117500.0,117500.0
 digital transformation,1,125000.0,125000.0
 digital technology,1,160000.0,160000.0
 digital & digital commerce,1,150000.0,150000.0
 devops,1,187500.0,187500.0
 development (group),1,225000.0,225000.0
-developer relations,1,292500.0,292500.0
 devcloud services - na,1,105000.0,105000.0
 design & marketing,1,150000.0,150000.0
-deployments & support,1,80000.0,80000.0
-deployments,1,185000.0,185000.0
-demand planning,1,85000.0,85000.0
-provider network operations,1,248500.0,248500.0
-afs : counter intrusion engineering : mission operations,1,130500.0,130500.0
-afs : counter intrusion engineering : leadership,1,100000.0,100000.0
-afs : air defense engineering : management reserve,1,170000.0,170000.0
+hardware platform : hardware engineering services : firmware,1,222000.0,222000.0
+hardware platform : hardware engineering services : explosives engineering & operations,1,165000.0,165000.0
+hardware platform : hardware engineering services : electrical power systems,1,222000.0,222000.0
+hardware platform : hardware engineering services : electrical lab,1,134500.0,134500.0
+post sales,1,90000.0,90000.0
+policy & government affairs,1,145000.0,145000.0
+channels,1,117200.0,117200.0
+channel programs,1,103600.0,103600.0
+carrier & efm,1,112200.0,112200.0
+campus trading analyst,1,250000.0,250000.0
+business systems,1,170000.0,170000.0
+business analytics,1,122370.0,122370.0
+business - non sales,1,120500.0,120500.0
+product and ux,1,260000.0,260000.0
+product and experience,1,135000.0,135000.0
+product & technical program mgmt,1,207000.0,207000.0
+product & strategy,1,145000.0,145000.0
+product & business development,1,137500.0,137500.0
+pr & communications,1,155000.0,155000.0
+power systems,1,200000.0,200000.0
+posttrade,1,175000.0,175000.0
+hardware platform : hardware engineering services : thermal design,1,170000.0,170000.0
+hardware platform : core technology products : palmer design engineering,1,150000.0,150000.0
+hardware platform : core technology products : new product introduction,1,170000.0,170000.0
+hardware platform : core technology products : battery mechanical engineering,1,193000.0,193000.0
+hardware operations : supply chain : warehousing & transportation,1,193000.0,193000.0
+hardware operations : supply chain,1,146500.0,146500.0
+hardware operations : launched effects supply chain : warehousing & transportation,1,99000.0,99000.0
+hardware operations : launched effects supply chain : supply chain,1,99000.0,99000.0
+hardware engineering : test & evaluation,1,170000.0,170000.0
+hai research,1,387500.0,387500.0
+hai delivery ops,1,185000.0,185000.0
+engineering & modeling,1,164650.0,164650.0
+product management ops,1,95550.0,95550.0
+product management core,1,135600.0,135600.0
+product management & program management,1,202500.0,202500.0
+client service,1,186000.0,186000.0
+client engagement,1,145000.0,145000.0
+programs : deployments : sustainment engineering,1,131000.0,131000.0
+programs : deployments : mission readiness,1,80000.0,80000.0
+programs : deployments : government property,1,129000.0,129000.0
+programs : deployments : deployments warehousing,1,256000.0,256000.0
+programs : deployments : customer training,1,193000.0,193000.0
+bto,1,120050.0,120050.0
+brand success management,1,156750.0,156750.0
+brand creative,1,79000.0,79000.0
+brain interfaces hardware,1,175750.0,175750.0
+"body, closures and chassis",1,206000.0,206000.0
+backend engineering,1,157500.0,157500.0
+autonomy safety assurance,1,153500.0,153500.0
+programs : corporate operations engineering : finance,1,114000.0,114000.0
+program management & qa,1,222500.0,222500.0
+product support,1,108500.0,108500.0
+hardware platform : hardware engineering services : electrical engineering services,1,222000.0,222000.0
+air dominance & strike : mission autonomy engineering : mission software engineering,1,275000.0,275000.0
+air dominance & strike : mission autonomy engineering : mfx vehicles,1,275000.0,275000.0
+air dominance & strike : mission autonomy engineering : mfx coordinated effects,1,193000.0,193000.0
+air dominance & strike : air dominance & strike vehicle software : mission software engineering,1,193000.0,193000.0
+quant,1,175000.0,175000.0
+quality and reliability,1,199500.0,199500.0
+programs : program security : industrial and special program security,1,150000.0,150000.0
+programs : mission success : training & adoption,1,123000.0,123000.0
+programs : global defense programs : mission operations,1,295000.0,295000.0
+atlas search,1,157500.0,157500.0
+asic,1,212500.0,212500.0
+applications engineering,1,135000.0,135000.0
+altitude,1,131850.0,131850.0
+all departments,1,182890.5,182890.5
+programs : deployments : training & adoption,1,123000.0,123000.0
+programs : deployments : technical publications,1,113000.0,113000.0
+engineering & analytics,1,300000.0,300000.0
+embedded software,1,135600.0,135600.0
+embedded engineering,1,135600.0,135600.0
+electrical engineering,1,348500.0,348500.0
+ehs - hawthorne,1,155000.0,155000.0
+ehs,1,239000.0,239000.0
+editorial,1,130000.0,130000.0
+ecosystem,1,100000.0,100000.0
+gto,1,161000.0,161000.0
+growth marketing,1,115000.0,115000.0
+growth engineering,1,210000.0,210000.0
+growth & sales,1,237500.0,237500.0
+revenue operations,1,125000.0,125000.0
+air dominance & strike : test & evaluation air dominance & strike engineering : autonomous airpower test,1,170000.0,170000.0
+air dominance & strike : od air dominance & strike leadership & ops : business operations,1,150000.0,150000.0
+air dominance & strike : mission autonomy engineering : program management,1,165000.0,165000.0
+sales and marketing : business development : growth,1,256000.0,256000.0
+sales and growth,1,140000.0,140000.0
 sales & partnerships,1,160000.0,160000.0
-sales & go to market,1,212500.0,212500.0
-sales & business development,1,107500.0,107500.0
+air dominance & strike : air dominance & strike hardware : tooling design,1,291500.0,291500.0
+air dominance & strike : air dominance & strike hardware : electrical test,1,150000.0,150000.0
+air dominance & strike : air dominance & strike hardware : air vehicle lead,1,190000.0,190000.0
 safety strategy and operations,1,192500.0,192500.0
 safety,1,240000.0,240000.0
 runtime platform,1,187500.0,187500.0
@@ -925,153 +838,118 @@ robotics platform,1,205000.0,205000.0
 robotics hardware,1,135000.0,135000.0
 robotaxi operations,1,164000.0,164000.0
 rnd,1,239000.0,239000.0
-risk management,1,191000.0,191000.0
 risk and compliance,1,167500.0,167500.0
-research automation,1,112500.0,112500.0
-reliability,1,173000.0,173000.0
-quality assurance,1,135000.0,135000.0
-quality and reliability,1,199500.0,199500.0
-sales enablement,1,145000.0,145000.0
-sales development representatives,1,63350.0,63350.0
-sales and marketing : business development : growth,1,256000.0,256000.0
-database experience,1,187000.0,187000.0
-"data, technology & systems",1,83700.0,83700.0
-core operations : real estate & facilities : core operations,1,53500.0,53500.0
-core operations : events,1,80000.0,80000.0
-core operations : eh&s,1,101500.0,101500.0
-core development,1,250000.0,250000.0
-controls,1,175000.0,175000.0
-contra labs,1,175000.0,175000.0
-connected warfare : warfighter systems engineering : software engineering,1,339000.0,339000.0
-connected warfare : warfighter systems engineering : program management,1,170000.0,170000.0
-connected warfare : warfighter systems engineering : hardware engineering,1,242000.0,242000.0
-connected warfare : mission command engineering : reliability engineering,1,167000.0,167000.0
-sales and growth,1,140000.0,140000.0
-air dominance & strike : advanced effects engineering : chief engineering,1,256000.0,256000.0
-air dominance & strike : advanced effects engineering,1,256000.0,256000.0
-"ai, planning & insights",1,185000.0,185000.0
-"data, ai, & interoperability platform - qa",1,110000.0,110000.0
-data team,1,350000.0,350000.0
-data science / ai,1,150000.0,150000.0
-data platform,1,227875.0,227875.0
-data operations,1,180300.0,180300.0
-data intelligence,1,129000.0,129000.0
-data delivery,1,160000.0,160000.0
-data center operations (dig),1,198500.0,198500.0
-data center business,1,142000.0,142000.0
-"data & analytics, corp",1,102500.0,102500.0
-data & ai platform,1,105000.0,105000.0
-ai native - delivery,1,122500.0,122500.0
-ai builder experience,1,162000.0,162000.0
+engineering & development,1,150000.0,150000.0
+engineering & data science,1,276500.0,276500.0
 afs : space engineering : space mechanical,1,193000.0,193000.0
-software : software platform : frontier ai,1,256000.0,256000.0
-software : software platform : cloudos,1,193000.0,193000.0
-software : software platform : autonomy platform,1,193000.0,193000.0
-software - platform,1,310000.0,310000.0
-software - core,1,252500.0,252500.0
-simulation & graphics team,1,165000.0,165000.0
-silicon valley research lab (general),1,225000.0,225000.0
-security engineering,1,175000.0,175000.0
-security & it,1,150000.0,150000.0
+afs : space engineering : space capture,1,222000.0,222000.0
+afs : space engineering : business operations,1,170000.0,170000.0
+afs : intelligence systems engineering : mission software engineering,1,193000.0,193000.0
 scientific,1,212500.0,212500.0
 science & economics,1,107500.0,107500.0
-"sales, marketing & revenue",1,187500.0,187500.0
 sales solutions engineering,1,225000.0,225000.0
 sales operations,1,140000.0,140000.0
+sales enablement,1,145000.0,145000.0
 air dominance & strike : advanced effects engineering : program management,1,193000.0,193000.0
-software engineering & data,1,190000.0,190000.0
+air dominance & strike : advanced effects engineering : chief engineering,1,256000.0,256000.0
+air dominance & strike : advanced effects engineering,1,256000.0,256000.0
+ai products,1,312500.0,312500.0
+ai native - delivery,1,122500.0,122500.0
+ai engineering,1,250000.0,250000.0
+ai and automation (colorado),1,160000.0,160000.0
+ground software,1,182500.0,182500.0
+grid & operations,1,130000.0,130000.0
+global business & government affairs,1,187500.0,187500.0
+geotab vitality,1,116800.0,116800.0
+general studies - middle school,1,70000.0,70000.0
+general marketing,1,315000.0,315000.0
+general assembly,1,140500.0,140500.0
+general,1,325000.0,325000.0
+fraud intelligence,1,210000.0,210000.0
+financial planning and analysis,1,142894.0,142894.0
+services,1,90050.0,90050.0
+security engineering,1,175000.0,175000.0
+ai & quantum sensing,1,202400.0,202400.0
+ai & innovation,1,183500.0,183500.0
+ai,1,250000.0,250000.0
+afs : space engineering : systems engineering,1,170000.0,170000.0
 software and ml,1,190000.0,190000.0
 software and data solutions,1,80000.0,80000.0
 software : software platform : video,1,222000.0,222000.0
 software : software platform : sand table,1,222000.0,222000.0
 software : software platform : mission simulation,1,222000.0,222000.0
-customer value,1,130000.0,130000.0
-customer support & operations,1,90500.0,90500.0
-customer success managers,1,160000.0,160000.0
-customer success center of excellence,1,157000.0,157000.0
-customer success / professional services,1,205000.0,205000.0
-customer software,1,200000.0,200000.0
-customer project management,1,117850.0,117850.0
-ai & innovation,1,183500.0,183500.0
-agents,1,275000.0,275000.0
-afs : space engineering : systems engineering,1,170000.0,170000.0
-starlink enterprise sales & account management,1,137500.0,137500.0
-starlink aviation reliability,1,107500.0,107500.0
-spur,1,200000.0,200000.0
-sports platform (colorado),1,135000.0,135000.0
-"solutions, sales engineering & pre‑sales",1,312500.0,312500.0
-solutions engineering,1,205000.0,205000.0
-afs : space engineering : space capture,1,222000.0,222000.0
-afs : space engineering : business operations,1,170000.0,170000.0
-afs : intelligence systems engineering : mission software engineering,1,193000.0,193000.0
-corporate operations : corporate operations : revenue operations & corporate planning,1,170000.0,170000.0
-corporate development,1,115600.0,115600.0
-corporate & technology,1,165000.0,165000.0
-core team,1,300000.0,300000.0
-solutions consulting,1,155000.0,155000.0
+afs : discovery engineering : ml infrastructure,1,222000.0,222000.0
+afs : discovery engineering : cyber,1,222000.0,222000.0
+afs : counter intrusion engineering : sentry electrical engineering,1,150000.0,150000.0
+afs : counter intrusion engineering : sentry architect,1,170000.0,170000.0
+software : software platform : frontier ai,1,256000.0,256000.0
+software : software platform : cloudos,1,193000.0,193000.0
+software : software platform : autonomy platform,1,193000.0,193000.0
+software - platform,1,310000.0,310000.0
+simulation & graphics team,1,165000.0,165000.0
+silicon valley research lab (general),1,225000.0,225000.0
+growth & analytics,1,225000.0,225000.0
+"engineering, product, & design",1,210000.0,210000.0
+engineering team,1,242500.0,242500.0
+engineering operations,1,205000.0,205000.0
+engineering infrastructure,1,172500.0,172500.0
+engineering - na,1,145000.0,145000.0
+engineering - backend,1,169500.0,169500.0
+finance - others,1,163800.0,163800.0
+finance & business performance,1,235000.0,235000.0
+finance & accounting,1,157500.0,157500.0
+field sales,1,275000.0,275000.0
+field and channel marketing,1,126500.0,126500.0
+solutions engineering,1,192500.0,192500.0
+"solutions consulting, partners",1,154000.0,154000.0
 solutions and customer success,1,160000.0,160000.0
+solutions,1,130000.0,130000.0
 software leadership,1,287500.0,287500.0
-supply chain,1,83500.0,83500.0
-subscriptions r&d,1,199687.0,199687.0
-strategy and operations,1,175000.0,175000.0
-strategy,1,140000.0,140000.0
-core operations : security : physical security,1,170000.0,170000.0
-core operations : real estate & facilities : re&f operations,1,170000.0,170000.0
-customer enablement,1,135050.0,135050.0
-credit & risk,1,250000.0,250000.0
-creative/design/production,1,150000.0,150000.0
-creative services,1,81650.0,81650.0
-creative content,1,57500.0,57500.0
-strategic communications,1,56500.0,56500.0
-starship vehicle supply chain,1,137500.0,137500.0
-starship components supply chain,1,92500.0,92500.0
-starshield missions,1,108750.0,108750.0
-starshield ai missions,1,107500.0,107500.0
-tactical recon & strike : rocket motor systems engineering : program management,1,221000.0,221000.0
-"tactical recon & strike : rocket motor systems engineering : mechanical design, product lead",1,254500.0,254500.0
-corporate technology : strategic operations and transformation : strategic integration & global operations,1,150000.0,150000.0
-corporate technology : strategic operations and transformation : master data management,1,150000.0,150000.0
-corporate technology : infrastructure engineering : infrastructure operations,1,131000.0,131000.0
-corporate technology : infrastructure engineering : infrastructure engineering,1,146500.0,146500.0
-corporate technology : infrastructure engineering : cloud foundations,1,170000.0,170000.0
-corporate technology : information security : security engineering,1,174500.0,174500.0
-corporate technology : information security : program protection,1,193000.0,193000.0
-corporate technology : information security : product security operations,1,170000.0,170000.0
-corporate technology : information security : detection and response,1,193000.0,193000.0
-corporate technology : information security,1,131000.0,131000.0
+administration,1,225000.0,225000.0
+ad sales,1,140000.0,140000.0
+accounting & finance,1,161250.0,161250.0
 tactical recon & strike : ghost engineering : trs - systems engineering,1,193000.0,193000.0
 systems engineering - safety,1,226500.0,226500.0
 surgery & robot hardware,1,159500.0,159500.0
-support team,1,31000.0,31000.0
-us - corporate it,1,115000.0,115000.0
-ai and automation (colorado),1,160000.0,160000.0
-technology operations,1,121250.0,121250.0
-ai & quantum sensing,1,202400.0,202400.0
-workforce solutions,1,170000.0,170000.0
-• content,1,165000.0,165000.0
+supply chain,1,83500.0,83500.0
+subscriptions r&d,1,199687.0,199687.0
+strategy,1,132500.0,132500.0
+strategic communications,1,56500.0,56500.0
+steam,1,75000.0,75000.0
+starship vehicle supply chain,1,137500.0,137500.0
+starshield missions,1,108750.0,108750.0
+starshield ai missions,1,107500.0,107500.0
+starlink ground network engineering,1,110000.0,110000.0
+starlink aviation reliability,1,107500.0,107500.0
 17-hardware development,1,152620.0,152620.0
-voice,1,157500.0,157500.0
-therapeutic areas,1,161000.0,161000.0
-the long lake team,1,250000.0,250000.0
-templates : intern,1,130500.0,130500.0
-technology strategy and execution,1,110000.0,110000.0
-technology services,1,198930.0,198930.0
-user experience design,1,262500.0,262500.0
-technical support operations,1,137500.0,137500.0
-technical - product,1,210000.0,210000.0
-insurance,1,162500.0,162500.0
-brand success management,1,156750.0,156750.0
-magenta,1,224000.0,224000.0
-mag,1,175000.0,175000.0
-machine learning engineering,1,300000.0,300000.0
-machine learning and data engineer,1,180000.0,180000.0
-logistics,1,191500.0,191500.0
-listen labs,1,175000.0,175000.0
-legis1,1,70000.0,70000.0
-legal (legal),1,162550.0,162550.0
-leadership (product),1,299000.0,299000.0
-vehicle software & electrical engineering,1,155000.0,155000.0
-vehicle program management & robot line vh7,1,215000.0,215000.0
-user research and product operations,1,213000.0,213000.0
-corporate technology : arsenalos : factory systems,1,145000.0,145000.0
 xuyu,1,156000.0,156000.0
+x-bat engineering - software,1,200000.0,200000.0
+78000 - executive,1,112500.0,112500.0
+52-finance,1,129725.0,129725.0
+44-quality operations,1,130130.0,130130.0
+400 - sales,1,222000.0,222000.0
+4. g/a,1,117500.0,117500.0
+391 business analytics,1,93280.0,93280.0
+teacher,1,72500.0,72500.0
+tax operations,1,90000.0,90000.0
+tax,1,145000.0,145000.0
+tactical recon & strike : rocket motor systems engineering : thermal,1,146500.0,146500.0
+tactical recon & strike : rocket motor systems engineering : systems engineering,1,167000.0,167000.0
+tactical recon & strike : rocket motor systems engineering : program management,1,221000.0,221000.0
+"tactical recon & strike : rocket motor systems engineering : mechanical design, product lead",1,254500.0,254500.0
+technology strategy and execution,1,110000.0,110000.0
+technology operations,1,121250.0,121250.0
+technical - product,1,210000.0,210000.0
+technical - engineering,1,137000.0,137000.0
+technical,1,250000.0,250000.0
+account management + customer success,1,195000.0,195000.0
+92740-finance & accounting,1,116000.0,116000.0
+user acquisition,1,120000.0,120000.0
+up - unified platform,1,225000.0,225000.0
+therapeutic areas,1,161000.0,161000.0
+36000 - creative services,1,66850.0,66850.0
+33000 - growth,1,170000.0,170000.0
+31-manufacturing development engineering,1,152620.0,152620.0
+300 - product,1,230500.0,230500.0
+28600 - consumer experience,1,145000.0,145000.0
+22-program management,1,159885.0,159885.0

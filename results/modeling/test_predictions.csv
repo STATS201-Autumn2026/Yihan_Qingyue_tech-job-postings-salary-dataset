@@ -1,0 +1,569 @@
+posted_at,department,salary_midpoint,Training-set median,Linear Regression,XGBoost
+2026-07-13T05:32:29-04:00,data engineering,200000.0,185000.0,154003.67,132644.3
+2026-07-13T17:09:37-04:00,hardware platform : hardware engineering services : thermal design,170000.0,185000.0,188889.45,170763.47
+2026-07-13T17:18:22-04:00,hardware platform : hardware engineering services,170000.0,185000.0,188889.45,170763.47
+2026-07-13T14:01:12-04:00,corporate technology : corporateos : people solutions,256000.0,185000.0,176232.16,161940.72
+2026-07-13T14:16:24Z,user acquisition,120000.0,185000.0,179031.81,163397.88
+2026-07-13T10:39:53-04:00,manufacturing : imaging production : imaging - supply chain,222000.0,185000.0,174991.33,168215.62
+2026-07-13T11:53:55-04:00,maritime & maneuver dominance : maneuver dominance engineering : business operations,130500.0,185000.0,190804.06,178604.8
+2026-07-13T09:10:57-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations,193000.0,185000.0,239245.69,229717.9
+2026-07-13T12:54:39-04:00,product,308750.0,185000.0,230237.92,215271.53
+2026-07-13T12:02:09-04:00,strategy & analytics,194750.0,185000.0,139069.95,145258.0
+2026-07-13T09:10:58-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations,222000.0,185000.0,239245.69,229717.9
+2026-07-13T12:50:40-04:00,core operations : security : counterintelligence,114500.0,185000.0,162992.75,166342.12
+2026-07-13T12:50:38-04:00,core operations : security : counterintelligence,114500.0,185000.0,162992.75,166342.12
+2026-07-13T10:31:36-04:00,hardware operations : launched effects supply chain : supply chain,99000.0,185000.0,190804.06,178604.8
+2026-07-13T17:34:38-04:00,software : software platform : dope,222000.0,185000.0,207416.3,211739.1
+2026-07-13T12:49:18-04:00,core operations : security : counterintelligence,150000.0,185000.0,162992.75,166342.12
+2026-07-13T05:18:06-04:00,data science,200000.0,185000.0,179173.06,133751.6
+2026-07-13T15:34:10-04:00,manufacturing : manufacturing engineering : manufacturing automation,131000.0,185000.0,190804.06,178604.8
+2026-07-13T17:34:37-04:00,software : software platform : dope,222000.0,185000.0,207416.3,211739.1
+2026-07-13T12:16:32-04:00,strategy & analytics,281250.0,185000.0,139069.95,145258.0
+2026-07-13T14:07:05-04:00,manufacturing : manufacturing engineering : manufacturing automation,170000.0,185000.0,190804.06,178604.8
+2026-07-13T17:34:37-04:00,software : software platform : dope,222000.0,185000.0,207416.3,211739.1
+2026-07-13T21:25:32Z,tax,145000.0,185000.0,131499.02,151451.02
+2026-07-13T17:34:24-04:00,hardware platform : hardware test operations : test & evaluation,100000.0,185000.0,166562.45,172162.86
+2026-07-13T12:48:09-04:00,hardware platform : hardware test operations,100000.0,185000.0,234695.23,202720.5
+2026-07-13T17:34:36-04:00,software : software platform : dope,222000.0,185000.0,207416.3,211739.1
+2026-07-13T13:51:37-04:00,atg,289530.5,185000.0,134922.92,172997.31
+2026-07-13T21:37:09Z,software engineering,114500.0,185000.0,117742.375,159206.7
+2026-07-13T10:09:04-04:00,campus,225000.0,185000.0,51870.348,238807.58
+2026-07-13T14:00:29-04:00,corporate technology : corporateos : people solutions,256000.0,185000.0,176232.16,161940.72
+2026-07-13T18:54:04Z,places and build,195500.0,185000.0,135029.39,157528.3
+2026-07-13T05:32:30-04:00,data engineering,200000.0,185000.0,154003.67,132644.3
+2026-07-13T19:34:19-04:00,corporate technology : corporate technology platform : platform engineering,256000.0,185000.0,189588.05,190190.19
+2026-07-13T18:09:43-04:00,air dominance & strike : air dominance & strike hardware : tooling design,291500.0,185000.0,176319.73,179076.38
+2026-07-13T18:50:01-04:00,finance & accounting : finance : finance,114500.0,185000.0,140576.75,145213.94
+2026-07-13T10:13:31-04:00,campus,225000.0,185000.0,55296.527,244596.86
+2026-07-13T17:19:40-04:00,hardware platform : hardware engineering services : materials engineering,170000.0,185000.0,171439.67,174830.34
+2026-07-13T11:11:16-04:00,corporate technology : information security : product security operations,170000.0,185000.0,178940.84,168499.97
+2026-07-13T10:34:56-04:00,campus trading analyst,250000.0,185000.0,56911.3,309596.0
+2026-07-13T10:53:44-04:00,campus quantitative research,275000.0,185000.0,225413.61,189156.95
+2026-07-13T17:03:10-04:00,mission systems : imaging engineering,166500.0,185000.0,162992.75,166342.12
+2026-07-13T05:19:50-04:00,data science,200000.0,185000.0,179173.06,133751.6
+2026-07-13T10:32:14-04:00,campus quantitative research,275000.0,185000.0,44909.184,309596.0
+2026-07-13T17:19:17-04:00,hardware platform : hardware engineering services,150000.0,185000.0,188889.45,170763.47
+2026-07-14T12:39:06-04:00,customer success,154000.0,185000.0,181896.42,191553.22
+2026-07-14T14:45:00-04:00,corporate technology : arsenalos,193000.0,185000.0,150763.2,164977.14
+2026-07-14T19:57:47Z,business applications,244500.0,185000.0,171249.14,192984.14
+2026-07-14T10:57:29-04:00,core operations : real estate & facilities : design & construction,193000.0,185000.0,139930.31,140976.44
+2026-07-13T23:45:20-04:00,hardware platform : hardware engineering services,233000.0,185000.0,175937.94,168861.6
+2026-07-14T11:31:45-04:00,sales & marketing,176250.0,185000.0,250855.06,202438.62
+2026-07-14T12:37:06-04:00,hardware platform : hardware engineering services : materials engineering,170000.0,185000.0,171439.67,174830.34
+2026-07-14T16:24:53-04:00,people : people operations : core people operations,150000.0,185000.0,190999.05,162146.39
+2026-07-14T20:12:03Z,software platforms and product,172500.0,185000.0,167275.61,169419.06
+2026-07-14T17:20:56Z,ms security,180000.0,185000.0,194128.78,222680.16
+2026-07-14T10:07:52-04:00,data & ai,172500.0,185000.0,139140.67,150387.69
+2026-07-14T19:58:38-04:00,80-business development,183230.0,185000.0,141107.86,140525.56
+2026-07-14T11:48:54-04:00,hardware platform : core technology products : actuators,170000.0,185000.0,189011.25,180014.38
+2026-07-14T12:42:25-04:00,hardware platform : hardware engineering services : materials engineering,131000.0,185000.0,171439.67,174830.34
+2026-07-14T18:21:14-04:00,algorithms & data,327750.0,185000.0,242632.1,207754.83
+2026-07-14T11:45:24-04:00,hardware platform : core technology products : actuators,150000.0,185000.0,189011.25,180014.38
+2026-07-14T11:51:40-04:00,hardware platform : core technology products : actuators,146000.0,185000.0,189011.25,180014.38
+2026-07-14T16:27:29Z,product & technical program mgmt,207000.0,185000.0,156137.36,161179.42
+2026-07-14T23:05:57Z,enterprise security,199500.0,185000.0,195264.02,190638.72
+2026-07-14T11:24:55-04:00,epm,95550.0,185000.0,121306.84,120965.125
+2026-07-14T11:17:00-04:00,legal and business affairs,222000.0,185000.0,184772.16,169789.0
+2026-07-14T11:17:01-04:00,legal and business affairs,191500.0,185000.0,184772.16,169789.0
+2026-07-14T11:57:29-04:00,hardware platform : core technology products : actuators,146000.0,185000.0,189011.25,180014.38
+2026-07-14T11:52:00-04:00,strategy & analytics,327750.0,185000.0,181925.73,187535.34
+2026-07-14T10:42:36-04:00,people,123500.0,185000.0,133527.02,138073.67
+2026-07-14T11:16:57-04:00,legal and business affairs,222000.0,185000.0,184772.16,169789.0
+2026-07-14T11:16:59-04:00,legal and business affairs,222000.0,185000.0,184772.16,169789.0
+2026-07-15T02:59:39Z,manufacturing engineering,175000.0,185000.0,218751.66,200784.16
+2026-07-15T14:21:54-04:00,core operations : security : industrial and special program security,150000.0,185000.0,155755.88,166342.12
+2026-07-15T10:19:08-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : software engineering,222000.0,185000.0,214770.78,209102.89
+2026-07-15T16:25:18-04:00,air dominance & strike : air dominance & strike hardware : air vehicle structures,114500.0,185000.0,162992.75,166342.12
+2026-07-14T23:02:09-04:00,maritime & maneuver dominance : maritime enabling technology : robotics software,256000.0,185000.0,269071.72,220591.88
+2026-07-15T10:19:08-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : software engineering,222000.0,185000.0,214770.78,209102.89
+2026-07-15T21:16:50Z,people,138000.0,185000.0,156256.38,162422.03
+2026-07-15T23:10:08Z,open jobs,194000.0,185000.0,152935.69,151843.97
+2026-07-15T08:50:05-04:00,data,132500.0,185000.0,148413.95,133748.28
+2026-07-15T11:13:34-04:00,mission systems : electromagnetic warfare engineering : ew programs,222000.0,185000.0,199989.16,202879.69
+2026-07-15T17:18:26-04:00,afs : counter intrusion engineering : sentry mechanical engineering,222000.0,185000.0,162992.75,166342.12
+2026-07-15T20:49:21Z,enterprise applications,241000.0,185000.0,195331.83,203332.94
+2026-07-15T08:50:53-04:00,data,107500.0,185000.0,127142.305,124027.445
+2026-07-15T17:24:28-04:00,maritime & maneuver dominance : undersea dominance - engineering & operations : program & product management,256000.0,185000.0,218751.66,200784.16
+2026-07-15T16:41:17-04:00,core operations : events,80000.0,185000.0,129177.63,138901.23
+2026-07-14T22:20:33-04:00,afs : intelligence systems engineering,170000.0,185000.0,174991.33,168215.62
+2026-07-15T14:15:40-04:00,maritime & maneuver dominance : maritime division leadership : division leadership & operations,170000.0,185000.0,190804.06,178604.8
+2026-07-14T23:04:41-04:00,maritime & maneuver dominance : maritime enabling technology : robotics software,295000.0,185000.0,256537.08,216006.12
+2026-07-15T16:34:46-04:00,corporate technology : corporateos,150000.0,185000.0,179142.47,182587.28
+2026-07-15T08:54:33-04:00,finance,234500.0,185000.0,196606.22,184350.42
+2026-07-15T20:07:05Z,platform safety engineering and analysis,238000.0,185000.0,215393.11,226305.53
+2026-07-15T14:35:21-04:00,software : software platform,222000.0,185000.0,206507.6,196312.83
+2026-07-15T10:34:50Z,financial planning and analysis,142894.0,185000.0,213038.05,186572.94
+2026-07-15T09:55:34-04:00,programs : deployments : integrated product support,254500.0,185000.0,174991.33,168215.62
+2026-07-15T17:20:00-04:00,afs : counter intrusion engineering : sentry mechanical engineering,170000.0,185000.0,162992.75,166342.12
+2026-07-15T11:18:05-04:00,mission systems : electromagnetic warfare engineering : ew ui / hmi software,222000.0,185000.0,172155.31,177112.0
+2026-07-15T12:25:35-04:00,programs : deployments : deployment operations,150000.0,185000.0,145541.7,139211.28
+2026-07-15T16:33:54-04:00,corporate technology : corporateos,150000.0,185000.0,179142.47,182587.28
+2026-07-15T09:54:37-04:00,programs : deployments : integrated product support,254500.0,185000.0,174991.33,168215.62
+2026-07-15T09:49:50-04:00,programs : deployments : integrated product support,254500.0,185000.0,174991.33,168215.62
+2026-07-15T14:54:32-04:00,hardware platform : hardware test operations : hardware test operations,170000.0,185000.0,204464.84,187078.78
+2026-07-15T11:40:52-04:00,83-sales & marketing,102970.0,185000.0,169032.55,163408.33
+2026-07-15T09:51:13-04:00,programs : deployments : integrated product support,254500.0,185000.0,174991.33,168215.62
+2026-07-15T21:31:23Z,product management & alliances - na,135000.0,185000.0,155573.72,161791.44
+2026-07-15T20:18:28-04:00,hardware engineering,217500.0,185000.0,184085.48,174152.4
+2026-07-16T12:53:24-04:00,legal and business affairs,100000.0,185000.0,155755.88,166342.12
+2026-07-16T19:02:23Z,data engineering,180000.0,185000.0,174536.16,163567.5
+2026-07-16T12:53:25-04:00,legal and business affairs,100000.0,185000.0,155755.88,166342.12
+2026-07-16T12:00:04-04:00,core operations : security : industrial and special program security,100000.0,185000.0,144454.83,148465.2
+2026-07-16T10:07:19-04:00,afs : discovery engineering : golden dome,222000.0,185000.0,187466.14,199002.89
+2026-07-16T17:49:05Z,data science,131400.0,185000.0,162890.97,221016.58
+2026-07-16T10:24:46-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,222000.0,185000.0,217026.36,203632.19
+2026-07-16T14:38:47Z,tech,200000.0,185000.0,125694.01,173663.31
+2026-07-16T18:33:49Z,product,186000.0,185000.0,240163.72,219230.55
+2026-07-16T16:56:58-04:00,equity midfreq 5,212500.0,185000.0,238759.28,192415.03
+2026-07-16T13:20:42-04:00,tactical recon & strike,130500.0,185000.0,160402.9,164439.31
+2026-07-16T11:26:42-04:00,revenue support,95550.0,185000.0,102035.33,93724.18
+2026-07-16T09:17:51-04:00,manufacturing : imaging production : imaging - manufacturing leadership,305000.0,185000.0,162992.75,166342.12
+2026-07-16T16:47:00-04:00,manufacturing : manufacturing : production operations,100000.0,185000.0,149536.61,154113.28
+2026-07-16T22:24:19Z,clinical affairs,167280.0,185000.0,202840.61,204433.25
+2026-07-16T15:43:28-04:00,global business affairs,93750.0,185000.0,29134.639,32494.785
+2026-07-16T12:35:20-04:00,people : people operations : core people operations,150000.0,185000.0,190999.05,162146.39
+2026-07-16T10:07:20-04:00,afs : discovery engineering : golden dome,222000.0,185000.0,187466.14,199002.89
+2026-07-16T07:28:51-04:00,manufacturing : undersea dominance - production : quality engineering,146500.0,185000.0,149536.61,154113.28
+2026-07-16T12:38:17-04:00,hardware platform : hardware test operations : hardware test operations,170000.0,185000.0,155640.8,168215.62
+2026-07-16T14:43:55-04:00,sales,80000.0,185000.0,160819.69,142665.16
+2026-07-16T13:20:42-04:00,tactical recon & strike,170000.0,185000.0,160402.9,164439.31
+2026-07-16T10:10:32-04:00,afs : discovery engineering : bladerunner,193000.0,185000.0,192728.88,201745.19
+2026-07-16T16:52:49-04:00,g&a,275000.0,185000.0,141114.19,174825.53
+2026-07-16T13:48:47-04:00,core operations : real estate & facilities : design & construction,115000.0,185000.0,139930.31,140976.44
+2026-07-16T21:48:44Z,engineering,100000.0,185000.0,190962.44,183127.19
+2026-07-16T15:59:38-04:00,hardware platform : hardware test operations : hardware test operations,86500.0,185000.0,162992.75,166342.12
+2026-07-16T11:46:26-04:00,tactical recon & strike,146500.0,185000.0,229788.23,210563.7
+2026-07-16T11:00:56-04:00,product operations,180000.0,185000.0,170376.31,181664.47
+2026-07-17T12:37:44-04:00,manufacturing : manufacturing operations,113000.0,185000.0,138686.81,140976.44
+2026-07-17T14:48:15-04:00,programs : demand & supply planning : demand & supply planning,256000.0,185000.0,144454.83,148465.2
+2026-07-17T16:10:36-04:00,manufacturing : aerostructures production : supply chain,110000.0,185000.0,162992.75,166342.12
+2026-07-17T12:11:20-04:00,afs : air defense engineering : mission operations,154500.0,185000.0,173671.27,164803.55
+2026-07-17T16:18:14-04:00,mission systems : imaging engineering : imaging - electrical engineering,150000.0,185000.0,217174.8,187713.22
+2026-07-17T22:17:08Z,software quality assurance,202500.0,185000.0,217354.25,198068.67
+2026-07-17T12:27:25-04:00,hardware platform : hardware test operations : hardware test operations,130500.0,185000.0,168009.44,179814.81
+2026-07-17T18:12:45-04:00,programs : deployments : technical operations,130500.0,185000.0,162992.75,166342.12
+2026-07-17T13:41:12-04:00,revenue support,135600.0,185000.0,78079.28,90447.01
+2026-07-17T12:02:58-04:00,customer project management,117850.0,185000.0,121306.84,120965.125
+2026-07-16T20:49:49-04:00,programs : deployments : technical operations,170000.0,185000.0,162992.75,166342.12
+2026-07-17T14:53:50-04:00,391 business analytics,93280.0,185000.0,133649.83,127246.86
+2026-07-17T18:00:58-04:00,manufacturing : undersea reconnaissance & strike - production : manufacturing engineering,150000.0,185000.0,191836.38,180308.52
+2026-07-17T17:56:43-04:00,maritime & maneuver dominance : maritime enabling technology : software engineering,222000.0,185000.0,239245.69,229717.9
+2026-07-17T10:50:07-04:00,data & ai,172500.0,185000.0,155823.47,177947.34
+2026-07-17T10:29:07-04:00,customer success center of excellence,157000.0,185000.0,224420.25,207645.88
+2026-07-17T16:41:05Z,autonomy software,266000.0,185000.0,265810.16,258733.88
+2026-07-17T15:33:55-04:00,verification & validation,310000.0,185000.0,176494.03,185090.31
+2026-07-17T09:59:03-04:00,afs : intelligence systems engineering : deployment operations,170000.0,185000.0,162992.75,166342.12
+2026-07-20T18:17:11-04:00,maritime & maneuver dominance : maneuver dominance engineering : md - advanced capabilities,193000.0,185000.0,190858.66,197000.73
+2026-07-20T18:09:32-04:00,maritime & maneuver dominance : maneuver dominance engineering : md - advanced capabilities,193000.0,185000.0,190858.66,197000.73
+2026-07-20T16:29:56Z,personalization,221374.5,185000.0,159554.94,211351.95
+2026-07-20T05:13:59Z,hardware engineering,160000.0,185000.0,207021.25,200955.6
+2026-07-20T12:16:37-04:00,corporate technology : strategic operations and transformation : strategic ventures,165000.0,185000.0,174991.33,168215.62
+2026-07-20T15:20:43-04:00,connected warfare : edge compute & communications engineering : connected warfare mechanical design,170000.0,185000.0,192514.86,178604.8
+2026-07-20T12:54:15-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,255000.0,185000.0,167662.9,179216.64
+2026-07-20T15:20:02-04:00,mission systems : imaging engineering : imaging - engineering technicians,100000.0,185000.0,175937.94,168861.6
+2026-07-20T20:31:35Z,enterprise operations,350000.0,185000.0,178918.83,204369.3
+2026-07-20T20:26:31Z,enterprise operations,350000.0,185000.0,194597.02,232499.8
+2026-07-20T22:15:01Z,software systems,219500.0,185000.0,185913.1,194232.14
+2026-07-20T10:54:11-04:00,corporate technology,188125.0,185000.0,146819.94,159864.58
+2026-07-20T12:34:33-04:00,value engineering,157500.0,185000.0,173716.16,197525.23
+2026-07-20T18:53:52-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,222000.0,185000.0,134974.02,184597.44
+2026-07-20T04:34:49Z,data platform,227875.0,185000.0,149279.14,195711.08
+2026-07-20T22:46:07Z,indirect procurement,192500.0,185000.0,145593.06,160193.62
+2026-07-20T10:54:46-04:00,maritime & maneuver dominance : maneuver dominance engineering : field test engineering,156000.0,185000.0,187331.75,182402.62
+2026-07-20T19:25:25-04:00,mission systems : electromagnetic warfare engineering : ew embedded software,193000.0,185000.0,179396.88,187886.75
+2026-07-20T17:57:46Z,sales,222815.0,185000.0,129857.6,175129.22
+2026-07-20T18:56:55Z,engineering,312500.0,185000.0,389847.28,220734.97
+2026-07-20T17:09:17-04:00,manufacturing : launched effects production : quality,146500.0,185000.0,177916.97,163916.98
+2026-07-21T17:17:54Z,marketing & pr,197500.0,185000.0,255379.33,169115.42
+2026-07-21T06:12:15Z,molecular biology,95550.0,185000.0,205230.64,184627.19
+2026-07-21T15:55:35-04:00,engineering : blades,284000.0,185000.0,267616.88,217553.33
+2026-07-21T16:32:18Z,engineering,215000.0,185000.0,213518.08,203300.75
+2026-07-21T10:45:00-04:00,corporate technology : corporateos : finance solutions,193000.0,185000.0,212280.77,198094.38
+2026-07-21T21:19:07Z,engineering,217500.0,185000.0,216015.98,204714.2
+2026-07-21T16:59:34-04:00,18-manufacturing engineering,114415.0,185000.0,161961.88,181664.47
+2026-07-21T15:57:29-04:00,air dominance & strike : mission autonomy engineering : mfx coordinated effects,193000.0,185000.0,338433.3,206941.89
+2026-07-21T17:05:12Z,managed detection response and security operations,98500.0,185000.0,112094.766,134101.55
+2026-07-21T14:59:22-04:00,corporate technology : arsenalos,146500.0,185000.0,193450.36,166200.05
+2026-07-21T17:08:28Z,marketing & pr,237500.0,185000.0,292785.47,189844.97
+2026-07-21T17:06:46Z,managed detection response and security operations,88000.0,185000.0,112094.766,134101.55
+2026-07-20T20:53:19-04:00,19-test engineering,176260.0,185000.0,145542.53,148065.77
+2026-07-21T08:50:36-04:00,manufacturing : undersea reconnaissance & strike - production : manufacturing engineering,146500.0,185000.0,151708.92,152173.03
+2026-07-21T18:04:57-04:00,sales and marketing : business development : air dominance & strike capture,222000.0,185000.0,176319.73,179076.38
+2026-07-21T01:06:10-04:00,mission systems : electromagnetic warfare engineering : ew,294500.0,185000.0,200622.78,190722.55
+2026-07-21T14:17:23-04:00,creative services,81650.0,185000.0,32507.31,32308.395
+2026-07-21T22:05:08Z,product and ux,260000.0,185000.0,195496.02,193837.8
+2026-07-21T11:30:28-04:00,mission systems : imaging engineering : imaging - product chief engineering,222000.0,185000.0,171806.64,170822.77
+2026-07-21T15:45:41-04:00,afs : intelligence systems engineering : software - intelligence systems,193000.0,185000.0,206350.28,191793.77
+2026-07-21T13:45:53-04:00,security,120050.0,185000.0,143302.1,144209.11
+2026-07-21T19:10:07-04:00,afs : intelligence systems engineering : software - intelligence systems,170000.0,185000.0,155574.77,147159.03
+2026-07-20T20:59:24-04:00,hardware platform : hardware test operations : test & evaluation,130500.0,185000.0,168009.44,179814.81
+2026-07-21T15:52:51-04:00,hardware platform : hardware engineering services : rf & comms,144500.0,185000.0,176560.19,168215.62
+2026-07-21T15:14:25-04:00,hardware platform : quality engineering : product quality engineering,146500.0,185000.0,215866.48,182043.77
+2026-07-21T16:50:20-04:00,programs : deployments : technical operations,165000.0,185000.0,174991.33,168215.62
+2026-07-21T11:33:20-04:00,corporate technology : classified systems : classified operations,153000.0,185000.0,149536.61,154113.28
+2026-07-21T00:45:36-04:00,manufacturing : manufacturing engineering : manufacturing engineering,170000.0,185000.0,162992.75,166342.12
+2026-07-21T00:41:09-04:00,manufacturing : manufacturing engineering : manufacturing engineering,170000.0,185000.0,162992.75,166342.12
+2026-07-21T14:13:58-04:00,afs : air defense engineering : software engineering,193000.0,185000.0,184060.05,174006.14
+2026-07-21T19:24:07-04:00,programs : deployments : technical operations,146500.0,185000.0,149536.61,154113.28
+2026-07-21T11:33:21-04:00,corporate technology : classified systems : classified operations,209500.0,185000.0,160544.62,156415.75
+2026-07-21T14:04:09-04:00,afs : air defense engineering : software engineering,150000.0,185000.0,139902.95,157796.39
+2026-07-21T18:16:28-04:00,corporate technology : strategic operations and transformation : enterprise systems architecture,150000.0,185000.0,166776.55,147543.5
+2026-07-22T10:11:25-04:00,manufacturing : aerostructures production : aerostructures production,149500.0,185000.0,172001.22,168038.92
+2026-07-21T21:02:09-04:00,hardware platform : quality engineering : product quality engineering,146500.0,185000.0,215866.48,182043.77
+2026-07-22T16:40:31-04:00,mission systems : battlespace awareness engineering : battlespace awareness air & missile defense,221000.0,185000.0,185159.88,177268.31
+2026-07-22T16:41:30-04:00,mission systems : battlespace awareness engineering,221000.0,185000.0,259336.64,184611.33
+2026-07-22T10:04:24-04:00,manufacturing : aerostructures production : aerostructures production,149500.0,185000.0,172001.22,168038.92
+2026-07-22T22:40:16Z,quality and reliability,199500.0,185000.0,141289.38,161530.89
+2026-07-22T16:48:21-04:00,security,175750.0,185000.0,131863.58,167917.67
+2026-07-22T16:41:28-04:00,mission systems : battlespace awareness engineering : battlespace awareness air & missile defense,221000.0,185000.0,185159.88,177268.31
+2026-07-22T16:40:01-04:00,mission systems : battlespace awareness engineering,221000.0,185000.0,259336.64,184611.33
+2026-07-22T14:48:33-04:00,mission systems : imaging engineering : imaging - production and qa software,222000.0,185000.0,166917.22,167729.92
+2026-07-22T12:04:37-04:00,engineering,250000.0,185000.0,320515.47,247701.36
+2026-07-22T16:22:24-04:00,starlink network engineering,215000.0,185000.0,235937.6,150231.45
+2026-07-22T16:20:45-04:00,starlink network engineering,212500.0,185000.0,235937.6,150231.45
+2026-07-22T12:16:25-04:00,core operations : real estate & facilities : design & construction,130500.0,185000.0,149178.52,152449.61
+2026-07-22T18:19:13-04:00,revenue support,64000.0,185000.0,118374.22,121360.195
+2026-07-22T16:42:21-04:00,mission systems : battlespace awareness engineering : battlespace awareness air & missile defense,221000.0,185000.0,185159.88,177268.31
+2026-07-22T15:45:21-04:00,embedded software,135600.0,185000.0,124964.33,130890.445
+2026-07-22T15:34:30-04:00,air dominance & strike : od air dominance & strike leadership & ops : business operations,150000.0,185000.0,138686.81,140976.44
+2026-07-22T22:47:19Z,product engineering,190000.0,185000.0,206755.86,197866.1
+2026-07-22T00:16:56-04:00,manufacturing : manufacturing operations : production operations,123000.0,185000.0,151166.61,148465.2
+2026-07-22T16:16:56-04:00,core operations : security : corporate physical security,170000.0,185000.0,156705.11,146404.67
+2026-07-22T16:16:57-04:00,core operations : security : corporate physical security,170000.0,185000.0,156705.11,146404.67
+2026-07-22T14:53:42-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : program & product management,150000.0,185000.0,187860.95,192128.61
+2026-07-22T14:53:40-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : program & product management,193000.0,185000.0,187860.95,192128.61
+2026-07-22T15:43:21Z,places and build,179500.0,185000.0,147180.08,159472.33
+2026-07-22T14:19:12Z,engineering,245000.0,185000.0,315132.22,247750.48
+2026-07-22T15:15:44-04:00,tactical recon & strike,256000.0,185000.0,167241.0,198734.14
+2026-07-22T18:13:22-04:00,revenue support,64000.0,185000.0,89443.16,89551.82
+2026-07-22T13:37:45-04:00,core operations : eh&s : eh&s,113000.0,185000.0,162992.75,166342.12
+2026-07-22T22:58:47Z,operations & communications,132500.0,185000.0,145542.53,148065.77
+2026-07-22T14:57:34-04:00,air dominance & strike : air dominance & strike hardware : emc engineering,150000.0,185000.0,164454.2,166342.12
+2026-07-22T21:46:58Z,engineering,210000.0,185000.0,253852.47,221704.81
+2026-07-22T22:12:20Z,dev,172500.0,185000.0,203914.72,190474.78
+2026-07-22T19:16:32-04:00,mission systems : electromagnetic warfare engineering,193000.0,185000.0,171806.64,170822.77
+2026-07-23T11:14:44-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,129000.0,185000.0,184766.69,169914.03
+2026-07-23T14:50:47-04:00,core operations : real estate & facilities : design & construction,130500.0,185000.0,149178.52,152449.61
+2026-07-23T04:48:58Z,autonomy software,229500.0,185000.0,243781.1,226962.6
+2026-07-23T07:31:06Z,open jobs,151500.0,185000.0,167472.9,199492.17
+2026-07-23T17:54:35-04:00,finance & accounting : finance : finance,294500.0,185000.0,121437.64,128164.18
+2026-07-23T11:51:00-04:00,core operations : security : corporate physical security,150000.0,185000.0,186866.77,192322.73
+2026-07-23T17:33:12-04:00,corporate technology : corporateos : corporate data & engineering,193000.0,185000.0,217175.44,186777.31
+2026-07-23T11:02:42-04:00,mission systems : battlespace awareness engineering,221000.0,185000.0,259336.64,184611.33
+2026-07-23T11:39:54-04:00,engineering : blades,284000.0,185000.0,267616.88,217553.33
+2026-07-23T13:15:19Z,financial planning & analysis,116000.0,185000.0,87309.16,126962.016
+2026-07-23T13:43:22-04:00,core operations : real estate & facilities : design & construction,113000.0,185000.0,149178.52,152449.61
+2026-07-23T11:43:51-04:00,legal and environmental operations - starbase,217500.0,185000.0,145542.53,148065.77
+2026-07-23T16:18:32-04:00,people : talent acquisition : sourcing,170000.0,185000.0,162992.75,166342.12
+2026-07-23T11:41:15-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,86500.0,185000.0,135210.03,129487.836
+2026-07-23T15:44:10-04:00,software : software platform,222000.0,185000.0,214161.28,217587.98
+2026-07-23T18:43:11Z,sales,155000.0,185000.0,150824.48,189186.19
+2026-07-23T13:53:05-04:00,oversight engineering,250271.0,185000.0,168651.58,215881.72
+2026-07-23T12:52:35Z,computer vision,130000.0,185000.0,179022.08,169646.22
+2026-07-23T13:52:41-04:00,data engineering,174808.0,185000.0,144817.17,179628.34
+2026-07-23T18:37:34Z,sales,147921.0,185000.0,130360.38,164860.92
+2026-07-23T15:42:38-04:00,software : software platform,222000.0,185000.0,214161.28,217587.98
+2026-07-23T16:18:34-04:00,people : talent acquisition : sourcing,170000.0,185000.0,162992.75,166342.12
+2026-07-23T02:03:28Z,product & engineering,105000.0,185000.0,156751.3,175559.31
+2026-07-23T18:19:25-04:00,mission systems : battlespace awareness engineering,167000.0,185000.0,160544.62,156415.75
+2026-07-23T00:37:40Z,sales solutions engineering,225000.0,185000.0,177841.98,239677.77
+2026-07-23T11:48:11-04:00,sales and marketing : business development : connected warfare capture,222000.0,185000.0,134922.92,172997.31
+2026-07-23T08:49:45Z,people ops,152500.0,185000.0,54894.84,97692.5
+2026-07-23T22:56:00Z,clinical,152500.0,185000.0,155399.78,165797.14
+2026-07-23T15:32:05-04:00,engineering,185250.0,185000.0,83340.14,317338.88
+2026-07-23T00:29:47-04:00,product management,194250.0,185000.0,173763.05,224457.28
+2026-07-23T12:46:26-04:00,corporate technology : corporateos : corporate data & engineering,193000.0,185000.0,217175.44,186777.31
+2026-07-23T15:49:11-04:00,people : talent acquisition : sourcing,130500.0,185000.0,162992.75,166342.12
+2026-07-23T14:27:22-04:00,manufacturing : imaging production : imaging - supply chain,170000.0,185000.0,162992.75,166342.12
+2026-07-23T20:06:02Z,core engineering,280906.5,185000.0,161751.33,158749.75
+2026-07-23T14:17:27-04:00,tactical recon & strike : rocket motor systems engineering : arf - formulation,149500.0,185000.0,162992.75,166342.12
+2026-07-23T14:25:12-04:00,hardware platform : hardware engineering services : structural analysis,150000.0,185000.0,175937.94,168861.6
+2026-07-23T14:22:05-04:00,tactical recon & strike : rocket motor systems engineering : arf - formulation,149500.0,185000.0,162992.75,166342.12
+2026-07-23T13:17:24-04:00,dram design lab (ddl),285000.0,185000.0,140801.75,146811.67
+2026-07-23T11:43:51-04:00,legal and environmental operations - starbase,217500.0,185000.0,145542.53,148065.77
+2026-07-23T17:36:30-04:00,corporate technology : corporateos : corporate data & engineering,193000.0,185000.0,217175.44,186777.31
+2026-07-24T14:29:59Z,ad sales,140000.0,185000.0,152519.56,140659.64
+2026-07-24T01:31:12Z,strategy,132500.0,185000.0,115347.59,124444.85
+2026-07-24T22:20:20Z,data science,228500.0,185000.0,366636.5,234569.03
+2026-07-23T21:11:59-04:00,programs : demand & supply planning : demand & supply planning,222000.0,185000.0,131111.94,126487.9
+2026-07-24T13:49:27Z,science,150000.0,185000.0,158804.55,173121.75
+2026-07-24T18:02:53-04:00,tactical recon & strike,129000.0,185000.0,150784.48,174461.44
+2026-07-24T15:05:09-04:00,research / strategies,220000.0,185000.0,179022.08,169646.22
+2026-07-24T17:40:45Z,sales operations,140000.0,185000.0,119625.52,176712.62
+2026-07-24T13:47:08Z,science,190000.0,185000.0,184695.17,190873.2
+2026-07-24T15:37:53-04:00,algorithms & data,213750.0,185000.0,45328.363,176526.52
+2026-07-24T09:08:43-04:00,mission systems : imaging engineering : imaging - mechanical engineering,150000.0,185000.0,140801.75,146811.67
+2026-07-24T18:02:54-04:00,tactical recon & strike,146500.0,185000.0,158618.23,174461.44
+2026-07-24T12:10:28-04:00,connected warfare : edge compute & communications engineering : mission operations,130500.0,185000.0,139933.25,146359.16
+2026-07-24T13:51:08Z,science,120000.0,185000.0,116588.805,154327.86
+2026-07-24T16:44:12-04:00,finance,194750.0,185000.0,158526.3,161614.1
+2026-07-24T11:55:01-04:00,manufacturing : manufacturing : manufacturing,170000.0,185000.0,151166.61,148465.2
+2026-07-24T10:55:54-04:00,accounting,218500.0,185000.0,146574.55,144671.14
+2026-07-24T16:38:32-04:00,connected warfare,185500.0,185000.0,171439.67,174830.34
+2026-07-24T12:36:47-04:00,manufacturing : manufacturing : production operations,100000.0,185000.0,149536.61,154113.28
+2026-07-24T14:06:38-04:00,finance & accounting : finance : finance,179500.0,185000.0,128971.2,137442.8
+2026-07-24T16:38:34-04:00,connected warfare,215000.0,185000.0,171439.67,174830.34
+2026-07-24T16:38:33-04:00,connected warfare,215000.0,185000.0,171439.67,174830.34
+2026-07-24T16:08:05-04:00,connected warfare : edge compute & communications engineering : ecc next,170000.0,185000.0,196202.39,187623.55
+2026-07-24T16:08:04-04:00,connected warfare : edge compute & communications engineering : ecc next,170000.0,185000.0,196202.39,187623.55
+2026-07-24T13:57:17-04:00,16-am materials engineering,167885.0,185000.0,145542.53,148065.77
+2026-07-24T16:08:03-04:00,connected warfare : edge compute & communications engineering : ecc next,170000.0,185000.0,196202.39,187623.55
+2026-07-27T16:26:32-04:00,17-hardware development,152620.0,185000.0,170376.31,181664.47
+2026-07-27T13:26:55-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,222000.0,185000.0,217521.58,196062.12
+2026-07-27T16:39:05-04:00,channels,117200.0,185000.0,92063.77,104567.35
+2026-07-27T08:59:57-04:00,manufacturing : imaging production : imaging - manufacturing operations,150000.0,185000.0,220405.55,175103.5
+2026-07-27T13:01:16-04:00,afs : discovery engineering,193000.0,185000.0,196430.03,193619.06
+2026-07-27T09:01:57-04:00,manufacturing : imaging production : imaging - supply chain,170000.0,185000.0,162992.75,166342.12
+2026-07-27T18:49:45-04:00,maritime & maneuver dominance : maneuver dominance engineering : business operations,193000.0,185000.0,192157.0,171942.36
+2026-07-27T13:31:56-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,193000.0,185000.0,211202.44,196014.44
+2026-07-27T17:29:34-04:00,finance & accounting : finance : finance,89500.0,185000.0,140576.75,145213.94
+2026-07-27T16:00:29-04:00,hardware operations : supply chain : product sourcing engineering,150000.0,185000.0,162992.75,166342.12
+2026-07-27T16:00:30-04:00,hardware operations : supply chain : product sourcing engineering,170000.0,185000.0,162992.75,166342.12
+2026-07-27T08:47:36-04:00,maritime & maneuver dominance : undersea dominance - engineering & operations : mechanical engineering,170000.0,185000.0,203752.78,203618.17
+2026-07-27T13:29:18-04:00,product management,195650.0,185000.0,151589.73,141312.42
+2026-07-27T10:54:47-04:00,afs : discovery engineering : cyber,222000.0,185000.0,216717.38,205177.42
+2026-07-27T11:23:19-04:00,mission systems : imaging engineering,114000.0,185000.0,176293.0,173410.11
+2026-07-27T11:27:57Z,it,150634.0,185000.0,119793.45,148285.48
+2026-07-27T11:42:58Z,analyst,199534.0,185000.0,139227.61,173511.67
+2026-07-27T11:23:52-04:00,mission systems : imaging engineering,114000.0,185000.0,176293.0,173410.11
+2026-07-27T11:41:26-04:00,afs : discovery engineering : ml infrastructure,222000.0,185000.0,181302.9,174254.4
+2026-07-27T13:01:14-04:00,afs : discovery engineering,193000.0,185000.0,214375.84,217334.55
+2026-07-27T07:23:08Z,it,169500.0,185000.0,132346.84,171029.77
+2026-07-27T14:26:03-04:00,mission systems : imaging engineering : imaging - interfaces software,193000.0,185000.0,191765.4,173848.4
+2026-07-27T09:44:31-04:00,afs : air defense engineering : management reserve,170000.0,185000.0,174991.33,168215.62
+2026-07-27T19:10:45-04:00,engineering,132500.0,185000.0,316560.56,245040.73
+2026-07-27T10:55:35Z,it,260050.0,185000.0,120477.9,153989.72
+2026-07-27T14:07:29-04:00,global business & government affairs,187500.0,185000.0,194045.5,171503.28
+2026-07-27T04:40:19Z,it,100000.0,185000.0,83351.83,112935.055
+2026-07-27T12:56:28Z,it,141688.0,185000.0,122927.6,195519.31
+2026-07-27T06:38:16Z,it,205000.0,185000.0,138199.88,169801.12
+2026-07-27T13:40:43-04:00,maritime & maneuver dominance : undersea dominance - engineering & operations,256000.0,185000.0,269071.72,220591.88
+2026-07-27T13:36:57Z,it,146900.0,185000.0,129600.64,174712.5
+2026-07-27T11:00:57-04:00,manufacturing : imaging production : imaging - quality manufacturing,171000.0,185000.0,190714.53,190722.55
+2026-07-27T12:52:07-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : software engineering,222000.0,185000.0,214770.78,209102.89
+2026-07-27T13:41:17-04:00,maritime & maneuver dominance : undersea dominance - engineering & operations,222000.0,185000.0,269071.72,220591.88
+2026-07-27T13:33:04-04:00,hardware operations : supply chain : procurement,129000.0,185000.0,144454.83,148465.2
+2026-07-27T13:11:06-04:00,maritime & maneuver dominance : heavy metal - engineering & operations,256000.0,185000.0,152500.8,166342.12
+2026-07-27T22:53:43Z,software systems,254000.0,185000.0,185384.95,200539.2
+2026-07-28T17:23:32-04:00,corporate technology : arsenalos : engineering solutions,150000.0,185000.0,136471.19,159580.34
+2026-07-28T17:07:55-04:00,air dominance & strike : mission engineering : systems engineering,222000.0,185000.0,176319.73,179076.38
+2026-07-28T17:23:10-04:00,corporate technology : arsenalos : engineering solutions,150000.0,185000.0,136471.19,159580.34
+2026-07-28T14:06:59-04:00,legal and business affairs : legal : legal,294500.0,185000.0,183380.06,159801.62
+2026-07-28T14:07:01-04:00,legal and business affairs : legal : legal,254500.0,185000.0,183380.06,159801.62
+2026-07-28T14:07:00-04:00,legal and business affairs : legal : legal,294500.0,185000.0,183380.06,159801.62
+2026-07-28T12:51:34-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : field test engineering,150000.0,185000.0,177721.45,177618.25
+2026-07-28T14:16:34-04:00,air dominance & strike : air dominance & strike engineering : program management,170000.0,185000.0,149536.61,154113.28
+2026-07-28T18:58:43-04:00,19-test engineering,176260.0,185000.0,145542.53,148065.77
+2026-07-28T16:12:01-04:00,programs : deployments : deployments warehousing,256000.0,185000.0,192127.12,182713.2
+2026-07-28T15:12:37-04:00,air dominance & strike : air dominance & strike engineering : business operations,170000.0,185000.0,174991.33,168215.62
+2026-07-28T15:14:37-04:00,engineering,153750.0,185000.0,64258.797,156270.81
+2026-07-28T13:52:11-04:00,manufacturing : manufacturing engineering : production test,222000.0,185000.0,149531.48,170529.61
+2026-07-28T16:03:37-04:00,connected warfare : edge compute & communications engineering : connected warfare electrical design,165000.0,185000.0,171806.64,170822.77
+2026-07-28T17:07:01-04:00,air dominance & strike : mission engineering : systems engineering,193000.0,185000.0,176319.73,179076.38
+2026-07-28T14:17:54-04:00,air dominance & strike : mission autonomy engineering : mfx vehicles,275000.0,185000.0,192127.12,182713.2
+2026-07-28T15:44:55-04:00,connected warfare : warfighter systems engineering : mechanical engineering,151500.0,185000.0,162992.75,166342.12
+2026-07-28T14:36:33-04:00,afs : intelligence systems engineering : intelligence systems engineering,193000.0,185000.0,162992.75,166342.12
+2026-07-28T15:42:53-04:00,manufacturing : sentry production : leadership,130500.0,185000.0,185457.3,185735.36
+2026-07-28T21:03:55Z,sales enablement,145000.0,185000.0,134167.17,181024.23
+2026-07-28T21:18:45Z,flight system integration,292200.0,185000.0,248590.47,209492.33
+2026-07-28T21:33:54Z,flight system integration,244000.0,185000.0,248590.47,209492.33
+2026-07-28T21:03:00Z,data engineering,95000.0,185000.0,106766.2,148673.33
+2026-07-28T10:58:23Z,it,125000.0,185000.0,174929.77,188890.72
+2026-07-28T12:56:17Z,it,125000.0,185000.0,166153.14,197766.88
+2026-07-28T14:34:27Z,data,160000.0,185000.0,155978.55,137500.36
+2026-07-28T14:47:08Z,it,125000.0,185000.0,168330.53,180925.69
+2026-07-28T15:05:27-04:00,manufacturing : heavy metal - production : manufacturing engineering,183000.0,185000.0,206792.16,180772.7
+2026-07-28T06:28:43Z,it,170242.5,185000.0,122801.05,169170.44
+2026-07-28T11:13:18Z,it,268139.0,185000.0,148008.58,173281.31
+2026-07-28T09:37:59Z,analyst,215500.0,185000.0,149386.95,155054.88
+2026-07-28T09:38:27Z,analyst,215500.0,185000.0,176540.48,187611.17
+2026-07-28T07:13:33Z,product,162750.0,185000.0,138195.4,193395.92
+2026-07-28T19:21:50-04:00,application software,117500.0,185000.0,183094.88,186220.97
+2026-07-28T14:38:45Z,it,155000.0,185000.0,162161.56,182605.05
+2026-07-28T19:21:45-04:00,application software,115000.0,185000.0,183094.88,186220.97
+2026-07-28T19:21:51-04:00,application software,115000.0,185000.0,183094.88,186220.97
+2026-07-28T13:55:03Z,it,145000.0,185000.0,101129.44,163757.14
+2026-07-28T11:56:11Z,it,125000.0,185000.0,150647.66,172655.64
+2026-07-28T14:16:54Z,it,204250.0,185000.0,204753.62,207777.19
+2026-07-28T11:20:19Z,it,125000.0,185000.0,133415.9,176877.19
+2026-07-28T09:52:21Z,it,211000.0,185000.0,166072.52,211989.03
+2026-07-28T09:51:49Z,it,211000.0,185000.0,140528.9,170855.83
+2026-07-28T14:33:49Z,it,187500.0,185000.0,140888.81,192089.4
+2026-07-28T21:29:16Z,flight system integration,204000.0,185000.0,248590.47,209492.33
+2026-07-28T15:08:59-04:00,starlink network engineering,215000.0,185000.0,175314.88,161579.89
+2026-07-28T15:59:11-04:00,starlink network engineering,222500.0,185000.0,175314.88,161579.89
+2026-07-28T09:24:29-04:00,software : software platform : mission software engineering,222000.0,185000.0,200743.75,189978.25
+2026-07-28T13:29:02-04:00,finance & accounting : finance : finance,256000.0,185000.0,130016.09,151426.9
+2026-07-28T18:17:13-04:00,hardware platform : hardware test operations : dev test,130500.0,185000.0,175937.94,168861.6
+2026-07-28T09:24:09-04:00,software : software platform : mission software engineering,222000.0,185000.0,200743.75,189978.25
+2026-07-28T15:59:12-04:00,starlink network engineering,217500.0,185000.0,175314.88,161579.89
+2026-07-28T14:30:09-04:00,air dominance & strike : air dominance & strike hardware : mechanical systems,193000.0,185000.0,174991.33,168215.62
+2026-07-28T18:19:37-04:00,hardware platform : hardware test operations : dev test,170000.0,185000.0,175937.94,168861.6
+2026-07-28T10:51:17-04:00,analytics,155000.0,185000.0,179639.81,208240.8
+2026-07-28T17:22:21-04:00,manufacturing : manufacturing operations : production operations,130500.0,185000.0,225255.0,164345.08
+2026-07-28T09:22:58-04:00,mission systems : imaging engineering : imaging - production and qa software,222000.0,185000.0,166917.22,167729.92
+2026-07-28T09:22:37-04:00,mission systems : imaging engineering : imaging - production and qa software,222000.0,185000.0,166917.22,167729.92
+2026-07-28T15:48:06-04:00,connected warfare : warfighter systems engineering : mechanical engineering,172500.0,185000.0,162992.75,166342.12
+2026-07-29T14:04:29-04:00,office experience,114700.0,185000.0,36573.32,34518.023
+2026-07-29T16:09:11-04:00,product,261250.0,185000.0,226717.06,211389.84
+2026-07-29T15:37:33-04:00,value engineering,169500.0,185000.0,166645.4,180483.47
+2026-07-29T17:19:00-04:00,air dominance & strike : air dominance & strike engineering : business operations,278000.0,185000.0,189299.14,179601.8
+2026-07-29T10:39:57-04:00,manufacturing : imaging production : imaging - supply chain,114500.0,185000.0,162992.75,166342.12
+2026-07-29T20:22:37Z,product management & alliances - na,120000.0,185000.0,179166.06,177152.19
+2026-07-29T19:01:35Z,product management & alliances - na,120000.0,185000.0,179166.06,177152.19
+2026-07-29T19:02:35Z,product management & alliances - na,125000.0,185000.0,151608.69,132015.31
+2026-07-29T18:51:49Z,product management & alliances - na,125000.0,185000.0,151608.69,132015.31
+2026-07-29T18:49:54Z,product management & alliances - na,120000.0,185000.0,179166.06,177152.19
+2026-07-29T14:59:48Z,consulting,100000.0,185000.0,107623.6,109529.33
+2026-07-29T12:18:33-04:00,starlink network engineering,145000.0,185000.0,235937.6,150231.45
+2026-07-29T17:25:05-04:00,dram design lab (ddl),208000.0,185000.0,151984.48,149035.33
+2026-07-29T12:18:34-04:00,starlink network engineering,142500.0,185000.0,235937.6,150231.45
+2026-07-28T23:03:03-04:00,afs : air defense engineering,130500.0,185000.0,173671.27,164803.55
+2026-07-29T09:17:48-04:00,security,209000.0,185000.0,153808.89,163058.06
+2026-07-29T09:14:16-04:00,53-people operations,97255.0,185000.0,162992.75,166342.12
+2026-07-29T16:21:53-04:00,manufacturing : manufacturing,170000.0,185000.0,151166.61,148465.2
+2026-07-29T17:27:01-04:00,core operations : eh&s : eh&s,130500.0,185000.0,162992.75,166342.12
+2026-07-29T11:09:54Z,engineering,280000.0,185000.0,186239.1,177436.58
+2026-07-29T11:08:24-04:00,mission systems : imaging engineering : imaging - deployment ops,114500.0,185000.0,162992.75,166342.12
+2026-07-29T17:27:18-04:00,core operations : eh&s : eh&s,130500.0,185000.0,160544.62,156415.75
+2026-07-29T16:07:27-04:00,manufacturing : aerostructures production : aerostructures production,110000.0,185000.0,177605.55,171129.8
+2026-07-29T17:27:09-04:00,core operations : eh&s : eh&s,130500.0,185000.0,123442.16,138901.23
+2026-07-29T19:52:20-04:00,manufacturing : manufacturing operations : production operations,77500.0,185000.0,140801.75,146811.67
+2026-07-29T12:33:15-04:00,core operations : eh&s : eh&s,150000.0,185000.0,176319.73,179076.38
+2026-07-29T12:51:49-04:00,maritime & maneuver dominance : heavy metal - engineering & operations : systems engineering,256000.0,185000.0,236637.73,213205.31
+2026-07-29T15:46:59-04:00,air dominance & strike : mission autonomy engineering : mission software engineering,275000.0,185000.0,192252.5,190172.58
+2026-07-29T03:13:39Z,demand generation & growth,130350.0,185000.0,122406.77,164284.44
+2026-07-29T17:35:39-04:00,software : software platform,193000.0,185000.0,186862.66,185741.38
+2026-07-29T20:24:37Z,product management & alliances - na,120000.0,185000.0,179166.06,177152.19
+2026-07-29T14:00:29Z,it,125000.0,185000.0,205995.98,215824.08
+2026-07-29T09:58:13-04:00,templates: eng,256000.0,185000.0,202518.6,199417.61
+2026-07-29T10:39:57-04:00,manufacturing : imaging production : imaging - supply chain,114500.0,185000.0,162992.75,166342.12
+2026-07-29T15:49:36-04:00,mission systems : imaging engineering : imaging - airs,125500.0,185000.0,174991.33,168215.62
+2026-07-29T17:09:47-04:00,mission systems : imaging engineering : imaging - sw quality assurance,170000.0,185000.0,178075.52,174529.0
+2026-07-29T20:00:39Z,devcloud services - na,105000.0,185000.0,123321.19,163702.02
+2026-07-29T17:35:36-04:00,software : software platform,170000.0,185000.0,186862.66,185741.38
+2026-07-28T21:51:28-04:00,manufacturing : manufacturing engineering : production test,150000.0,185000.0,185451.81,173410.11
+2026-07-29T14:49:47Z,computer vision,177500.0,185000.0,144444.62,137967.44
+2026-07-29T17:35:39-04:00,software : software platform,193000.0,185000.0,186862.66,185741.38
+2026-07-29T17:35:37-04:00,software : software platform,170000.0,185000.0,186862.66,185741.38
+2026-07-29T03:24:27Z,simulation & graphics team,165000.0,185000.0,183241.97,222324.11
+2026-07-29T05:58:36Z,it,117500.0,185000.0,202980.5,222960.02
+2026-07-29T09:40:54-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : software engineering,256000.0,185000.0,236886.11,218624.03
+2026-07-29T03:03:42Z,infrastructure & security team,165000.0,185000.0,148582.48,200140.47
+2026-07-29T12:51:10-04:00,maritime & maneuver dominance : heavy metal - engineering & operations : software engineering,339000.0,185000.0,225614.05,209150.95
+2026-07-29T07:05:07Z,analyst,242500.0,185000.0,178918.14,208258.67
+2026-07-29T13:03:37-04:00,hardware platform : hardware test operations : test & evaluation,146500.0,185000.0,184060.05,174006.14
+2026-07-29T12:16:02Z,it,125000.0,185000.0,183034.81,198609.1
+2026-07-29T08:00:36Z,analyst,112500.0,185000.0,133969.25,163427.02
+2026-07-29T17:26:52-04:00,core operations : eh&s : eh&s,150000.0,185000.0,162992.75,166342.12
+2026-07-29T14:16:52Z,it,90000.0,185000.0,177632.98,203330.4
+2026-07-29T06:31:08Z,analyst,113000.0,185000.0,90724.586,155286.45
+2026-07-29T17:35:37-04:00,software : software platform,150000.0,185000.0,186862.66,185741.38
+2026-07-29T17:35:38-04:00,software : software platform,150000.0,185000.0,186862.66,185741.38
+2026-07-30T10:50:20-04:00,product development and management,193500.0,185000.0,179143.69,184153.81
+2026-07-30T17:10:23-04:00,air dominance & strike : air dominance & strike hardware : low observables / survivability,99500.0,185000.0,162992.75,166342.12
+2026-07-30T10:50:22-04:00,product development and management,193500.0,185000.0,179143.69,184153.81
+2026-07-30T13:16:01-04:00,hardware operations : supply chain : product sourcing engineering,170000.0,185000.0,165427.73,169223.84
+2026-07-30T12:00:20-04:00,maritime & maneuver dominance,170000.0,185000.0,162992.75,166342.12
+2026-07-30T10:19:21-04:00,product,193500.0,185000.0,230237.92,215271.53
+2026-07-30T10:32:50-04:00,product,193500.0,185000.0,230237.92,215271.53
+2026-07-30T17:25:32-04:00,programs : deployments : product operations,103000.0,185000.0,155429.73,166580.1
+2026-07-30T15:10:29-04:00,information technology,207250.0,185000.0,170265.86,154523.88
+2026-07-30T12:05:25-04:00,manufacturing : rocket motor systems production : supply chain,167000.0,185000.0,165427.73,169223.84
+2026-07-30T11:50:03-04:00,maritime & maneuver dominance : heavy metal - engineering & operations : program & product management,222000.0,185000.0,156265.3,179216.64
+2026-07-30T16:30:31-04:00,altitude,131850.0,185000.0,143221.2,135520.0
+2026-07-30T10:17:47Z,product,230100.0,185000.0,177519.53,207423.0
+2026-07-30T07:28:37Z,analyst,113000.0,185000.0,76770.31,122290.22
+2026-07-30T11:52:32Z,it,161750.0,185000.0,229807.77,201759.23
+2026-07-29T22:19:42-04:00,oversight engineering,222907.0,185000.0,184069.0,228586.11
+2026-07-30T10:07:49-04:00,starlink network engineering,142500.0,185000.0,235937.6,150231.45
+2026-07-30T11:42:03Z,it,102500.0,185000.0,108573.99,179827.17
+2026-07-30T10:45:45Z,it,165000.0,185000.0,183241.97,222324.11
+2026-07-30T11:17:18Z,legal,146000.0,185000.0,166814.1,202010.1
+2026-07-30T09:56:55-04:00,corporate technology : infrastructure engineering : cloud foundations,170000.0,185000.0,199354.47,180366.3
+2026-07-30T15:40:44-04:00,maritime & maneuver dominance : undersea reconnaissance & strike - engineering & operations : systems engineering,222000.0,185000.0,217026.36,203632.19
+2026-07-30T10:07:14-04:00,starlink network engineering,215000.0,185000.0,175314.88,161579.89
+2026-07-30T13:07:29-04:00,people : talent acquisition : leadership,193000.0,185000.0,189299.14,179601.8
+2026-07-30T10:24:06-04:00,hardware platform : hardware engineering services : firmware,222000.0,185000.0,189270.47,175363.2
+2026-07-30T19:06:10-04:00,air dominance & strike : air dominance & strike engineering : mission software engineering,130500.0,185000.0,168807.17,166553.4
+2026-07-30T11:56:19-04:00,afs : air defense engineering : mission operations,130500.0,185000.0,164179.97,166562.45
+2026-07-30T16:19:38-04:00,afs : space engineering : mission software engineering,222000.0,185000.0,184520.52,190364.2
+2026-07-30T15:02:27-04:00,gtm operations,207250.0,185000.0,196754.6,154060.81
+2026-07-30T12:04:40Z,analyst,73664.5,185000.0,185617.42,220102.88
+2026-07-30T19:10:40Z,platform biology,125000.0,185000.0,158683.0,165404.55
+2026-07-30T06:45:46Z,it,73664.5,185000.0,170246.39,194219.9
+2026-07-30T16:21:18-04:00,afs : space engineering : mission software engineering,193000.0,185000.0,184520.52,190364.2
+2026-07-30T18:50:10Z,data science and machine learning,170000.0,185000.0,238241.6,202197.25
+2026-07-30T09:58:12-04:00,mission systems : imaging engineering : imaging - mission operations,170000.0,185000.0,152503.98,155887.1
+2026-07-30T16:19:40-04:00,afs : space engineering : mission software engineering,193000.0,185000.0,184520.52,190364.2
+2026-07-30T16:24:01-04:00,mission systems : imaging engineering : imaging - electrical engineering,146500.0,185000.0,213222.42,188126.66
+2026-07-30T13:21:19-04:00,corporate technology : corporateos : people solutions,170000.0,185000.0,176232.16,161940.72
+2026-07-30T16:24:02-04:00,mission systems : imaging engineering : imaging - electrical engineering,170000.0,185000.0,213222.42,188126.66
+2026-07-30T20:20:25Z,engineering,190000.0,185000.0,186239.1,177436.58
+2026-07-30T09:44:46-04:00,mission systems : imaging engineering : imaging - realtime processing software,191500.0,185000.0,165689.36,175773.25
+2026-07-30T19:43:14-04:00,23-automation engineering,176260.0,185000.0,143073.62,150913.81
+2026-07-30T11:51:32-04:00,core operations : eh&s : eh&s,113000.0,185000.0,162992.75,166342.12
+2026-07-30T18:39:04-04:00,air dominance & strike : air dominance & strike hardware : electrical integration,170000.0,185000.0,186866.77,192322.73
+2026-07-30T17:46:21-04:00,programs : global defense programs : mission operations,295000.0,185000.0,173671.27,164803.55
+2026-07-30T17:25:07-04:00,connected warfare,129000.0,185000.0,191218.28,183747.33
+2026-07-30T17:30:15Z,data science and machine learning,170000.0,185000.0,194601.28,200390.28
+2026-07-30T12:09:23-04:00,maritime & maneuver dominance,193000.0,185000.0,174991.33,168215.62
+2026-07-30T16:24:05-04:00,mission systems : imaging engineering : imaging - electrical engineering,193000.0,185000.0,213222.42,188126.66
+2026-07-30T16:24:04-04:00,mission systems : imaging engineering : imaging - electrical engineering,167000.0,185000.0,213222.42,188126.66
+2026-07-30T18:44:13Z,data science and machine learning,191250.0,185000.0,194601.28,200390.28
+2026-07-30T19:43:15-04:00,23-automation engineering,176260.0,185000.0,143073.62,150913.81
+2026-07-30T12:59:44-04:00,afs : air defense engineering : mission operations,170000.0,185000.0,173671.27,164803.55
+2026-07-31T01:03:27-04:00,air dominance & strike : air dominance & strike hardware : mechanical systems,256000.0,185000.0,174991.33,168215.62
+2026-07-31T14:48:33-04:00,manufacturing : imaging production : imaging - supply chain,114500.0,185000.0,152238.52,142927.03
+2026-07-31T18:31:29-04:00,manufacturing : manufacturing engineering : manufacturing automation,170000.0,185000.0,222199.05,189793.55
+2026-07-31T08:02:01Z,it,202500.0,185000.0,135492.73,178091.48
+2026-07-31T18:31:25-04:00,manufacturing : manufacturing engineering : manufacturing automation,150000.0,185000.0,222199.05,189793.55
+2026-07-31T17:44:16-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,86500.0,185000.0,135210.03,129487.836
+2026-07-31T07:53:03Z,it,135000.0,185000.0,173477.6,216159.84
+2026-07-31T06:43:26Z,support,182750.0,185000.0,114163.8,171861.19
+2026-07-31T15:48:57-04:00,data engineering,367496.5,185000.0,162992.75,166342.12
+2026-07-31T15:48:43-04:00,data engineering,367496.5,185000.0,162992.75,166342.12
+2026-07-31T07:27:15Z,it,303950.0,185000.0,168651.58,215881.72
+2026-07-31T07:08:40Z,it,227250.0,185000.0,116165.17,119798.83
+2026-07-31T17:12:02-04:00,atg,289530.5,185000.0,246594.75,234694.58
+2026-07-31T17:35:24-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,99000.0,185000.0,162992.75,166342.12
+2026-07-31T11:40:28-04:00,corporate technology : arsenalos : engineering solutions,150000.0,185000.0,170095.94,162422.52
+2026-07-30T22:47:44-04:00,manufacturing : undersea dominance - production : quality engineering,99000.0,185000.0,220521.19,193840.39
+2026-07-31T18:38:12Z,engineering - na,145000.0,185000.0,148708.08,152094.55
+2026-07-31T07:34:31Z,others,239500.0,185000.0,141333.17,180850.47
+2026-07-31T07:06:18Z,it,147500.0,185000.0,105579.43,161214.78
+2026-07-31T11:51:41Z,product,199250.0,185000.0,206170.69,247055.17
+2026-07-31T07:09:02Z,it,227250.0,185000.0,137280.1,162469.45
+2026-07-31T15:20:56-04:00,corporate technology : information security : corporate assurance,170000.0,185000.0,189654.25,168429.28
+2026-07-31T14:48:35-04:00,manufacturing : imaging production : imaging - supply chain,150000.0,185000.0,152238.52,142927.03
+2026-07-31T09:16:40-04:00,mission systems : imaging engineering : imaging - electrical engineering,150000.0,185000.0,217174.8,187713.22
+2026-07-31T19:48:33Z,core engineering,304000.0,185000.0,161751.33,158749.75
+2026-07-31T12:22:15-04:00,algorithms & data,250750.0,185000.0,408085.22,221930.31
+2026-07-31T11:40:54-04:00,corporate technology : arsenalos : engineering solutions,150000.0,185000.0,170095.94,162422.52
+2026-07-30T21:59:48-04:00,manufacturing : undersea reconnaissance & strike - production : manufacturing technicians,86500.0,185000.0,162992.75,166342.12
+2026-07-31T15:58:10-04:00,sales and marketing : design : design,114500.0,185000.0,162992.75,166342.12
+2026-07-31T17:36:09-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,99000.0,185000.0,162992.75,166342.12
+2026-07-31T12:52:39-04:00,information technology - corporate,155000.0,185000.0,140828.1,135382.05
+2026-07-31T19:59:15-04:00,hardware platform : quality engineering,99000.0,185000.0,174991.33,168215.62
+2026-07-31T17:41:27-04:00,mission systems : battlespace awareness engineering : battlespace awareness radar,221000.0,185000.0,215246.1,189706.88
+2026-07-31T23:13:51Z,legal,130000.0,185000.0,143356.36,151461.16
+2026-07-31T18:31:28-04:00,manufacturing : manufacturing engineering : manufacturing automation,146500.0,185000.0,222199.05,189793.55
+2026-07-31T14:35:54-04:00,manufacturing : launched effects production : manufacturing engineering,129000.0,185000.0,162992.75,166342.12
+2026-07-31T17:34:26-04:00,mission systems : battlespace awareness engineering : battlespace awareness manufacturing,99000.0,185000.0,162992.75,166342.12
+2026-07-31T09:05:47-04:00,manufacturing : imaging production : imaging - supply chain,193000.0,185000.0,174991.33,168215.62
+2026-07-31T09:31:06-04:00,manufacturing : imaging production : imaging - supply chain,170000.0,185000.0,162992.75,166342.12
+2026-07-31T16:18:27-04:00,finance & accounting : accounting : accounting,114500.0,185000.0,130890.445,128984.85
+2026-07-31T17:33:01-04:00,mission systems : battlespace awareness engineering,191500.0,185000.0,162652.53,146702.5
+2026-07-31T08:22:45-04:00,maritime & maneuver dominance : maneuver dominance engineering : systems engineering,187500.0,185000.0,149536.61,154113.28
+2026-07-31T16:12:13-04:00,cs operations,225250.0,185000.0,171828.75,191990.14
+2026-07-31T17:39:25-04:00,mission systems : battlespace awareness engineering : battlespace awareness radar,222000.0,185000.0,173561.31,191477.8
+2026-07-31T10:02:34-04:00,programs : deployments : technical publications,113000.0,185000.0,212558.52,194984.53
+2026-07-31T16:06:04-04:00,core operations : security : industrial and special program security,129000.0,185000.0,155755.88,166342.12
+2026-07-31T12:17:20-04:00,talent acquisition,150000.0,185000.0,148076.06,145799.12
+2026-07-31T11:36:36-04:00,legal and business affairs,150000.0,185000.0,172017.47,152127.19
+2026-07-31T11:47:16-04:00,video,95550.0,185000.0,140784.45,146467.38
+2026-07-31T11:50:34-04:00,video,120050.0,185000.0,165430.4,146816.86
+2026-07-31T20:40:14-04:00,hardware platform : hardware engineering services : materials engineering,170000.0,185000.0,154943.11,166342.12
+2026-08-01T01:03:02Z,infra & platform engineering,142500.0,185000.0,239329.67,190845.36
+2026-07-31T20:00:37-04:00,hardware platform : quality engineering,167000.0,185000.0,215866.48,182043.77
+2026-08-01T00:42:16Z,infra & platform engineering,142500.0,185000.0,176153.86,176961.39
